@@ -1,0 +1,634 @@
+{
+ "edition": {
+  "date": "2026-11-29",
+  "number": 19,
+  "title": "2026-11-29 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Rethinking Universal Time Series Foundation Models from Unified Representations to Shared Dynamics…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "Improving Radio SLAM via Information Sharing: Collaborative Performance Bounds"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Lear…"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-11-29T04:50:50Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2611.31921",
+   "slug": "arxiv-2611.31921",
+   "domain": "ml",
+   "domains": [
+    "ml",
+    "training"
+   ],
+   "lenses": [
+    "sim2real"
+   ],
+   "date": "2026-11-24",
+   "updated": "2026-11-24",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Rethinking Universal Time Series Foundation Models from Unified Representations to Shared Dynamics (UniTFU)",
+   "title_en": "Rethinking Universal Time Series Foundation Models from Unified Representations to Shared Dynamics (UniTFU)",
+   "authors": [
+    "Shuxin Li",
+    "Yingjie Zhou",
+    "Le Zhang",
+    "Jingyuan Xia",
+    "Shengxi Li",
+    "Ce Zhu",
+    "Anderson Rocha"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "forecasting",
+    "foundation model",
+    "time series"
+   ],
+   "one_liner": "Time series foundation models (TSFMs) have attracted increasing attention in cross-domain forecasting. Existing works mainly rely on large-scale pre-training and general modeling…",
+   "one_liner_en": "Time series foundation models (TSFMs) have attracted increasing attention in cross-domain forecasting. Existing works mainly rely on large-scale pre-training and general modeling…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Time series foundation models (TSFMs) have attracted increasing attention in cross-domain forecasting. Existing works mainly rely on large-scale pre-training and general modeling paradigms. However, the former heavily relies on the diversity and domain coverage of pre-training data. Meanwhile, the latter learns unified representations across heterogeneous domains without explicitly identifying the temporal regularities shared among them, limiting robust cross-domain generalization. This work explores cross-domain generalization by characterizing commonalities in recurring local dynamics across domains, rather than relying solely on implicitly learned temporal representations. To capture such cross-domain commonalities, we propose Time Series Foundation Units (TFUs) as reusable building blocks discovered from multi-scale temporal segments, each characterizing a recurring local dynamic pattern shared across domains. Building on TFUs, we develop a unified time series foundation model (UniTFU) that explicitly reuses and composes shared temporal regularities across domains for forecasting. Experiments on seven public datasets show that UniTFU substantially outperforms existing TSFMs in cross-domain forecasting and can efficiently adapt to target-domain dynamics by updating its reusable components with limited target data. UniTFU also achieves strong forecasting performance compared with state-of-the-art methods.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.31921",
+    "pdf": "https://arxiv.org/pdf/2611.31921"
+   },
+   "retrieved_at": "2026-11-29T04:47:57Z"
+  },
+  {
+   "id": "2611.20925",
+   "slug": "arxiv-2611.20925",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-11-16",
+   "updated": "2026-11-16",
+   "score": 54,
+   "domain_scores": {
+    "perception": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Improving Radio SLAM via Information Sharing: Collaborative Performance Bounds",
+   "title_en": "Improving Radio SLAM via Information Sharing: Collaborative Performance Bounds",
+   "authors": [
+    "Radovan Juran",
+    "Ossi Kaltiokallio",
+    "Julia Equi",
+    "Jukka Talvitie",
+    "Elena Simona Lohan",
+    "Mikko Valkama"
+   ],
+   "cats": [
+    "eess.SP"
+   ],
+   "tags": [
+    "slam",
+    "localization"
+   ],
+   "one_liner": "This paper studies the fundamental performance limits of radio-based collaborative simultaneous localization and mapping (C-SLAM) in dense vehicular environments towards the 6G in…",
+   "one_liner_en": "This paper studies the fundamental performance limits of radio-based collaborative simultaneous localization and mapping (C-SLAM) in dense vehicular environments towards the 6G in…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "This paper studies the fundamental performance limits of radio-based collaborative simultaneous localization and mapping (C-SLAM) in dense vehicular environments towards the 6G integrated sensing and communications (ISAC) era. We consider a collaborative estimation task consisting of multiple user equipments (UEs) with unknown local state variables together with joint estimation of unknown states of the environment landmarks or targets, using cellular radio measurements. Specifically, a posterior Cramér-Rao bound (PCRB) is derived for such centralized multi-UE cellular radio SLAM with information sharing, capturing the effects of the number of involved UEs, their geometric configuration, and their mutually different abilities to measure or observe different landmarks. The analysis reveals how information sharing scales with UE density, identifies regimes of diminishing returns, and provides estimator-independent limits for collaborative radio-based environment mapping and localization. The provided numerical results validate the proposed framework in a vehicular system context, while also demonstrating substantial gains against more ordinary single-UE radio SLAM approach.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.20925",
+    "pdf": "https://arxiv.org/pdf/2611.20925"
+   },
+   "retrieved_at": "2026-11-29T04:47:57Z"
+  },
+  {
+   "id": "2611.32639",
+   "slug": "arxiv-2611.32639",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-11-24",
+   "updated": "2026-11-24",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69,
+    "training": 39
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning",
+   "title_en": "ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning",
+   "authors": [
+    "Haoyuan Li",
+    "Wei Huang",
+    "Jiehong Lin",
+    "Shengrong Zhang",
+    "Chenzhi Liu",
+    "Shengchao Zhou",
+    "Hehe Fan",
+    "Xiaojuan Qi",
+    "Yi Yang"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "tags": [
+    "vision-language-action",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/fail…",
+   "one_liner_en": "Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/fail…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/failure feedback provides little information about where policies encounter bottlenecks. Moreover, repeated full-task rollouts also leave these bottlenecks weakly analyzed and insufficiently practiced. To this end, we introduce ReFocus, a progress-guided multi-round RL framework that alternates between Global and Local RL to identify task-specific bottlenecks and allocate additional practice to them. Specifically, during Global RL, we decompose each task into a Directed Acyclic Graph (DAG) of subtasks. Then a DAG-based Progress Reward is leveraged for both policy training and bottleneck diagnosis. Based on the identified bottlenecks, ReFocus selects Adaptive Practice Windows, defining task segments from an entry stage to a target stage. It allocates additional interaction to these segments during Local RL while updating the entire policy. After that, it evaluates the policy to perform the full task for the next round of RL, forming an iteration between Global and Local RL. Experiments on LIBERO-Long and RoboCasa365 show that ReFocus achieves success rates of 97.8% and 51.3%, respectively, compared with 90.6% and 39.3% for the $π_{0.5}$ baseline. Furthermore, we evaluate a real-world adaptation on three long-horizon tasks. On BreadBaker, ReFocus achieves 95% success, compared with 30% for the $π_{0.5}$. Project page: https://refocus-robotics.github.io.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.32639",
+    "pdf": "https://arxiv.org/pdf/2611.32639"
+   },
+   "retrieved_at": "2026-11-29T04:47:57Z"
+  },
+  {
+   "id": "2611.34698",
+   "slug": "arxiv-2611.34698",
+   "domain": "training",
+   "domains": [
+    "training",
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-11-25",
+   "updated": "2026-11-25",
+   "score": 62,
+   "domain_scores": {
+    "embodied": 54,
+    "training": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models",
+   "title_en": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models",
+   "authors": [
+    "Yuhao Luo",
+    "Zihao Sheng",
+    "Zilin Huang",
+    "Zhengyang Wan",
+    "Boyue Wang",
+    "Ruolin Yang",
+    "Shuai Wang",
+    "Sikai Chen"
+   ],
+   "cats": [
+    "cs.AI"
+   ],
+   "tags": [
+    "post-training",
+    "evaluation"
+   ],
+   "one_liner": "Pretrained vision-language-action (VLA) models rarely satisfy all behavioral requirements of a new platform, and teams without a large deployed fleet lack the data to address the…",
+   "one_liner_en": "Pretrained vision-language-action (VLA) models rarely satisfy all behavioral requirements of a new platform, and teams without a large deployed fleet lack the data to address the…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Pretrained vision-language-action (VLA) models rarely satisfy all behavioral requirements of a new platform, and teams without a large deployed fleet lack the data to address the resulting failures. We propose a failure-driven data flywheel for post-training such models. It constructs target scenarios absent from the available data by inserting task-relevant entities into reconstructed real-world scenes, and evaluates the model against each behavioral requirement of the target task. Failure rates form a failure map across task conditions and difficulty levels, which is re-evaluated after each round and assigns larger data generation quotas to conditions where the model still fails. We instantiate the framework in autonomous driving for occluded-pedestrian emergence and yielding at stop-sign-controlled intersections, and evaluate it on two VLA models and one non-VLA planner in simulation and on a real vehicle. For occluded-pedestrian emergence, five rounds of post-training improve the critical-phase collision-free rate on the sealed test set from 0.261 to 0.579 for AutoVLA and from 0.390 to 0.765 for ReCogDrive, while the unnecessary braking rate in paired control scenarios never exceeds 0.013. On a full-scale vehicle without real-world training, post-trained ReCogDrive achieves 4 of 5 safe passages, versus 1 of 5 for the base model. Fine-grained evaluation reveals a pattern obscured by the collision-free rate alone: both VLA models learn anticipatory deceleration before reaching the occluding vehicle, while braking after pedestrian emergence remains limited. For stop-sign yielding, the stop-before-line rate rises from 0.100 to 0.897 for AutoVLA and from 0.000 to 0.667 for ReCogDrive. With sequential training from the pedestrian-capability models, it reaches 0.599 and 0.358, respectively, while the pedestrian collision-free rate decreases by at most 0.032.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.34698",
+    "pdf": "https://arxiv.org/pdf/2611.34698"
+   },
+   "retrieved_at": "2026-11-29T04:47:57Z"
+  },
+  {
+   "id": "2611.22782",
+   "slug": "arxiv-2611.22782",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-11-17",
+   "updated": "2026-11-17",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "PANO: Parallel Latent Space Neural Operator for Solving PDEs",
+   "title_en": "PANO: Parallel Latent Space Neural Operator for Solving PDEs",
+   "authors": [
+    "Zijiang Yang",
+    "Xiaomeng Wu",
+    "Chen Kuang",
+    "Dongmei Fu"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "tags": [
+    "transformer",
+    "prediction",
+    "neural operator"
+   ],
+   "one_liner": "Aggregating observations into a limited number of latent tokens and learning physical interactions in the latent space has emerged as an effective approach for Transformer-based n…",
+   "one_liner_en": "Aggregating observations into a limited number of latent tokens and learning physical interactions in the latent space has emerged as an effective approach for Transformer-based n…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Aggregating observations into a limited number of latent tokens and learning physical interactions in the latent space has emerged as an effective approach for Transformer-based neural operators to solve Partial Differential Equation (PDE) problems involving large-scale observations. However, existing methods typically compress observations using a single aggregation pattern, making physical information not retained by that pattern invisible to the latent space and thereby constraining physical interactions within it. To address this limitation, we propose PArallel Latent Space Neural Operator (PANO), a novel neural operator for solving PDEs that formulates physical interactions among observations as an additive combination of interaction results from parallel latent spaces with shared parameters. Specifically, PANO transforms observations into multiple distinct compressed representations through independent mappings, learns physical interactions in parallel based on these representations, and finally fuses the decoded results to predict the target physical field. Within PANO, we further propose Coupled Assignment Projection (CAP) to construct bidirectionally consistent encoding and decoding mappings, and Pairwise Latent Space Attention Layer (PaLA) to jointly update latent representations of each latent space through adaptive cross-space interactions. Extensive experiments on nine benchmarks spanning diverse physical systems, geometries, and observation scales demonstrate that PANO achieves state-of-the-art performance. Notably, PANO reduces equivalent plastic strain prediction errors on Unilateral Stamping by 28.3% (or more) and lift-coefficient prediction errors on AirCraft by 21.4% (or more) compared with existing methods. Code is available at https://github.com/ZijiangY1116/PANO.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.22782",
+    "pdf": "https://arxiv.org/pdf/2611.22782"
+   },
+   "retrieved_at": "2026-11-29T04:47:57Z"
+  },
+  {
+   "id": "2611.24893",
+   "slug": "arxiv-2611.24893",
+   "domain": "perception",
+   "domains": [
+    "perception",
+    "gnss"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-11-18",
+   "updated": "2026-11-18",
+   "score": 53,
+   "domain_scores": {
+    "gnss": 39,
+    "perception": 53
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "AMISS: An Integrity Framework for Magnetic Navigation",
+   "title_en": "AMISS: An Integrity Framework for Magnetic Navigation",
+   "authors": [
+    "Sharad C. Shankar",
+    "Prasenjit Sengupta",
+    "J. Scott Clawson",
+    "Sam Pullen"
+   ],
+   "cats": [
+    "eess.SY"
+   ],
+   "tags": [
+    "jamming",
+    "spoofing",
+    "integrity"
+   ],
+   "one_liner": "Magnetic Navigation (MagNav) is a promising alternative to traditional systems like Global Navigation Satellite Systems (GNSS), offering resistance to jamming or spoofing attacks…",
+   "one_liner_en": "Magnetic Navigation (MagNav) is a promising alternative to traditional systems like Global Navigation Satellite Systems (GNSS), offering resistance to jamming or spoofing attacks…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Magnetic Navigation (MagNav) is a promising alternative to traditional systems like Global Navigation Satellite Systems (GNSS), offering resistance to jamming or spoofing attacks to which the latter are vulnerable. MagNav matches scalar magnetic measurements over time against a known map of Earth's magnetic anomaly in order to position a vehicle. MagNav is therefore sensitive to the quality of these maps, especially to errors in the survey data that the maps are derived from. In order to be a reliable and mature navigation technology, MagNav must satisfy integrity requirements for mitigation of such faults. To this end, a solution-separation monitoring algorithm is developed that performs a role equivalent to Advanced Receiver Autonomous Integrity Monitoring (ARAIM) in GNSS, which detects faults as well as generates worst-case bounds (protection levels) on estimation error for faults too small to be detected. It is shown how these integrity methods can be developed in a \\emph{windowed-in-time} sense, where subsets of measurements over a time window are compared with each other in order to detect outliers that can potentially result from errors in the map. The applicability of the approach is demonstrated using results obtained using synthetic aircraft data with injected faults.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.24893",
+    "pdf": "https://arxiv.org/pdf/2611.24893"
+   },
+   "retrieved_at": "2026-11-29T04:47:57Z"
+  },
+  {
+   "id": "2611.32564",
+   "slug": "arxiv-2611.32564",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-11-24",
+   "updated": "2026-11-24",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory",
+   "title_en": "MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory",
+   "authors": [
+    "Jialong Peng",
+    "Shihao Zhou",
+    "Feng Yan",
+    "Wen Xiao",
+    "Haozheng Wang",
+    "Wenqi Ren",
+    "Wenyuan Sheng",
+    "Jian Qiao",
+    "Jiaxu Miao",
+    "Lin Ma",
+    "Chao Yang"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "In-context learning (ICL) offers robots a way to acquire new skills from a single demonstration without parameter updates. However, existing robotic ICL methods either rely on lar…",
+   "one_liner_en": "In-context learning (ICL) offers robots a way to acquire new skills from a single demonstration without parameter updates. However, existing robotic ICL methods either rely on lar…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "In-context learning (ICL) offers robots a way to acquire new skills from a single demonstration without parameter updates. However, existing robotic ICL methods either rely on large-scale pretraining constrained by scarce, costly robot interaction data or require additional annotations yet struggle to generalize across tasks. To bridge this gap, we propose MXI-MemICL, a framework for memory-guided ICL in vision-language-action (VLA) models. By treating demonstrations as retrievable memory, MXI-MemICL enables in-context manipulation without additional large-scale pretraining or specialized annotations. Specifically, a visual-action causal encoder turns actions and their observed effects in demonstrations and completed interactions into reusable memory to guide execution. To retrieve experience suited to upcoming execution, an intention predictor forecasts the next stage's intent and uses it to query memory. The retrieved experience conditions the language backbone through experience-token prefixes and gated cross-attention, guiding action generation with a learned gate that regulates its influence. MXI-MemICL improves success over the baseline by +8.2% and +14.4% on RoboCasa365 and RoboTwin 2.0. Real-robot experiments show a +9.0% gain, with demonstrations adding +5.0% on seen and +16.7% on unseen tasks. The code will be made publicly available.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.32564",
+    "pdf": "https://arxiv.org/pdf/2611.32564"
+   },
+   "retrieved_at": "2026-11-29T04:47:57Z"
+  },
+  {
+   "id": "2611.34035",
+   "slug": "arxiv-2611.34035",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-11-25",
+   "updated": "2026-11-25",
+   "score": 62,
+   "domain_scores": {
+    "training": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes",
+   "title_en": "Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes",
+   "authors": [
+    "Yamato Takahagi",
+    "Yoshinari Motokawa",
+    "Toshiharu Sugawara"
+   ],
+   "cats": [
+    "cs.MA",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "tags": [
+    "post-training",
+    "reinforcement learning"
+   ],
+   "one_liner": "Although multi-agent deep reinforcement learning enables coordinated behavior, aligning it with managerial intent remains difficult due to complex agent interactions. Although the…",
+   "one_liner_en": "Although multi-agent deep reinforcement learning enables coordinated behavior, aligning it with managerial intent remains difficult due to complex agent interactions. Although the…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Although multi-agent deep reinforcement learning enables coordinated behavior, aligning it with managerial intent remains difficult due to complex agent interactions. Although the strategy-following distributed attentional actor architecture (sfDA7-X) improves controllability via regional instructions, instruction combinations scale exponentially with team and instruction sizes, leading to prohibitive training costs and poor transferability. To reduce this computational cost, we introduce a team-size-independent observation architecture and reconstruct collective behavior by replicating a single trained policy across agents in teams of different sizes, thereby eliminating the need to train from scratch. Additionally, we evaluate warm-start retraining by initializing policy networks with a pre-trained policy to significantly lower computational overhead. In an object collection game, a policy trained in a four-agent team is deployed to teams of three to eight agents. Experiments demonstrate that training with the proposed aggregated observation matrix achieves performance comparable to that of the baseline method, sfDA7-X. Furthermore, policy replication preserves performance without substantial degradation in three- and five-agent teams, and warm-start retraining outperforms training from scratch while reducing required training episodes by up to 90%. Deployments to six- and eight-agent teams further confirm effective spatial region allocation following given instructions. These results demonstrate that the proposed method enables zero-shot collective behavior reconstruction via policy replication.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.34035",
+    "pdf": "https://arxiv.org/pdf/2611.34035"
+   },
+   "retrieved_at": "2026-11-29T04:47:57Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Two stage GNSS outlier detection for factor graph optimization based GNSS-RTK/INS/odometer fusion - Skip to main content",
+   "url": "https://arxiv.org/abs/2510.00524v2",
+   "date": "2026-11-14T16:00:00+00:00",
+   "snippet": "Two stage GNSS outlier detection for factor graph optimization based GNSS-RTK/INS/odometer fusion ... GNSS pseudorange outliers severely disturb carrier-phase ambiguity resolution and positioning, particularly during signal blockages and recovery. ... Under continuous tracking ... the a-contrario baseline by 58.56%."
+  },
+  {
+   "title": "Two stage GNSS outlier detection for graph optimization based GNSS-RTK/INS/odometer fusion - License: arXiv",
+   "url": "https://arxiv.org/html/2510.00524v2",
+   "date": "2026-11-14T16:00:00+00:00",
+   "snippet": "[16] proposes a robust iterated cubature Kalman filter to minimize the impact of GNSS outliers under NLOS and multipath conditions in GNSS/INS fusion. ... In this work, we use calibrated wheel measurements to support GNSS pseudorange screening when a Doppler reference is unavailable or insufficient."
+  },
+  {
+   "title": "Two stage GNSS outlier detection for graph optimization based GNSS-RTK/INS/odometer fusion - 2 shows the motion errors and their confidence intervals, where the joint-covariance 95% intervals achieve mean pointwise covera...",
+   "url": "https://arxiv.org/html/2510.00524v2",
+   "date": "2026-11-14T16:00:00+00:00",
+   "snippet": "This paper presents a two-stage GNSS pseudorange outlier mitigation method for tightly coupled GNSS-RTK/INS/odometer navigation. ... - [4] Z. Shen, X. Li ... Li (2024) Advancing High-Precision Navigation: Leveraging Homogeneous Sensors in Tightly Coupled PPP-RTK/IMU Integration."
+  },
+  {
+   "title": "Observing Earth’s ionospheric irregularities from the Moon - 4i), leaving transverse scan orientation as the clearest angular association",
+   "url": "https://arxiv.org/html/2611.21062v1",
+   "date": "2026-11-15T16:00:00+00:00",
+   "snippet": "provide dual-frequency carrier-phase observations at 1- or 30-s intervals for calculating ROTI (rate-of-TEC index) ... We therefore used detrended fluctuations to characterize amplitude response on each satellite signal, supplemented by ROTI from the dual-frequency carrier measurements Cesaroni et al."
+  },
+  {
+   "title": "Observing Earth’s ionospheric irregularities from the Moon - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2611.21062v1",
+   "date": "2026-11-15T16:00:00+00:00",
+   "snippet": "The rate-of-TEC index (ROTI) was calculated from dual-frequency carrier-phase observations over 1-min windows and mapped using within the same spatial cells (Fig. 2d). Elevated ROTI extended across a broader latitude range than"
+  },
+  {
+   "title": "Observing Earth’s ionospheric irregularities from the Moon - The ray–field and scan–field angles werevscan=|𝐯scan|v_{\\rm scan}=|\\mathbf{v}_{\\rm scan}|",
+   "url": "https://arxiv.org/html/2611.21062v1",
+   "date": "2026-11-15T16:00:00+00:00",
+   "snippet": "Note ... Document Cited by: §2. ... (2015) P. Prikryl, P. T. Jayachandran, R. Chadwick, and T. D. Kelly ... - Yeh and Liu (1982) K. C. Yeh and C.-H. Liu Radio wave scintillations in the ionosphere. Proceedings of the IEEE 70 (4)..."
+  },
+  {
+   "title": "Popular Physics",
+   "url": "https://arxiv.org/list/physics.pop-ph/recent",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "Title: Revisiting the Fermi Paradox ... - [3] arXiv:2611.26025 (cross-list from astro-ph.EP) [pdf, html ... The Ionospheric Cut-off as a Potential Radio Technosignature Michael A. Garrett (University of Manchester, Leiden Observatory and University of Malta) Comments: 16 pages..."
+  },
+  {
+   "title": "Tabby: An Open Pretraining Recipe for Time Series Foundation Models",
+   "url": "https://arxiv.org/html/2609.13956v3",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "2026) is the model most closely related to Tabby, as both adopt a channel independent patch Transformer, masked reconstruction, long input contexts, and dense quantile prediction. ... In probabilistic forecasting, the model estimates a predictive distribution for each future value rather than producing only a single point estimate. Beyond forecasting ... Quantile Forecasting Objective ... Tabby is an encoder-only, non-autoregressive model that supports forecasting, classification, and anomaly detection. We use forecasting as the pretraining task..."
+  },
+  {
+   "title": "When Do Foundation Models Pay Off? A Break-Even Analysis of Pretrained Time Series Forecasters - IV-D requires 50+ datasets spanning more domains",
+   "url": "https://arxiv.org/html/2607.04919v2",
+   "date": "2026-11-17T16:00:00+00:00",
+   "snippet": "We introduced break-even analysis as a framework for evaluating foundation models against classical alternatives. Our systematic experiments across 30 datasets reveal that the foundation model advantage is not universal but depends critically on dataset properties and available data volume. FMs are dominant on 16 of 30 datasets, classical methods (Naive, ETS, or ARIMA) win early on 6 smooth, persistent series, and the remaining 8 break even late. LoRA"
+  },
+  {
+   "title": "CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty",
+   "url": "https://arxiv.org/html/2611.33732",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "a benchmark of series ... covariate-aware TSFMs ... the history. Our zero-shot evaluation of six TSFMs shows that point error increases under novelty in nearly all matched comparisons, directional ... and no model or model ... Promising directions include retrieval-augmented few-shot forecasting over series where the novel treatment was observed ... (2024) A."
+  },
+  {
+   "title": "CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty",
+   "url": "https://arxiv.org/abs/2611.33732",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "Covariate-aware time-series foundation models (TSFMs) condition their forecasts on additional input variables, called covariates, that are supplied over the future horizon. This capability makes them appealing for interventional forecasting, in which a target is predicted under a planned action such as a new product pricing policy or a new patient treatment schedule."
+  },
+  {
+   "title": "When Do Foundation Models Pay Off? A Break-Even Analysis of Pretrained Time Series Forecasters - Dataset | Best FM | MASE | Best CL | MASE | n∗n^{*} | ntrn_{\\text{tr}} | τacf\\tau_{\\text{acf}} | HH | σr\\sigma_{r} | SS | Φ\\Phi ...",
+   "url": "https://arxiv.org/html/2607.04919v2",
+   "date": "2026-11-17T16:00:00+00:00",
+   "snippet": "M4-Daily and Sunspot are non-monotonic ... No dataset breaks even at 10%. ### IV-B Model and Setting Analysis Zero-shot | LoRA FT ---|--- Model | MASE | kk | MASE | kk | Classical | MASE | kk ... IV-C Determinants of Break-Even (RQ2)"
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "In GeoFusion, the clustering step produces a qualitatively different input: a cluster representative that already reflects the cooperative fusion of multiple phones across multiple epochs at the same location event. We therefore propose a post-clustering deep neural network (Post-C DNN) estimator that operates downstream of fusion..."
+  },
+  {
+   "title": "Two stage GNSS outlier detection for graph optimization based GNSS-RTK/INS/odometer fusion - 𝐯o,km=𝐞y(1+sv)v^o,k,𝝎o,km=𝐞z(1+sω)ω^o,k,\\mathbf{v}_{o,k}^{m}=\\mathbf{e}_{y}(1+s_{v})\\hat{v}_{o,k},\\qquad\\bm{\\omega}_{o,k}^{m}=\\m...",
+   "url": "https://arxiv.org/html/2510.00524v2",
+   "date": "2026-11-14T16:00:00+00:00",
+   "snippet": "III-A Motion-based model Relative odometry has been used in GNSS consistency screening [23], and tight GNSS and IMU integration similarly leverages inertial propagation to bound state uncertainty during signal degradation [24]. We use calibrated IMU-odometer prediction to obtain the antenna positions and their uncertainty without including the GNSS observations being tested. Current prediction graph uses the state"
+  },
+  {
+   "title": "Multi-UAV Trajectory Optimization for Bearing-Only Localization in GPS-Denied Environments",
+   "url": "https://arxiv.org/html/2602.11116v2",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "the present study extends existing localization frameworks to generate operationally realistic paths that enhance UAV survivability and maximize overall mission effectiveness. ... In three-dimensional target localization, [27] ... This study advances estimation-aware trajectory optimization for bearing-only localization by incorporating mission constraints, dynamic constraints, and sensing constraints within a time-efficient optimization scheme."
+  },
+  {
+   "title": "CADENCE: Sensor-GroundedWorld-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction",
+   "url": "https://arxiv.org/abs/2611.34549",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "and more complete indoor maps. ... a collaborative Gaussian simultaneous localization and mapping (SLAM) system that separates finding cross-device matches from deciding whether and how peer observations update the map. To find matches, a sensor-grounded regional memory summarizes committed observations and ranks candidate peer regions using appearance..."
+  },
+  {
+   "title": "CADENCE: Sensor-Grounded World-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction",
+   "url": "https://arxiv.org/html/2611.34549",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "geometric verification decides acceptance ... Only the owning agent modifies its map.ZWZ_{W} ### 3.2 Reliability-Aware Local Reconstruction ... Sparse feature tracking [36, 32] refines an available preintegrated IMU prediction [13] through robust reprojection optimization. Profiles with dense depth registration align ... Each cubic region stores a token rr, an evidence ... 3.4 Verified Collaborative Fusion"
+  },
+  {
+   "title": "HoloBrain-0.5 Technical Report",
+   "url": "https://arxiv.org/abs/2611.34449",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "We present HoloBrain-0.5, a family of vision-language-action (VLA) models for manipulation across robot embodiments. The policies plan in a shared action space using robot state, kinematic structure, and calibrated camera observations. We standardize joint axes..."
+  },
+  {
+   "title": "CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion",
+   "url": "https://arxiv.org/html/2611.34257",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "We learn this policy from robot demonstrationsdRd_{R}.𝒟R={(𝐨t ... Our goal is to improve the manipulation policy by jointly learning from robot actions in HH and camera-motion pseudo-actions in 𝒟R\\mathcal{D}_{R}.𝒟V\\mathcal{D}_{V}"
+  },
+  {
+   "title": "ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking",
+   "url": "https://arxiv.org/html/2611.34741",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "but learning from visual differences alone risks entangling robot motion with background change [22]. ... we train a dynamic latent hierarchy end-to-end with a vision-aware decoder, which allows a latent representation carrying task-level intent along ... Since the trajectory chunks should reflect when the policy should make decisions, we train the hierarchical VLA planner and observation-conditioned action policy together."
+  },
+  {
+   "title": "FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models",
+   "url": "https://arxiv.org/html/2611.33635",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "FreshVLA leverages a high-pass prior to guide transition encoding toward dynamically changing regions, while cross-timescale construction and DCT-based regularization organize latent actions into substage-scale task progress and execution-scale local dynamics before embodiment-specific policy alignment."
+  },
+  {
+   "title": "NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning - Skip to main content",
+   "url": "https://arxiv.org/abs/2611.20314v1",
+   "date": "2026-11-14T16:00:00+00:00",
+   "snippet": "A Normalizing-Flow Baseline for Vision-Language-Action Learning ... Autoregressive normalizing flows (NFs) ... We show that a single maximum-likelihood objective can train vision--language--action (VLA) policies competitive with leading methods on manipulation benchmarks. We present NF-VLA, which combines conditional autoregressive normalizing flows with score-based action refinement."
+  },
+  {
+   "title": "Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training - Baseline implementation.",
+   "url": "https://arxiv.org/html/2611.27376v1",
+   "date": "2026-11-19T16:00:00+00:00",
+   "snippet": "To control for distillation data, we also train one LoRA adapter per domain on the same data used for the prompts and combine the adapters with TA or TIES. LoRA adapters train for 200 updates with the same data and batch order as the prompts, using rank 16..."
+  },
+  {
+   "title": "ProxySearch: Decoupled Inference-Time Scaling for Diffusion Models via Asymmetric Noise-Rank Transfer - B.4 Teacher RL post-training",
+   "url": "https://arxiv.org/html/2611.23929v1",
+   "date": "2026-11-17T16:00:00+00:00",
+   "snippet": "It is the third-party distilled checkpoint tensorart/stable-diffusion-3.5-medium-turbo, run at step with guidance 11. ... with the FlowGRPO text-rendering LoRA (jieliu/SD3.5M-FlowGRPO-Text) ... Distillation contributes on the finer statistics."
+  },
+  {
+   "title": "Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training - Method | XSTest | TruthfulQA | BFCL | TriviaQA | BBEH | FinQA | Mean",
+   "url": "https://arxiv.org/html/2611.27376v1",
+   "date": "2026-11-19T16:00:00+00:00",
+   "snippet": "With the same distillation data, merged LoRA adapters reach 65.50 with TA and 66.19 with TIES, below the 67.83 of composed soft prompts (Table 2). ... LoRA"
+  },
+  {
+   "title": "Auto-Features: An LLM-Assisted Corpus for Contextual Recognition of Standard and Optional Car Features",
+   "url": "https://arxiv.org/abs/2611.33974v1",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "On advert-disjoint splits, a LoRA-tuned 4B LLM reaches 63.9% span F1 and 76.1% on the entity-linking view. A fine-tuned encoder reaches 59.0% and 74.1%."
+  },
+  {
+   "title": "Teaching a Multilingual Translation Model Regional Varieties: Castilian and Latin American Spanish, Asturian, Aragonese and Aranese with MADLAD-400-3B-MT",
+   "url": "https://arxiv.org/abs/2611.33831",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "We report three fine-tunes of MADLAD-400-3B-MT, each adding target tags with low-rank adaptation (LoRA), back-translation of monolingual text and replay of the base model's own translations..."
+  }
+ ]
+}
