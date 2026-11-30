@@ -1,0 +1,652 @@
+{
+ "edition": {
+  "date": "2026-11-30",
+  "number": 20,
+  "title": "2026-11-30 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 9 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 9 篇，覆盖 GNSS 高精度定位、时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "gnss",
+    "title": "GNSS 高精度定位 · 1 篇",
+    "text": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized bias…"
+   },
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Mind the Domain Gap: Post-Training Robustness Is Geometrically Selective"
+   }
+  ],
+  "stats": [
+   {
+    "value": "9",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "5",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-11-30T05:26:24Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2611.36368",
+   "slug": "arxiv-2611.36368",
+   "domain": "gnss",
+   "domains": [
+    "gnss"
+   ],
+   "lenses": [],
+   "date": "2026-11-26",
+   "updated": "2026-11-26",
+   "score": 54,
+   "domain_scores": {
+    "gnss": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases",
+   "title_en": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases",
+   "authors": [
+    "Ruifeng Zhang",
+    "Yunxin Zhang"
+   ],
+   "cats": [
+    "math.OC"
+   ],
+   "tags": [
+    "ambiguity resolution",
+    "gnss positioning"
+   ],
+   "one_liner": "Precise baseline estimation in carrier-phase positioning with global navigation satellite systems (GNSS) depends on resolving the integer ambiguity vector. Conventional integer le…",
+   "one_liner_en": "Precise baseline estimation in carrier-phase positioning with global navigation satellite systems (GNSS) depends on resolving the integer ambiguity vector. Conventional integer le…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Precise baseline estimation in carrier-phase positioning with global navigation satellite systems (GNSS) depends on resolving the integer ambiguity vector. Conventional integer least squares derives its float solution and search metric from nominal weighted least squares (WLS). Heavy-tailed errors and localized biases can distort the float estimate under fixed nominal weights, so we compare weighting rules under a common integer search. Paired simulations compare WLS, four iteratively reweighted least-squares (IRLS) rules and regularized Gaussian-mixture weighting across error laws, satellite geometries and bias durations. Adaptive weighting improves full-vector recovery over WLS at every tested duration under Gaussian-mixture or Cauchy errors. WLS recovers more vectors in some longer-bias cases with Gaussian or Student-$t_3$ background noise. In 493 ten-epoch windows from one measured short baseline on two dates, we add sparse Gaussian-mixture errors in original-order Cholesky-whitened coordinates. Huber and Cauchy IRLS match the internal reference vector in 96.3% and 96.1% of windows, compared with 9.7% for WLS and 92.1% for iterative data snooping followed by integer least squares. Before screening, the 95th-percentile baseline error relative to the header-coordinate benchmark is 6.3 cm for Huber and 198.0 cm for WLS. Further tests show that whitening can alter IRLS recovery and acceptance. Under frozen cross-date thresholds, methods can rank differently by recovery and by the fraction of windows yielding accepted baselines within 10 cm of the benchmark. For short-baseline GNSS positioning, weighting rules should therefore be evaluated with the intended whitening and screening procedures to determine how often they yield accurate fixed baselines.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.36368",
+    "pdf": "https://arxiv.org/pdf/2611.36368"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  },
+  {
+   "id": "2611.33732",
+   "slug": "arxiv-2611.33732",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [],
+   "date": "2026-11-25",
+   "updated": "2026-11-25",
+   "score": 54,
+   "domain_scores": {
+    "ml": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty",
+   "title_en": "CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty",
+   "authors": [
+    "Wenhao Pan",
+    "Ravi Kiran Selvam",
+    "Michael W. Mahoney",
+    "Mayank Jauhari",
+    "Mengfei Cao",
+    "Dmitry Efimov",
+    "Boris N. Oreshkin"
+   ],
+   "cats": [
+    "cs.LG",
+    "stat.ME"
+   ],
+   "tags": [
+    "forecasting",
+    "time series"
+   ],
+   "one_liner": "Covariate-aware time-series foundation models (TSFMs) condition their forecasts on additional input variables, called covariates, that are supplied over the future horizon. This c…",
+   "one_liner_en": "Covariate-aware time-series foundation models (TSFMs) condition their forecasts on additional input variables, called covariates, that are supplied over the future horizon. This c…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Covariate-aware time-series foundation models (TSFMs) condition their forecasts on additional input variables, called covariates, that are supplied over the future horizon. This capability makes them appealing for interventional forecasting, in which a target is predicted under a planned action such as a new product pricing policy or a new patient treatment schedule. We refer to covariates that encode such actions as treatment covariates. Current covariate-aware TSFMs, however, are trained on observed patterns, and their behavior is unclear when future treatment covariates fall outside the range seen in the history. Examples include a numerical treatment that leaves its historical range and a categorical treatment that takes a previously unseen policy. We call this practically common setting covariate novelty, and note that it is not systematically represented in existing benchmarks. We introduce an operational definition of covariate novelty and use it to construct CovNovBench, a benchmark of 88,476 evaluation series generated or filtered from four simulator-based and real-world datasets. The benchmark spans categorical and numerical treatment covariates as well as stable and trending targets. We evaluate six covariate-aware TSFMs zero-shot using point and directional accuracy metrics. No model is consistently reliable in our benchmark: point error almost always increases under covariate novelty, directional performance changes non-uniformly, and the best observed model varies across datasets and metrics. CovNovBench provides a systematic testbed for developing TSFMs that forecast more reliably under covariate novelty.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.33732",
+    "pdf": "https://arxiv.org/pdf/2611.33732"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  },
+  {
+   "id": "2611.35334",
+   "slug": "arxiv-2611.35334",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-11-25",
+   "updated": "2026-11-25",
+   "score": 55,
+   "domain_scores": {
+    "perception": 55
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
+   "title_en": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
+   "authors": [
+    "Ana Gómez-Espinosa",
+    "José Luis Torres-Moreno",
+    "José Luis Blanco-Claraco"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "lidar"
+   ],
+   "one_liner": "Real-world benchmarks for LiDAR-inertial odometry (LIO) measure estimators against a reference that is itself an estimate (GNSS/INS, motion capture or a laser scan). At centimeter…",
+   "one_liner_en": "Real-world benchmarks for LiDAR-inertial odometry (LIO) measure estimators against a reference that is itself an estimate (GNSS/INS, motion capture or a laser scan). At centimeter…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Real-world benchmarks for LiDAR-inertial odometry (LIO) measure estimators against a reference that is itself an estimate (GNSS/INS, motion capture or a laser scan). At centimeter level, discrepancies cannot be confidently attributed to the method, the reference or the sensor model. We present MVSim-LIO, a simulated LIO benchmark whose ground truth is exact by construction: the trajectory is the simulator's input, and the map is the geometry the sensors observe. Fifteen worlds, from streets and a tunnel to a forest and multi-level buildings, are traversed by 30 six-degrees-of-freedom trajectories (20.1 km) of five carriers (car, ground robot, legged robot, quadruped and hand-held rig). A ray-traced spinning LiDAR with per-point timestamps and semantic labels, and a motion-consistent 200 Hz IMU, are rendered in paired variants sharing the motion and random draws: global or rolling shutter, three LiDAR models, and three noise levels, up to a realistic error model (range noise, beam footprint, mixed returns, dropouts and per-ring calibration errors) with most parameter ranges from real LiDARs. We evaluate eight LiDAR-only and LIO configurations with trajectory and map metrics. Over Gaussian range noise, the realistic error model raises the APE of three methods by about a third and of the others by at most 16%, and changes the ranking little; de-skewing absorbs most of the rolling shutter; and most failures occur in two degenerate scenes, an open field and a tunnel. The data may also serve learning-based methods needing exact ground truth with realistic sensor errors. Data and tools are released at https://github.com/MOLAorg/mvsim_lio_benchmark",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.35334",
+    "pdf": "https://arxiv.org/pdf/2611.35334"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  },
+  {
+   "id": "2611.25251",
+   "slug": "arxiv-2611.25251",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "sim2real",
+    "multimodal"
+   ],
+   "date": "2026-11-18",
+   "updated": "2026-11-18",
+   "score": 90,
+   "domain_scores": {
+    "embodied": 90,
+    "training": 38
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation",
+   "title_en": "WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation",
+   "authors": [
+    "Qianzhong Chen",
+    "Muyuan Lin",
+    "Yuyin Sun",
+    "Mac Schwager",
+    "Cheng-Hao Kuo",
+    "Roberto Martín-Martín"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "world model",
+    "reinforcement learning",
+    "sim-to-real"
+   ],
+   "one_liner": "Reinforcement learning (RL) can improve vision-language-action (VLA) policies beyond imitation, but humanoid exploration is unsafe and simulator RL can exploit residual sim-to-rea…",
+   "one_liner_en": "Reinforcement learning (RL) can improve vision-language-action (VLA) policies beyond imitation, but humanoid exploration is unsafe and simulator RL can exploit residual sim-to-rea…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Reinforcement learning (RL) can improve vision-language-action (VLA) policies beyond imitation, but humanoid exploration is unsafe and simulator RL can exploit residual sim-to-real gaps. We present WEVO, a teleoperation-free framework for post-training a whole-body humanoid VLA in an action-conditioned video world model (WM). Simulated manipulation and locomotion play data improve contact-dynamics and viewpoint-change prediction. A VLA trained on synthetic demonstrations collects 20 autonomous real robot rollouts per task to align the WM with deployment observations. The VLA, whole-body controller (WBC), and video WM then form a closed-loop RL environment with dense progress rewards. Across three real robot tasks, play data improves every evaluated WM metric and downstream policy success; video WM RL raises mean success from 23.3% to 75.0%, compared with 48.3% for real robot RL. We therefore leverage the complementary strengths of both environments: simulation provides policy initialization and broad coverage, while the video WM offers a deployment-aligned environment for policy improvement. Project website: https://qianzhong-chen.github.io/wevo.github.io/.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.25251",
+    "pdf": "https://arxiv.org/pdf/2611.25251"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  },
+  {
+   "id": "2611.36453",
+   "slug": "arxiv-2611.36453",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-11-26",
+   "updated": "2026-11-26",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Mind the Domain Gap: Post-Training Robustness Is Geometrically Selective",
+   "title_en": "Mind the Domain Gap: Post-Training Robustness Is Geometrically Selective",
+   "authors": [
+    "Yifan Jiang",
+    "Jian Wu",
+    "Dongyuan Li",
+    "Ru Peng",
+    "Zhenyu Wei",
+    "Yue Zhang"
+   ],
+   "cats": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "reinforcement learning"
+   ],
+   "one_liner": "Continually adapting Large Language Models (LLMs) requires acquiring new capabilities without erasing old ones. Recent studies suggest that reinforcement learning (RL) can preserv…",
+   "one_liner_en": "Continually adapting Large Language Models (LLMs) requires acquiring new capabilities without erasing old ones. Recent studies suggest that reinforcement learning (RL) can preserv…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Continually adapting Large Language Models (LLMs) requires acquiring new capabilities without erasing old ones. Recent studies suggest that reinforcement learning (RL) can preserve learned capabilities better than supervised fine-tuning (SFT). However, these comparisons usually evaluate catastrophic forgetting under a fixed downstream training distribution, leaving unclear whether the apparent advantage of RL is intrinsic to the training method or depends on what the model learns next. We introduce RETENTION PROBE, a controlled framework for studying this interaction. We train SFT and GRPO models on the same mathematical reasoning data from the same base model, and then continue training them on data from three domains: mathematics, code, and summarization. We find that the retention difference between GRPO and SFT depends strongly on the domain of subsequent training. When the subsequent data are mathematical, the two methods retain similar fractions of their learned ability (49.68% vs. 49.98%). With code data, the retention is 84.29% for GRPO vs. 78.03% for SFT, while with summarization data it is 95.02% vs. 72.58%, respectively. The difference between GRPO and SFT retention is 22.73 percentage points larger for summarization than for mathematical interference. We further analyze the parameter changes caused by the two training methods. Although the SFT and GRPO updates point in nearly orthogonal directions, the GRPO update is much more concentrated in a small number of directions. These leading directions contain most of the capability gain, but the learned ability also depends strongly on them. This compressible-yet-fragile structure provides a geometric perspective on our main finding: the robustness of a post-trained capability depends not only on how it was learned, but also on the relationship between that capability and the data used for subsequent training.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.36453",
+    "pdf": "https://arxiv.org/pdf/2611.36453"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  },
+  {
+   "id": "2611.33549",
+   "slug": "arxiv-2611.33549",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-11-24",
+   "updated": "2026-11-24",
+   "score": 54,
+   "domain_scores": {
+    "ml": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "FokasNets: Completing missing boundary data in Physics-Informed Neural Networks and Operators via the Global Relation",
+   "title_en": "FokasNets: Completing missing boundary data in Physics-Informed Neural Networks and Operators via the Global Relation",
+   "authors": [
+    "Kyriakos C. Georgiou",
+    "Khemraj Shukla",
+    "Athanassios S. Fokas",
+    "George Em Karniadakis"
+   ],
+   "cats": [
+    "math.NA",
+    "cs.LG"
+   ],
+   "tags": [
+    "neural network",
+    "physics-informed"
+   ],
+   "one_liner": "We introduce FokasNets, a framework that combines Physics-Informed Neural Networks (PINNs) and operators (PINOs) with the Global Relation (GR) formulation of the Fokas method (als…",
+   "one_liner_en": "We introduce FokasNets, a framework that combines Physics-Informed Neural Networks (PINNs) and operators (PINOs) with the Global Relation (GR) formulation of the Fokas method (als…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We introduce FokasNets, a framework that combines Physics-Informed Neural Networks (PINNs) and operators (PINOs) with the Global Relation (GR) formulation of the Fokas method (also referred to as the Unified Transform), for mixed boundary problems. The general framework considers lifted representations of the neural network models, where the Dirichlet boundary conditions are imposed by construction and the neural network learns the interior correction. The Global Relation is used as an additional solve during training that provides the missing boundary conditions to the lifted neural network, making training more efficient and accurate in the interior and on the boundary. We develop the construction of FokasNets for elliptic and evolution PDEs (Fokas-PINNs), and the corresponding PDE solution operator problems (Fokas Operator Networks - FONets), using the Global Relation formulations for these PDE classes. Furthermore, we develop the necessary theoretical framework for FokasNets, including error and stability analysis and show that FokasNets are universal approximators. We provide comprehensive numerical experiments, using examples with manufactured solutions and literature benchmarks. Compared to standard PINNs and Physics-Informed DeepONets and their lifted versions, FokasNets achieve significant improvements in solution accuracy in the interior and boundaries, both for single PDEs and particularly for solution operators, where the improvement reaches multiple orders of magnitude and fixed threshold errors are reached faster during training.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.33549",
+    "pdf": "https://arxiv.org/pdf/2611.33549"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  },
+  {
+   "id": "2611.25279",
+   "slug": "arxiv-2611.25279",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-11-18",
+   "updated": "2026-11-18",
+   "score": 53,
+   "domain_scores": {
+    "perception": 53
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Accord: Universal Online Metric Localization and Dense Mapping from one Camera and an IMU",
+   "title_en": "Accord: Universal Online Metric Localization and Dense Mapping from one Camera and an IMU",
+   "authors": [
+    "Jaafar Mahmoud",
+    "Arthur Movsesyan",
+    "Cuong Huynh",
+    "Mikhail Iumanov",
+    "Sergey Zagoruyko",
+    "Sergey Kolyubin"
+   ],
+   "cats": [
+    "cs.CV"
+   ],
+   "tags": [
+    "factor graph",
+    "slam",
+    "localization"
+   ],
+   "one_liner": "Dense metric mapping from a single camera and IMU remains challenging: visual-inertial odometry (VIO) provides metric motion but sparse geometry, whereas feed-forward depth models…",
+   "one_liner_en": "Dense metric mapping from a single camera and IMU remains challenging: visual-inertial odometry (VIO) provides metric motion but sparse geometry, whereas feed-forward depth models…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Dense metric mapping from a single camera and IMU remains challenging: visual-inertial odometry (VIO) provides metric motion but sparse geometry, whereas feed-forward depth models predict dense structure without ensuring metric scale. We present Accord, which constructs an accurate online dense metric map from any camera with an IMU. A VIO filter publishes metric poses, a depth foundation model conditioned on them predicts depth for short keyframe windows, and a factor graph fuses the resulting submaps. Recent work has explored several approaches to this problem. What is essential is the multi-view agreement (Accord), which is considered in SLAM as a source of geometric self-consistency. Accord anchors each keyframe window to metric 3D points triangulated from the filter poses, then exploits bidirectional dense depth agreement between co-visible images to estimate and correct per-image scale errors while preserving the metric scale established by the anchors. Context keyframes further improve depth prediction, and the resulting submaps are fused in a factor graph. We evaluate a single mapping configuration across five public camera-IMU setups and a new Phone-rig/GoPro dataset. With nothing tuned per dataset/setup and every map aligned only by Accord's own trajectory, Accord achieves consistently best/second-best mean F-score at 5 cm on every platform. Accord is open-source along with the phone-rig dataset for the benefit of the research community",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.25279",
+    "pdf": "https://arxiv.org/pdf/2611.25279"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  },
+  {
+   "id": "2611.35981",
+   "slug": "arxiv-2611.35981",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-11-26",
+   "updated": "2026-11-26",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+   "title_en": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+   "authors": [
+    "Yuchen Sun",
+    "Haoyu Wang",
+    "Hang Zhang",
+    "Qihang Yan",
+    "Qi Jia",
+    "Guangtao Zhai"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "manipulation"
+   ],
+   "one_liner": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and C…",
+   "one_liner_en": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and C…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context can become inconsistent across handoffs, limiting fine-grained collaboration within an unfinished objective. We introduce STAGE, an execution framework built on global-local coordination and selective context retention. The VLM planner specifies stages based on observed task progress, each defined by a fixed instruction and a completion criterion. It determines whether to continue the current stage, advance to a new stage, or initiate a recovery stage. Within each stage, the VLM planner coordinates interleaved VLA and code execution at a shared observation interval measured in action steps. STAGE preserves VLA context across executor handoffs within a stage and reinitializes it from the current observation at stage transitions. Experiments on RoboCasa365 and LIBERO-PRO demonstrate that STAGE combines the complementary strengths of VLA policies and code-as-policy programs, outperforming standalone executors and strong agentic baselines. STAGE also achieves performance competitive with recursive self-improvement methods without relying on prior target-task exploration or the resulting memory. Further analysis highlights its potential for coordinating execution across coupled goals.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.35981",
+    "pdf": "https://arxiv.org/pdf/2611.35981"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  },
+  {
+   "id": "2611.36255",
+   "slug": "arxiv-2611.36255",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-11-26",
+   "updated": "2026-11-26",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Investigating the Role of Reasoning Augmentation in Parameter-Efficient Fine-Tuning for Implicit Sentiment Analysis",
+   "title_en": "Investigating the Role of Reasoning Augmentation in Parameter-Efficient Fine-Tuning for Implicit Sentiment Analysis",
+   "authors": [
+    "Hoang Nguyen Minh",
+    "Huy Luu Gia",
+    "Dang Van Thin"
+   ],
+   "cats": [
+    "cs.CL"
+   ],
+   "tags": [
+    "parameter-efficient",
+    "lora",
+    "fine-tuning"
+   ],
+   "one_liner": "Implicit Sentiment Analysis (ISA) demands complex reasoning often absent in standard supervised models. This paper explores the potential of parameter-efficient fine-tuning (PEFT)…",
+   "one_liner_en": "Implicit Sentiment Analysis (ISA) demands complex reasoning often absent in standard supervised models. This paper explores the potential of parameter-efficient fine-tuning (PEFT)…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Implicit Sentiment Analysis (ISA) demands complex reasoning often absent in standard supervised models. This paper explores the potential of parameter-efficient fine-tuning (PEFT) for ISA using Gemma-7B with Low-Rank Adaptation (LoRA). We introduce a reasoning-aware framework that augments training with structured linguistic rationales distilled from GPT-4o. Experiments on SemEval-2014 benchmarks demonstrate that our framework significantly outperforms BERT-based and prompt-based baselines, achieving parity with 11B-parameter models. Crucially, we identify a domain dependency: while reasoning augmentation enhances performance in subjective contexts (Restaurant) by bridging semantic gaps, it can introduce detrimental noise in objective technical domains (Laptop) through the over-interpretation of factual specifications.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.36255",
+    "pdf": "https://arxiv.org/pdf/2611.36255"
+   },
+   "retrieved_at": "2026-11-30T05:23:41Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases",
+   "url": "https://arxiv.org/abs/2611.36368",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "# Title:Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases\nHeavy-tailed errors and localized biases can distort the float estimate under fixed nominal weights, so we compare weighting rules under a common integer search.\nbackground noise....Further tests show that whitening can alter IRLS recovery and acceptance....For short-baseline GNSS positioning, weighting rules should therefore be evaluated with the intended whitening and screening procedures to determine how often they yield accurate fixed baselines."
+  },
+  {
+   "title": "Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory - The software and supporting documentation are an excellent resource for understanding GNSS architecture and processing strategie...",
+   "url": "https://arxiv.org/html/2610.40363v2",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Ambiguity resolution plays an important role in high-precision applications. Once the ambiguities in the carrier phase measurements are fixed, the carrier phase becomes an unambiguous pseudorange and can be accurate at the mm level. gLAB employs a solution procedure called floating ambiguities. Even though the carrier phase ambiguity is nominally integer cycle slips, the ambiguities are estimated by the Kalman filter as real numbers, not integers. This is in part to account for DCBs.\nGNSS Type | GPS "
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "Observing Earth’s ionospheric irregularities from the Moon - 4i), leaving transverse scan orientation as the clearest angular association",
+   "url": "https://arxiv.org/html/2611.21062v1",
+   "date": "2026-11-15T16:00:00+00:00",
+   "snippet": "ROTI and S4S_{4} characterize electron-content disturbances and amplitude scintillation, respectively. The contrast shows that strong lunar amplitude responses can coexist with marked electron-content variability and weak ground amplitude scintillation.\nPrikryl et al. (2015).\nThe amplitude scintillation index and phase scintillation index S4S_{4} are widely used to characterize ionospheric irregularities. They are calculated from high-rate (usually 50 or 100 Hz) intensity and carrier-phase measurements, respectively."
+  },
+  {
+   "title": "Observing Earth’s ionospheric irregularities from the Moon - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2611.21062v1",
+   "date": "2026-11-15T16:00:00+00:00",
+   "snippet": "# Observing Earth’s ionospheric irregularities from the Moon\n###### Abstract\nGround-based Global Navigation Satellite System (GNSS) networks measure path-integrated delays and scintillation from below the ionosphere Mrak et al. (2023). Low-Earth-orbit radio occultation (LEO-RO) provides electron-density profiles and high-rate amplitude and phase observations along limb paths Kursinski et al. (1997);\nThis is consistent with the wavelength dependence of amplitude scintillation:"
+  },
+  {
+   "title": "When Do Foundation Models Pay Off? A Break-Even Analysis of Pretrained Time Series Forecasters - IV-D requires 50+ datasets spanning more domains",
+   "url": "https://arxiv.org/html/2607.04919v2",
+   "date": "2026-11-17T16:00:00+00:00",
+   "snippet": "Our systematic experiments across 30 datasets reveal that the foundation model advantage is not universal but depends critically on dataset properties and available data volume.\nFMs are dominant on 16 of 30 datasets, classical methods (Naive, ETS, or ARIMA) win early on 6 smooth, persistent series, and the remaining 8 break even late.\n Naive on 7,... so FM adoption must be justified against the best of several cheap baselines rather than a single one.\n## References"
+  },
+  {
+   "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2607.01204v2",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "Strong univariate foundation models, such as TiRex,...Multivariate foundation models, including Chronos-2, Moirai, and GTT (Feng et al., 2024), address this limitation but are predominantly based on Transformer architectures....This scaling behavior is fundamentally misaligned with streaming forecasting, where predictions must be updated continuously and efficiently.\nThe model adopts a memory-centric design based on xLSTM, allowing constant-cost state updates as new data arrive. Architecturally,\nHowever,"
+  },
+  {
+   "title": "When Do Foundation Models Pay Off? A Break-Even Analysis of Pretrained Time Series Forecasters - Dataset | Best FM | MASE | Best CL | MASE | n∗n^{*} | ntrn_{\\text{tr}} | τacf\\tau_{\\text{acf}} | HH | σr\\sigma_{r} | SS | Φ\\Phi ...",
+   "url": "https://arxiv.org/html/2607.04919v2",
+   "date": "2026-11-17T16:00:00+00:00",
+   "snippet": "Early break-even (6): classical methods surpass zero-shot FMs with at most 5% of the data (21–6,324 samples) on FRED-MD, Exchange,... Weather,\nThe data point the other way: Early datasets have the lowest noise ratios in the benchmark (median, vs. 0.25 for FM-dominant and 0.44 for Late), and Traffic (σr=0.05\\sigma_{r}=0.05) is FM-dominant."
+  },
+  {
+   "title": "GlucoFM-Bench: Benchmarking Time-Series Foundation Models for Blood Glucose Forecasting",
+   "url": "https://arxiv.org/abs/2606.06881v2",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "We assess eight representative architectures,...Models are evaluated under zero-shot, few-shot, and full-shot protocols, with systematic variation in context length and prediction horizon. Across datasets,... especially Chronos-2 and TimesFM,...Stratified analyses reveal persistent challenges in T1D cohorts and hypo-/hyperglycemic ranges, highlighting the need for evaluation beyond aggregate error metrics. Together, GlucoFM-Bench provides a standardized and reproducible foundation for evaluating, comparing, and improving foundation models for blood glucose forecasting."
+  },
+  {
+   "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+   "url": "https://arxiv.org/abs/2611.31619v1",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "Abstract:A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from the files a board already publishes....this https URL"
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka",
+   "url": "https://arxiv.org/abs/2611.35184v1",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "There are comparatively few 3D driving datasets that capture this type of traffic and the interactions that occur within it....A low-cost sensor rig combines a Livox Mid-360 LiDAR, stereo depth cameras, six RGB cameras and post-processed GNSS/INS ego pose. The released sequences include 3D bounding boxes, per-point labels and instance identities across an 8-class taxonomy, with CNG auto-rickshaws and cycle rickshaws represented as distinct categories."
+  },
+  {
+   "title": "CADENCE: Sensor-GroundedWorld-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction",
+   "url": "https://arxiv.org/abs/2611.34549",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "However, heterogeneous devices introduce degraded observations and unreliable cross-device associations, so a single poor contributor or incorrect match can corrupt the shared Gaussian map. To address this,... a collaborative Gaussian simultaneous localization and mapping (SLAM) system that separates finding cross-device matches from deciding whether and how peer observations update the map. To find matches,... gravity, barometric altitude, and observation quality....Finally,... CADENCE tracks all twelve held-out iPhone scans with a mean absolute trajectory error of 6.98\\,"
+  },
+  {
+   "title": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
+   "url": "https://arxiv.org/abs/2611.35334",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "Abstract:Real-world benchmarks for LiDAR-inertial odometry (LIO) measure estimators against a reference that is itself an estimate (GNSS/INS, motion capture or a laser scan). At centimeter level, discrepancies cannot be confidently attributed to the method, the reference or the sensor model. We present MVSim-LIO, a simulated LIO benchmark whose ground truth is exact by construction:...global or rolling shutter,...de-skewing absorbs most of the rolling shutter;"
+  },
+  {
+   "title": "Integrated Cooperative Localization of Heterogeneous Measurement Swarm: A Unified Adaptive Method - then one can check that𝒖j𝒪j≜[(𝒖j,h𝒪j)T,uj,3𝒪j]T\\bm{u}_{j}^{\\mathcal{O}_{j}}\\triangleq[\\left(\\bm{u}_{j,h}^{\\mathcal{O}_{j}}\\right...",
+   "url": "https://arxiv.org/html/2603.04932v3",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Case 3: and mij=dijm_{ij}=d_{ij}mji=∅m_{ji}=\\varnothing\nSince distance measurement is a scalar, one neighbor can measure and inform the other through communication.dijd_{ij}\nFor this sensing configuration, distance and odometry measurements can also be used to construct a linear observation equation of the form (4) in the constant parameter vector,...h𝒪j,...h}}_{\\mathcal{O}_{i,...h\\mathcal{O}_{i,"
+  },
+  {
+   "title": "ActMem: From Latent Memory Reasoning to Grounded Robotic Action - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2611.25461",
+   "date": "2026-11-18T16:00:00+00:00",
+   "snippet": "However,\nVision-Language-Action Models....Early approaches formulate control as autoregressive prediction over discretized action tokens [40, 16],...However, most VLAs condition on the current observation alone, even when their VLM backbones can process video, and thus cannot recover task-relevant events that are no longer visible.\nAt each decision step, the robot receives a language instruction tt, a current visual observation gg, and a proprioceptive state oto_{t}. In memory-dependent scenarios,"
+  },
+  {
+   "title": "TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation - License: arXiv",
+   "url": "https://arxiv.org/html/2611.25683v1",
+   "date": "2026-11-18T16:00:00+00:00",
+   "snippet": "Vision–Language–Action (VLA) policies generate manipulation actions from visual observations and language instructions [17, 9, 2, 1]. In contact-rich dexterous manipulation, however, the hand often occludes the interaction region, making the onset and evolution of local contact difficult to observe.\nFor example, fingertip pressure is expected to increase when grasping an egg.\nWithin this execution scheme, TACE applies reliability-aware feature corrections to refine replaceable, unexecuted actions."
+  },
+  {
+   "title": "WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-ManipulationThanks: *Work done during an internship at Amazon. - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2611.25251v1",
+   "date": "2026-11-17T16:00:00+00:00",
+   "snippet": "*Work done during an internship at Amazon.\nWhole-body controllers (WBCs) [6, 7] coordinate balance, locomotion, and bimanual control but do not remove this data bottleneck. Real-to-sim-to-real (R2S2R) systems based on 3D Gaussian Splatting (3DGS) [8, 9, 10] instead reconstruct deployment scenes and generate whole-body trajectories without teleoperation.\nWe build WEVO,\n## III Method"
+  },
+  {
+   "title": "FlexWAM: Learning Flexible Visual Routing for World Action Models - License: arXiv",
+   "url": "https://arxiv.org/html/2611.30024",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "Vision-Language-Action (VLA) models [6, 5, 22] and World Action Models (WAMs) [53, 55, 24] commonly use multi-camera observations for robotic manipulation. External cameras provide global workspace context, while wrist cameras capture local gripper–object relationships.\n### 2.1 Vision-Language-Action Models\nBFA [23] and Selective Perception [41] learn camera or modality weights from VLM-assisted importance annotations,"
+  },
+  {
+   "title": "OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2611.30477",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "Flow-based vision-language-action models can benefit from robot experience collected during deployment, but repeatedly acquiring new physical interactions for policy improvement is costly. Offline reinforcement learning provides a natural way to reuse collected experience,\nIn contrast,\n our method resamples candidate actions from the current flow-based VLA and uses only scalar critic values to construct relative policy-improvement signals,\n whereas we study offline post-training of large pretrained VLAs and explicitly address how an offline-trained critic can reliably evaluate actions generated by the evolving policy."
+  },
+  {
+   "title": "MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training - License: arXiv",
+   "url": "https://arxiv.org/html/2611.29254v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "We study its data side in multimodal language model (MLLM) post-training, where heterogeneous operations and cross-round evidence must be coordinated. MM-DataLoop organizes data interventions into five operation families and connects them through an Observe–Diagnose–Plan–Execute–Verify–Reflect cycle with shared rule memory.\nbenchmark outcomes inform subsequent acquisition, synthesis, denoising, and recipe composition.\nMLLM post-training uses instruction corpora alongside efficient adaptation methods such as LoRA [15]."
+  },
+  {
+   "title": "WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation - Equation 1 handles the first on any context; for the second, training contexts are drawn from a mixture of the two closed-loop d...",
+   "url": "https://arxiv.org/html/2611.24011",
+   "date": "2026-11-17T16:00:00+00:00",
+   "snippet": "Task-Specific Improvement and Merging\nFor a task, only a LoRA update gg on top of Δg\\Delta_{g} is trained, which gives a specialist teacher θ0\\theta_{0} with the original high-NFE sampler. We tune two tasks, pushing the box and opening the door, with a window-level variant of DiffusionNFT [71].πTg\\pi^{g}_{\\mathrm{T}}\n##### Policies.\n##### Training contexts.\nWe use the equal mixture by default.η\\eta"
+  },
+  {
+   "title": "LoRAccord: Label-Free Model Merging of LoRA Adapters for Vision-Language Models Trained on Data That Cannot Be Shared",
+   "url": "https://arxiv.org/abs/2611.35640",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "# Title:LoRAccord: Label-Free Model Merging of LoRA Adapters for Vision-Language Models Trained on Data That Cannot Be Shared\nAbstract:Sharing model weights is much easier than sharing data. Hospitals and other data holders fine-tune LoRA adapters of one open vision or vision-language model on data that cannot leave them, and want one adapter that does what all of theirs do, built without moving data or labels and served without a router."
+  },
+  {
+   "title": "Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training - Baseline implementation.",
+   "url": "https://arxiv.org/html/2611.27376v1",
+   "date": "2026-11-19T16:00:00+00:00",
+   "snippet": "#### Baseline implementation.\nTo control for distillation data, we also train one LoRA adapter per domain on the same data used for the prompts and combine the adapters with TA or TIES. LoRA adapters train for 200 updates with the same data and batch order as the prompts, using rank 16,, and learning rate α=32\\alpha=32.\nModel | Merge | AIME24 | LCB v5 | GPQA-D | IFBench | Avg. | Recovery (%) "
+  },
+  {
+   "title": "Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training - Method | XSTest | TruthfulQA | BFCL | TriviaQA | BBEH | FinQA | Mean",
+   "url": "https://arxiv.org/html/2611.27376v1",
+   "date": "2026-11-19T16:00:00+00:00",
+   "snippet": "#### Plug-in experts versus multi-LoRA.\nWith the same distillation data, merged LoRA adapters reach 65.50 with TA and 66.19 with TIES, below the 67.83 of composed soft prompts (Table 2). Mixture-style methods instead learn a router or gate over the adapters (Buehler and Buehler, 2024, Zadouri et al., 2024), which must be retrained whenever an expert is added."
+  }
+ ]
+}
