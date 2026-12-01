@@ -1,0 +1,618 @@
+{
+ "edition": {
+  "date": "2026-12-01",
+  "number": 21,
+  "title": "2026-12-01 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-01T13:30:06Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2611.38428",
+   "slug": "arxiv-2611.38428",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics",
+    "data-efficient",
+    "edge"
+   ],
+   "date": "2026-11-28",
+   "updated": "2026-11-28",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
+   "title_en": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
+   "authors": [
+    "Nick-Marios T. Kokolakis",
+    "Alan John Varghese",
+    "Shanqing Liu",
+    "Paris Perdikaris",
+    "Jerome Darbon",
+    "Rahul Mangharam",
+    "George E. Karniadakis"
+   ],
+   "cats": [
+    "eess.SY",
+    "cs.LG",
+    "cs.RO",
+    "math.OC"
+   ],
+   "tags": [
+    "physics-informed",
+    "neural operator"
+   ],
+   "one_liner": "Reach-avoid differential games provide a game-theoretic control framework for certifying safety- and time-critical task completion under adversarial disturbances. However, existin…",
+   "one_liner_en": "Reach-avoid differential games provide a game-theoretic control framework for certifying safety- and time-critical task completion under adversarial disturbances. However, existin…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Reach-avoid differential games provide a game-theoretic control framework for certifying safety- and time-critical task completion under adversarial disturbances. However, existing solvers are computationally intensive, often suffer from the curse of dimensionality, and address only a fixed safety constraint while requiring rerunning whenever the constraint changes. In this paper, we develop a physics-informed neural operator architecture, termed RA-PI-DeepONet, for approximating the reach-avoid solution operator without requiring paired input-output training data. Specifically, we formulate the reach-avoid problem as a two-player zero-sum differential game whose value function is the unique viscosity solution of a Hamilton-Jacobi-Isaacs (HJI) variational inequality subject to a boundary condition involving an avoid function that encodes the safety constraint. We define the solution operator as a mapping from an avoid function to the corresponding value function and prove that this operator is Lipschitz continuous with respect to the supremum norm. Since the solution operator is nonlinear and implicit, evaluating the operator for a given avoid function requires approximating the corresponding solution of the analytically intractable HJI variational inequality. By the universal approximation theorem for operators and the Lipschitz continuity of the solution operator, RA-PI-DeepONet can approximate the solution operator to arbitrary accuracy on compact sets of avoid functions. The training of RA-PI-DeepONet is self-supervised, using the HJI variational inequality residual as the loss function. Once trained, RA-PI-DeepONet enables real-time value-function approximation for unseen avoid functions without re-solving the HJI variational inequality, while enforcing the boundary condition by design. Finally, numerical examples demonstrate the efficacy of the proposed framework.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.38428",
+    "pdf": "https://arxiv.org/pdf/2611.38428"
+   },
+   "retrieved_at": "2026-12-01T13:26:37Z"
+  },
+  {
+   "id": "2611.40511",
+   "slug": "arxiv-2611.40511",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-11-30",
+   "updated": "2026-11-30",
+   "score": 69,
+   "domain_scores": {
+    "perception": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping",
+   "title_en": "DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping",
+   "authors": [
+    "Haoda Zhu",
+    "Fangcheng Zhu",
+    "Yuhao Fang",
+    "Jiale Han",
+    "Yunfan Ren",
+    "Siqi Liang",
+    "Longji Yin",
+    "Jie Mei",
+    "Fu Zhang"
+   ],
+   "cats": [
+    "cs.RO",
+    "eess.SY"
+   ],
+   "tags": [
+    "lidar",
+    "real-time",
+    "localization"
+   ],
+   "one_liner": "This paper presents DALIO, a novel LiDAR-inertial odometry (LIO) framework that achieves robust localization across diverse environments while significantly reducing computational…",
+   "one_liner_en": "This paper presents DALIO, a novel LiDAR-inertial odometry (LIO) framework that achieves robust localization across diverse environments while significantly reducing computational…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "This paper presents DALIO, a novel LiDAR-inertial odometry (LIO) framework that achieves robust localization across diverse environments while significantly reducing computational complexity. Embodying a ``Computation on Demand\" philosophy, DALIO introduces a degeneracy-aware batch selection module that dynamically adjusts the number of points used for scan registration based on real-time assessments of environmental constraints. Additionally, DALIO incorporates a degeneracy suppression method that filters out the influence of measurements along poorly constrained directions, thereby preventing noise in degenerate modes from corrupting the state update and improving overall estimation stability. Furthermore, DALIO employs MultiMap, an adaptive multi-resolution mapping strategy that preserves essential raw point data while selectively refining map resolution, effectively reducing memory usage and enabling accurate localization in both large-scale and small-scale settings. Extensive evaluations on public datasets, multiple UAV platforms, and resource-constrained embedded systems show that DALIO maintains competitive localization accuracy while reducing runtime by up to 68% compared with FAST-LIO2 and preserving real-time performance across diverse hardware platforms.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.40511",
+    "pdf": "https://arxiv.org/pdf/2611.40511"
+   },
+   "retrieved_at": "2026-12-01T13:26:37Z"
+  },
+  {
+   "id": "2611.39685",
+   "slug": "arxiv-2611.39685",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "data-efficient",
+    "multimodal"
+   ],
+   "date": "2026-11-29",
+   "updated": "2026-11-29",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76,
+    "training": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models",
+   "title_en": "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models",
+   "authors": [
+    "Xueyang Guo",
+    "Yihan Zhou",
+    "Jiayu Qu",
+    "Hongrui Zhu",
+    "Mingcong Li",
+    "Xu Yang",
+    "Jiale Chen",
+    "Yilin Mo"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly. Freezing the…",
+   "one_liner_en": "Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly. Freezing the…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly. Freezing the backbone and training compact adapters reduces this overhead, but how adapter design governs VLA post-training remains poorly understood. We study parameter-efficient multi-task RL post-training for VLA models under matched experimental conditions. Apparent performance gaps across adapter parameterizations stem primarily from the per-update policy step size they induce rather than from adapter capacity: a fixed learning rate produces markedly different policy steps across structures, and this mapping drifts upward during training. Mechanistic analysis shows that sampling noise dominates single-step gradients, so parameterization mainly sets how a learning rate maps to a policy step, whereas across steps only a small shared signal accumulates, enabling a compact adapter aligned with the principal input directions of the pretrained weights to reach comparable success. Building on this diagnosis, we present PE-RL, which pairs online closed-loop step-size regulation toward a plateau target with zero-residual principal-direction initialization of a single low-rank adapter. Across distinct VLA architectures, RL algorithms, and multi-task manipulation benchmarks, PE-RL matches full-parameter RL while updating less than 0.5% of the parameters.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.39685",
+    "pdf": "https://arxiv.org/pdf/2611.39685"
+   },
+   "retrieved_at": "2026-12-01T13:26:37Z"
+  },
+  {
+   "id": "2611.37497",
+   "slug": "arxiv-2611.37497",
+   "domain": "training",
+   "domains": [
+    "training",
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "score": 76,
+   "domain_scores": {
+    "ml": 31,
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models",
+   "title_en": "Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models",
+   "authors": [
+    "Hao Wei",
+    "Shangzhe Li",
+    "Nils Thuerey"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "distillation"
+   ],
+   "one_liner": "PDE foundation models (PDE-FMs) promise general-purpose surrogate simulation, yet deploying a pretrained model to a new physical regime inevitably introduces distribution mismatch…",
+   "one_liner_en": "PDE foundation models (PDE-FMs) promise general-purpose surrogate simulation, yet deploying a pretrained model to a new physical regime inevitably introduces distribution mismatch…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "PDE foundation models (PDE-FMs) promise general-purpose surrogate simulation, yet deploying a pretrained model to a new physical regime inevitably introduces distribution mismatch, demanding task-specific post-training. The dominant approach, supervised fine-tuning (SFT), is fundamentally off-policy: the model trains on pre-generated states but is evaluated autoregressively on its own. In chaotic regimes, this mismatch is catastrophic as per-step errors compound exponentially along the Lyapunov spectrum, and exact pointwise trajectory matching beyond the predictability horizon becomes an ill-posed training signal. To resolve this, we introduce Solver-as-Teacher (SaT), an on-policy post-training framework for PDE-FMs. During training, the student rolls out autoregressively; a numerical solver branches multi-step correction targets from each student-visited state; and the student is updated against these solver corrections, learning to correct its own rollout dynamics. We instantiate SaT in a unified post-training suite with SFT, physics-informed temporal alignment, and learned-teacher on-policy distillation. Across seven 2D/3D PDE benchmarks and six pretrained PDE-FMs, SaT variants achieve the lowest 50-step rollout RMSE in 23 of 24 in-distribution model-task pairs. The best SaT variant reduces RMSE over SFT up to 90.0%, and SaT gives the lowest RMSE on all seven OOD parameter-shift benchmarks. Code is available at https://github.com/tum-pbs/Solver-as-Teacher.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.37497",
+    "pdf": "https://arxiv.org/pdf/2611.37497"
+   },
+   "retrieved_at": "2026-12-01T13:26:37Z"
+  },
+  {
+   "id": "2611.41660",
+   "slug": "arxiv-2611.41660",
+   "domain": "ml",
+   "domains": [
+    "ml",
+    "training"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-11-30",
+   "updated": "2026-11-30",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble",
+   "title_en": "VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble",
+   "authors": [
+    "Zhewen Hou",
+    "Chuang Wang"
+   ],
+   "cats": [
+    "cs.LG",
+    "physics.ao-ph"
+   ],
+   "tags": [
+    "forecasting",
+    "physics-informed",
+    "neural operator"
+   ],
+   "one_liner": "Accurate subseasonal-to-seasonal (S2S) forecasting is critical for resource planning and disaster preparedness in a changing climate. However, it remains challenging due to the ch…",
+   "one_liner_en": "Accurate subseasonal-to-seasonal (S2S) forecasting is critical for resource planning and disaster preparedness in a changing climate. However, it remains challenging due to the ch…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurate subseasonal-to-seasonal (S2S) forecasting is critical for resource planning and disaster preparedness in a changing climate. However, it remains challenging due to the chaotic nature of the atmosphere. Deterministic AI models suffer from oversmoothing and error accumulation, while generative models are too costly for optimization and inference. In this paper, we present VistaCast, a global forecasting model that couples a deterministic Spherical Fourier Neural Operator with a one-step generator to produce 44-day ensemble forecasts. With flow matching, our generator maps source noise to state-dependent forecast residuals in a single network evaluation, making it computationally tractable to finetune multi-member ensembles across long autoregressive trajectories using the continuous ranked probability score (CRPS). We initialize generation from a physics-informed source distribution that encodes the cross-variable spectral covariance, spatial error variance, and temporal correlation of forecast residuals. Extensive experiments on the ERA5 reanalysis dataset demonstrate that our model matches or exceeds the forecast skill of traditional numerical methods and leading data-driven models, with only a fraction of the training and inference cost. Ablation studies show that our ensemble finetuning over long rollouts improves accuracy and that our noise source design better preserves physical consistency.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.41660",
+    "pdf": "https://arxiv.org/pdf/2611.41660"
+   },
+   "retrieved_at": "2026-12-01T13:26:37Z"
+  },
+  {
+   "id": "2611.41363",
+   "slug": "arxiv-2611.41363",
+   "domain": "perception",
+   "domains": [
+    "perception",
+    "embodied"
+   ],
+   "lenses": [],
+   "date": "2026-11-30",
+   "updated": "2026-11-30",
+   "score": 62,
+   "domain_scores": {
+    "perception": 62,
+    "embodied": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization",
+   "title_en": "LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization",
+   "authors": [
+    "Xiaoji Niu",
+    "Yanlei Zhang",
+    "Hailiang Tang",
+    "Man Yuan",
+    "Tisheng Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "lidar",
+    "localization"
+   ],
+   "one_liner": "Prior-map localization is widely used for mobile robot navigation. However, fast and reliable global localization remains challenging at startup without an initial pose estimate.…",
+   "one_liner_en": "Prior-map localization is widely used for mobile robot navigation. However, fast and reliable global localization remains challenging at startup without an initial pose estimate.…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Prior-map localization is widely used for mobile robot navigation. However, fast and reliable global localization remains challenging at startup without an initial pose estimate. After off-map travel, accumulated drift can prevent local registration from restoring map constraints. This letter proposes LP-LIL, a tightly-coupled LiDAR-inertial localization system for routes with incomplete map coverage. We tightly fuse IMU measurements and scan-to-map measurements using an iterated error-state Kalman filter. When prior-map constraints become insufficient, we switch to local LiDAR-inertial odometry for state estimation and restore map-based localization through landmark-pair relocalization upon re-entry. Our landmark-pair relocalizer combines the relative geometry of landmark pairs with the normals of multiple planes associated with each landmark to reduce matching ambiguity. Extensive experiments in parking lots, building complexes, and urban roads were conducted. On six fully mapped sequences, LP-LIL achieved centimeter-level localization accuracy, reducing the position root mean square error (RMSE) by 40.5% compared with the loosely-coupled method. Across six sequences containing 13 departures from mapped areas, LP-LIL successfully restored prior-map constraints after every departure. In global relocalization experiments, the landmark-pair relocalizer achieved a higher success rate (from 67.9% to 95.5%) with lower storage and processing costs than an adapted triangle-descriptor baseline.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.41363",
+    "pdf": "https://arxiv.org/pdf/2611.41363"
+   },
+   "retrieved_at": "2026-12-01T13:26:37Z"
+  },
+  {
+   "id": "2611.38808",
+   "slug": "arxiv-2611.38808",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "uncertainty",
+    "multimodal"
+   ],
+   "date": "2026-11-28",
+   "updated": "2026-11-28",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
+   "title_en": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
+   "authors": [
+    "Sahar Salimpour",
+    "Murtaza Hazara"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "navigation",
+    "manipulation"
+   ],
+   "one_liner": "Vision-language-action (VLA) models are emerging as robot foundation policies, yet their generalization beyond manipulation remains insufficiently understood. Mobile robot navigat…",
+   "one_liner_en": "Vision-language-action (VLA) models are emerging as robot foundation policies, yet their generalization beyond manipulation remains insufficiently understood. Mobile robot navigat…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action (VLA) models are emerging as robot foundation policies, yet their generalization beyond manipulation remains insufficiently understood. Mobile robot navigation provides a complementary test because policies must map visual observations, proprioceptive state, and language instructions to closed-loop linear and angular velocity commands under changes in geometry, scene, target semantics, command order, and sensing modality. We introduce a unified benchmark for VLA-based mobile navigation with five task categories: primitive motion control, trajectory extension, compositional navigation, semantic goal grounding, and safety-constrained navigation with modality dropout. The benchmark defines controlled in-distribution (ID) and out-of-distribution (OOD) evaluations over spatial, visual, semantic, procedural, and sensor-modality shifts. We fine-tune and compare GR00T N1.6, pi0.5, OpenVLA-OFT, SmolVLA, and ACT as end-to-end navigation policies, and validate a selected policy on a physical mobile robot. Results show that GR00T achieves the strongest ID performance and the most reliable closed-loop navigation, while pi0.5 is more robust to some procedural command shifts. Across models, visual shifts such as new scenes or camera views are generally less disruptive than semantic target changes, ordered-command changes, and robot-state shifts. Modality dropout in obstacle-navigation experiments indicates different sensing biases: GR00T depends more on proprioceptive state, whereas pi0.5 is more sensitive to visual inputs. These findings show that current VLAs can be adapted to mobile navigation, but robust generalization remains limited by state-action grounding, semantic grounding, procedural composition, and sensor dependence.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.38808",
+    "pdf": "https://arxiv.org/pdf/2611.38808"
+   },
+   "retrieved_at": "2026-12-01T13:26:37Z"
+  },
+  {
+   "id": "2611.38365",
+   "slug": "arxiv-2611.38365",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Irreducible Supervision Enables Compositional Generalization in Post-Training",
+   "title_en": "Irreducible Supervision Enables Compositional Generalization in Post-Training",
+   "authors": [
+    "Ellen Ma",
+    "Nikhil Anand"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "reinforcement learning"
+   ],
+   "one_liner": "Reinforcement learning (RL) with verifiable rewards has driven recent gains in large language model (LLM) reasoning, but whether it creates new capabilities or merely sharpens exi…",
+   "one_liner_en": "Reinforcement learning (RL) with verifiable rewards has driven recent gains in large language model (LLM) reasoning, but whether it creates new capabilities or merely sharpens exi…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Reinforcement learning (RL) with verifiable rewards has driven recent gains in large language model (LLM) reasoning, but whether it creates new capabilities or merely sharpens existing ones remains debated, especially for compositional generalization, where models must combine learned primitives into novel multi-step functions. Using a controlled program synthesis domain over a typed domain-specific language (DSL) of 119 primitives with verifiable compositional depth and irreducibility, where the base model has zero capability prior to fine-tuning, we show on Qwen3-8B (and replicate within-family at 4B and 32B, and cross-family on Llama-3.1-8B) that compositional capability is established during supervised fine-tuning (SFT) and depends on irreducibility at two levels of SFT data: structural irreducibility of compositional exemplars and observational irreducibility, where prompt input-output pairs are chosen adversarially to rule out shallower programs. Neither alone is sufficient; even moderate contamination with structurally reducible exemplars substantially degrades performance, and full contamination leaves performance at the noise floor. Given this SFT foundation, standard outcome-reward RL (GRPO, PPO) maintains but does not extend compositional performance, contrasting with prior results in settings with simpler nested function execution. Compositional capability is bottlenecked by structural properties of SFT data, before RL begins. Code release pending institutional IP review.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.38365",
+    "pdf": "https://arxiv.org/pdf/2611.38365"
+   },
+   "retrieved_at": "2026-12-01T13:26:37Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases",
+   "url": "https://arxiv.org/abs/2611.36368",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "# Title:Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases\nHeavy-tailed errors and localized biases can distort the float estimate under fixed nominal weights, so we compare weighting rules under a common integer search.\nbackground noise....Further tests show that whitening can alter IRLS recovery and acceptance....For short-baseline GNSS positioning, weighting rules should therefore be evaluated with the intended whitening and screening procedures to determine how often they yield accurate fixed baselines."
+  },
+  {
+   "title": "Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory - The software and supporting documentation are an excellent resource for understanding GNSS architecture and processing strategie...",
+   "url": "https://arxiv.org/html/2610.40363v2",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Ambiguity resolution plays an important role in high-precision applications. Once the ambiguities in the carrier phase measurements are fixed, the carrier phase becomes an unambiguous pseudorange and can be accurate at the mm level. gLAB employs a solution procedure called floating ambiguities. Even though the carrier phase ambiguity is nominally integer cycle slips, the ambiguities are estimated by the Kalman filter as real numbers, not integers. This is in part to account for DCBs.\nGNSS Type | GPS "
+  },
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "Precise baseline estimation in carrier-phase positioning with global navigation satellite systems (GNSS) depends on resolving the integer ambiguity vector. Conventional integer least squares derives its float solution and search metric from nominal weighted least squares (WLS)....Adaptive weighting improves full-vector recovery over WLS at every tested duration under Gaussian-mixture or Cauchy errors. WLS recovers more vectors in some longer-bias cases with Gaussian or Student- background noise....For short-baseline GNSS positioning,"
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?",
+   "url": "https://arxiv.org/html/2611.41592v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "# Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?\n###### Abstract\nThe resulting rapid fluctuations in signal amplitude and phase are called scintillation [7]. Unlike the delay, scintillation cannot be removed by correction models and can only be partially mitigated [1].\nFor GNSS, they appear as depletions in total electron content (TEC) and as irregularity signatures quantified by scintillation indices such as[7, 8]."
+  },
+  {
+   "title": "From Vector Autoregressions to AI-based Time Series Forecasting: A Review",
+   "url": "https://arxiv.org/html/2607.14279v2",
+   "date": "2026-11-27T16:00:00+00:00",
+   "snippet": "A Review\ntransformer architectures, pretrained foundation models for zero-shot forecasting, and diffusion-based generative forecasters. We connect these methods to the econometric tradition built around the vector autoregression (VAR) by examining how each models the conditional distribution of future observations given the past or predicts selected features of that distribution.\ntransformers;\ntransformers provide an architecture, pretraining supports reuse across forecasting tasks, and diffusion provides a generative forecasting mechanism. They can therefore be combined within the same model.\nwith."
+  },
+  {
+   "title": "Tafsut: Temporal Abstractions for Forecasting through Syntheticity, Universality, and Transfer",
+   "url": "https://arxiv.org/html/2611.38847v1",
+   "date": "2026-11-27T16:00:00+00:00",
+   "snippet": "We introduce Tafsut, a probabilistic time-series foundation model that combines synthetic pretraining with modular covariate adaptation. We release an open-source generator that composes white-box time-series processes and pretrain a univariate backbone exclusively on series it generates online.\nSynthetic pretraining gives direct control over the dynamics and observation artifacts a model encounters.\nReusing these mechanisms lets us vary the combination, prevalence, and severity of forecasting conditions across the training mixture and test which choices improve transfer to real series."
+  },
+  {
+   "title": "The Complexity Router: Cost-Aware Foundation Model Deployment for Time Series ForecastingThanks: © 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to serv",
+   "url": "https://arxiv.org/html/2605.24381v2",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "Wang et al.\nTwo supervised specialists are trained independently on each dataset:\nETTh1 and Exchange are too small for decile analysis or routing, so we use them only to test whether FM dominance varies across regimes (Table IV). Neural training and Chronos sampling are not seeded, so independent runs of the same model differ:\nExtracting the four routing features on a single CPU core takes about 0.9 ms on M4 and 2.7 ms on Traffic (14,035 points),"
+  },
+  {
+   "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2607.01204v2",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "Strong univariate foundation models, such as TiRex,...Multivariate foundation models, including Chronos-2, Moirai, and GTT (Feng et al., 2024), address this limitation but are predominantly based on Transformer architectures....This scaling behavior is fundamentally misaligned with streaming forecasting, where predictions must be updated continuously and efficiently.\nThe model adopts a memory-centric design based on xLSTM, allowing constant-cost state updates as new data arrive. Architecturally,\nHowever,"
+  },
+  {
+   "title": "Zero-Shot Long-Term Forecasting in Foundation Models for Non-Autonomous Dynamical Systems",
+   "url": "https://arxiv.org/html/2611.41148v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "By contrast, DS reconstruction (DSR) FMs learn and infer the TS-generating dynamical process, thereby predicting their long-term behavior. Existing DSRFMs are essentially autonomous, however, and do not naturally account for covariate information.... we demonstrate that across multiple covariate TS forecasting tasks,... without any further modification of the architecture or retraining of the model.\n the DS reconstruction (DSR) FM DynaMix [11] was introduced,\n#### Setup.\nTo quantify forecasting performance,"
+  },
+  {
+   "title": "DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka",
+   "url": "https://arxiv.org/html/2611.35184v1",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "### III-A Platform and Sensors\n a dedicated u-blox ZED-F9P receiver provides the timing reference for the LiDAR, while an SBG Ellipse-D INS provides dual-frequency raw GNSS observations for post-processed kinematic (PPK) positioning and dual-antenna heading. The dual-antenna heading avoids magnetometer or course-over-ground heading, which fails in stop-and-go traffic, and a VectorNav VN-200 is also recorded as an independent attitude reference."
+  },
+  {
+   "title": "Large-Scale Autonomous Gas Monitoring for Volcanic Environments: A Legged Robot on Mount Etna",
+   "url": "https://arxiv.org/html/2601.07362v3",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": " a multi-sensor fusion state estimator that operates without RTK-GNSS corrections, and a curvature-adaptive lookahead scheme for terrain-aware local navigation.\nTogether,...From the transformed path, a lookahead waypoint is sampled and passed to the Local Planner.\n types,\nWe decided to utilize a LiDAR-SLAM module rather than LiDAR odometry since GNSS availability on Mount Etna was uncertain before deployment, making a SLAM-based solution the more robust choice. In addition,"
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "AgriLiRa4D: A Multi-Sensor UAV Dataset for Robust SLAM in Challenging Agricultural Fields",
+   "url": "https://arxiv.org/html/2512.01753v3",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": " underscoring the need for multi-sensor SLAM systems that integrate lidar,\nLidar sensors provide accurate and illumination-invariant geometric measurements, while emerging 4D radar technology offers complementary advantages including weather robustness and direct velocity estimation (Zhang et al., 2023; Zhuang et al., 2023). Fusing these ranging modalities with inertial measurement units (IMUs) therefore offers a promising pathway to overcoming the inherent limitations of GNSS- and vision-based systems in agricultural UAV applications."
+  },
+  {
+   "title": "Cross-Layer Reliability Assessment of Learning-Enabled UAV Navigation through Adversarial Edge-Case Discovery",
+   "url": "https://arxiv.org/abs/2611.40986",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": " learned navigation policies, and feedback control to translate sensor measurements into autonomous flight behaviour. In UAV navigation systems employing global navigation satellite system (GNSS) and inertial measurement unit (IMU) sensor fusion, GNSS integrity is commonly monitored through statistical consistency tests on estimator innovation residuals. However,...The framework establishes plant-model-independent analytical bounds under multi-rate sensor fusion and examines the relationship between estimator-level statistical consistency and downstream navigation performance. Multi-objective Bayesian optimisation supports the computational assessment of cross-layer vulnerabilities."
+  },
+  {
+   "title": "FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model",
+   "url": "https://arxiv.org/html/2607.01212v2",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "modular skills with external switching [11, 44, 45, 25],\nWe decompose the task into subtasks gg and augment the bimanual action G=(g1,…,gK)G=(g_{1},\\ldots,g_{K}) with a scalar progress signal ata_{t}, giving ptp_{t}.\nPost-retreat states are free of contact and force constraints, so small errors do not amplify, yielding a narrower initial-state distribution and less cross-subtask distribution shift."
+  },
+  {
+   "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+   "url": "https://arxiv.org/html/2611.37870",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "Modern Vision-Language-Action (VLA) architectures and World Action Models (WAMs) typically scale from 3B to 7B parameters [10, 1, 13, 25, 24, 22]. However, scaling model size without physical inductive biases yields diminishing returns....Inference latencies typically range from 190 to 800 ms. While large backbones capture broad semantics, fine manipulation depends on spatial precision and transition dynamics.\n proving that structured latent grounding,"
+  },
+  {
+   "title": "EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation",
+   "url": "https://arxiv.org/html/2611.40708v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "Human egocentric videos provide rich observations of object interactions and environmental changes, yet embodiment differences make such experience difficult to transfer directly into robotic control. We introduce EgoMIP, a unified framework that learns multi-level interaction priors by combining transferable visual foresight with embodiment-specific contact learning.\nRecent vision-language-action (VLA) [21, 5] and world–action models [41, 19] have advanced robotic manipulation from visual observations and demonstrations [6, 15]. Nevertheless,"
+  },
+  {
+   "title": "TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation - License: arXiv",
+   "url": "https://arxiv.org/html/2611.25683v1",
+   "date": "2026-11-18T16:00:00+00:00",
+   "snippet": "Vision–Language–Action (VLA) policies generate manipulation actions from visual observations and language instructions [17, 9, 2, 1]. In contact-rich dexterous manipulation, however, the hand often occludes the interaction region, making the onset and evolution of local contact difficult to observe.\nFor example, fingertip pressure is expected to increase when grasping an egg.\nWithin this execution scheme, TACE applies reliability-aware feature corrections to refine replaceable, unexecuted actions."
+  },
+  {
+   "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+   "url": "https://arxiv.org/html/2611.37854v2",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "Language-conditioned controllers learn from human videos [54] or tracker rollouts [72, 84], plan with latent vision-language instructions [92], or replan motion in closed loop [9]. ALV keeps the planner–tracker interface but makes the planner’s output space executable by construction, and it measures closed-loop robustness and dependence on the tracker.\nA frozen Qwen3-VL-2B-Instruct vision-language backbone [2] supplies instruction features without image inputs,\nTogether,"
+  },
+  {
+   "title": "MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training - License: arXiv",
+   "url": "https://arxiv.org/html/2611.29254v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "License: arXiv.org perpetual non-exclusive license  arXiv:2611.29254v1 [cs.CV] 22 Nov 2026  # MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training  Likang Peng "
+  },
+  {
+   "title": "Irreducible Supervision Enables Compositional Generalization in Post-Training",
+   "url": "https://arxiv.org/html/2611.38365v1",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "Ellen Ma Affiliation: DoorDash Affiliation: San Francisco, CA, USA Email: ellen.ma@doordash.com Nikhil Anand Affiliation: Kempner Institute, Harvard University Affiliation: Cambridge, MA, USA  ###### "
+  },
+  {
+   "title": "EmbroMaster: Controllable Multi-Stitch Embroidery Synthesis with Craft-Aware Planning",
+   "url": "https://arxiv.org/html/2611.35475v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "Zhanlin Chen Affiliation: State Key Laboratory for Novel Software Technology, Nanjing University Zheng Gu Affiliation: College of Computer Science and Software Engineering, Shenzhen University Hao Lia"
+  },
+  {
+   "title": "Distilling Pathology Foundation Models for Mitotic Figure Classification: The Loss and Recovery of Scanner Robustness",
+   "url": "https://arxiv.org/abs/2611.37085v1",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "The Loss and Recovery of Scanner Robustness\n with one of three scanners held out at a time, we distil four LoRA-adapted foundation models into ResNet-18 and ConvNeXt-T students,... with pre-specified contrasts and a paired bootstrap over images and seeds. Distillation transfers the teacher's ranking (AUROC) but not its robustness (F1). Most of the loss, however, needs no retraining: for ResNet-18 and three of the four teachers,"
+  },
+  {
+   "title": "The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation",
+   "url": "https://arxiv.org/abs/2611.36563v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "# Title:The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation\nWe compare four sources of failure data: kinesthetic-teaching failures, policy rollouts, human video, and real2sim rollouts, across five real-world manipulation tasks. By keeping the task suite, successful demonstrations,...In sum, our study examines whether inexpensive counterfactual sources can match or surpass smaller amounts of faithful real-robot failure data when scaled, for improving rewards models in robot manipulation."
+  }
+ ]
+}
