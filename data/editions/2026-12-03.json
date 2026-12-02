@@ -1,0 +1,693 @@
+{
+ "edition": {
+  "date": "2026-12-03",
+  "number": 22,
+  "title": "2026-12-03 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 10 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 10 篇，覆盖 电离层与空间天气、时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "iono",
+    "title": "电离层与空间天气 · 2 篇",
+    "text": "Study of D-region Ionospheric Response to Solar Ionization Using Electron Continuity-Based Modeling…"
+   },
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "When Time Series Foundation Models Fail Under Cross-Channel Dependence"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Deploying Embodied Model with Online Residual Imitation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Tracing the Decline in Harmful-Prompt Refusal During Post-Training"
+   }
+  ],
+  "stats": [
+   {
+    "value": "10",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "5",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-02T19:27:41Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.00893",
+   "slug": "arxiv-2612.00893",
+   "domain": "iono",
+   "domains": [
+    "iono"
+   ],
+   "lenses": [],
+   "date": "2026-12-01",
+   "updated": "2026-12-01",
+   "score": 54,
+   "domain_scores": {
+    "iono": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Study of D-region Ionospheric Response to Solar Ionization Using Electron Continuity-Based Modeling and Very Low Frequency Signal Propagation Analysis",
+   "title_en": "Study of D-region Ionospheric Response to Solar Ionization Using Electron Continuity-Based Modeling and Very Low Frequency Signal Propagation Analysis",
+   "authors": [
+    "Sayak Chakraborty"
+   ],
+   "cats": [
+    "astro-ph.SR",
+    "astro-ph.EP"
+   ],
+   "tags": [
+    "ionosphere",
+    "ionospheric"
+   ],
+   "one_liner": "This thesis presents a comprehensive investigation of the Earth's lower ionosphere (D-region) using a physics-based numerical modeling framework. The Electron Continuity Equation…",
+   "one_liner_en": "This thesis presents a comprehensive investigation of the Earth's lower ionosphere (D-region) using a physics-based numerical modeling framework. The Electron Continuity Equation…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "This thesis presents a comprehensive investigation of the Earth's lower ionosphere (D-region) using a physics-based numerical modeling framework. The Electron Continuity Equation (ECE) is solved to simulate electron density (Ne) variations during solar flares, primarily driven by solar X-ray radiation. The effects of solar zenith angle are incorporated to examine the spatio-temporal evolution of Ne across different latitudes and seasons. A key contribution is the characterization of the D-region electron density response time delay (dt), defined as the time lag between peak solar X-ray flux and the corresponding peak in Ne. Annual variations reveal the influence of solar zenith angle and slant radiation effects. Statistical analysis of 455 solar flares shows a weak and dispersed inverse relationship between dt and peak X-ray flux. Altitude-dependent analysis across 60-80 km reveals a non-monotonic variation in dt, with a transition near 74-75 km. The model is further extended to incorporate solar EUV radiation under quiet conditions during Solar Cycle 24 (2008-2019). The resulting electron density profiles exhibit a dual-peak structure during solar maximum, consistent with the Gnevyshev gap, and are validated against the IRI model. An integrated autonomous framework couples the ECE-based model with log-linear extraction of Wait's parameters and the LWPC propagation model to simulate sub-ionospheric VLF signal amplitudes without observational tuning. The simulations show strong agreement with observations for multiple solar flare events and propagation paths. Finally, the framework is applied to quiet-time multi-station VLF observations over India, reproducing diurnal, seasonal, and geographical variations. This work establishes a physics-based approach linking solar forcing, D-region dynamics, and VLF propagation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.00893",
+    "pdf": "https://arxiv.org/pdf/2612.00893"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2611.39397",
+   "slug": "arxiv-2611.39397",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-11-29",
+   "updated": "2026-11-29",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "When Time Series Foundation Models Fail Under Cross-Channel Dependence",
+   "title_en": "When Time Series Foundation Models Fail Under Cross-Channel Dependence",
+   "authors": [
+    "Jinmyeong Choi",
+    "Jinkwan Jang",
+    "Seul Lee",
+    "Taesup Kim"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI",
+    "stat.ML"
+   ],
+   "tags": [
+    "forecasting",
+    "uncertainty",
+    "time series"
+   ],
+   "one_liner": "Multivariate time series foundation models (TSFMs) can access related series and covariates, but whether their forecasts reliably reflect the predictive value of cross-channel inf…",
+   "one_liner_en": "Multivariate time series foundation models (TSFMs) can access related series and covariates, but whether their forecasts reliably reflect the predictive value of cross-channel inf…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Multivariate time series foundation models (TSFMs) can access related series and covariates, but whether their forecasts reliably reflect the predictive value of cross-channel information remains unclear. We examine how TSFMs use cross-channel information through controlled synthetic experiments and real-world forecasting tasks. Our analysis covers cross-channel temporal relationships, dependence structures among observed channels, and the effects of known-future conditioning and covariate reliability. Useful cross-channel relationships are not consistently reflected in forecasts, while redundant or conditionally irrelevant inputs can still influence predictions. Statistical baselines fitted to the same observed contexts recover the relationships that the models underuse, indicating that these shortfalls reflect limited use of available information rather than its absence. On real-world tasks, conditioning on each model's own median covariate forecasts increases quantile loss and reduces interval coverage. Propagating covariate uncertainty recovers much of this loss, but not all. Together, these findings reveal model-dependent limitations in exploiting temporal dependencies, combining information across channels, and producing reliable forecasts under covariate uncertainty.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.39397",
+    "pdf": "https://arxiv.org/pdf/2611.39397"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2611.40722",
+   "slug": "arxiv-2611.40722",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-11-30",
+   "updated": "2026-12-01",
+   "score": 62,
+   "domain_scores": {
+    "perception": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry",
+   "title_en": "FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry",
+   "authors": [
+    "Haoda Zhu",
+    "Xiangyu Hong",
+    "Chunran Zheng",
+    "Haotian Li",
+    "Fu Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "lidar",
+    "localization"
+   ],
+   "one_liner": "This paper presents FAST-LIVO-RS, a rolling-shutter~(RS) aware direct LiDAR-inertial-visual odometry system that addresses the row-dependent geometric inconsistency arising when R…",
+   "one_liner_en": "This paper presents FAST-LIVO-RS, a rolling-shutter~(RS) aware direct LiDAR-inertial-visual odometry system that addresses the row-dependent geometric inconsistency arising when R…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "This paper presents FAST-LIVO-RS, a rolling-shutter~(RS) aware direct LiDAR-inertial-visual odometry system that addresses the row-dependent geometric inconsistency arising when RS images are processed under global-shutter~(GS) assumptions. In direct LIVO pipelines, this inconsistency degrades photometric optimization, point-cloud colorization, and robustness under fast motion. To capture intra-frame motion over the RS readout time, FAST-LIVO-RS introduces adaptive state augmentation within a sequential error-state iterated Kalman filter (ESIKF), dynamically inserting clone states during IMU propagation based on estimated angular and linear acceleration to provide a motion-adaptive piecewise-linear trajectory approximation. Building on this representation, a row-consistent direct visual update is formulated through fixed-point row-time projection and Jacobian distribution to clone-segment endpoints, ensuring that each photometric residual is linearized at the correct row-specific camera pose. RS-consistent visual map management keeps patch maintenance and reference-frame updates consistent with row-specific RS geometry rather than single end pose assumptions. We evaluate FAST-LIVO-RS on a self-collected RS dataset and four GrandTour tasks, together with a comparison using synchronized RS and GS cameras and 3D reconstruction. The results show that row-time modeling improves robustness on RS sequences and provides localization and reconstruction quality comparable to FAST-LIVO2 using the synchronized GS camera.",
+   "version": "v2",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.40722",
+    "pdf": "https://arxiv.org/pdf/2611.40722"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2611.40852",
+   "slug": "arxiv-2611.40852",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-11-30",
+   "updated": "2026-11-30",
+   "score": 75,
+   "domain_scores": {
+    "embodied": 75
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Deploying Embodied Model with Online Residual Imitation",
+   "title_en": "Deploying Embodied Model with Online Residual Imitation",
+   "authors": [
+    "Qi Guo",
+    "Entong Dong",
+    "Wenshuo Gou",
+    "Tong Yang",
+    "Jie Tang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "imitation learning",
+    "manipulation"
+   ],
+   "one_liner": "This paper proposes a new paradigm for online residual imitation learning that aims to reduce the burden of deployment-side adaptation, thereby enabling the deployment of larger-s…",
+   "one_liner_en": "This paper proposes a new paradigm for online residual imitation learning that aims to reduce the burden of deployment-side adaptation, thereby enabling the deployment of larger-s…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "This paper proposes a new paradigm for online residual imitation learning that aims to reduce the burden of deployment-side adaptation, thereby enabling the deployment of larger-scale pretrained action models for which per-site retraining is impractical. This contrasts with the conventional pipeline which separates training, deployment, and retraining into distinct stages. The main difficulty to achieving residual imitation learning has been recognised as the causal confusion problem: A residual module often degenerates into an independent behaviour clone that cancels the base model. It is shown in this paper that the solution is pretty simple: Do not feed the base model's action to the residual head. The advantages it takes are significant: no access to the base model's internals, no reward function design, and no separate retraining phase, with improvements taking effect within hours whilst the operator continues correcting. This paradigm applies to all kinds of action models, including vision-language-action (VLA) models, world action models (WAMs), and non-fine-tunable black-box foundation models with embodied capabilities. Simulated experiments on selected LIBERO-Plus and BEHAVIOR-1K tasks show that all three classes of action models benefit from the proposed paradigm, with success rates rising by 19 to 36 percentage points, and GPT-6 Astra reaching 99.6\\% on LIBERO-Plus with prompt engineering alone. A real-world socket-insertion task further validates the paradigm, raising the success rate of $π_{0.5}$ from 10.0\\% to 53.3\\% with two hours of human data, outperforming HG-DAgger and HIL-SERL. Moreover, the paradigm has been applied to public real-world embodied challenges, the LeHome folding challenge and the EBiM manipulation challenge, winning first place in both.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.40852",
+    "pdf": "https://arxiv.org/pdf/2611.40852"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2612.00274",
+   "slug": "arxiv-2612.00274",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-11-30",
+   "updated": "2026-11-30",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Tracing the Decline in Harmful-Prompt Refusal During Post-Training",
+   "title_en": "Tracing the Decline in Harmful-Prompt Refusal During Post-Training",
+   "authors": [
+    "Gustavo A. Sandoval"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "reinforcement learning"
+   ],
+   "one_liner": "Post-training pipelines typically follow supervised fine-tuning (SFT) with preference optimization (DPO) and reinforcement learning (RLVR) to improve helpfulness and reduce benign…",
+   "one_liner_en": "Post-training pipelines typically follow supervised fine-tuning (SFT) with preference optimization (DPO) and reinforcement learning (RLVR) to improve helpfulness and reduce benign…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Post-training pipelines typically follow supervised fine-tuning (SFT) with preference optimization (DPO) and reinforcement learning (RLVR) to improve helpfulness and reduce benign over-refusal. Yet these later stages can also erode refusal on harmful requests, and it remains unclear whether activation-space refusal directions explain that decline. Tracing Tülu~3 8B across three harmful-prompt benchmarks, we find that refusal falls from 91.5\\% after SFT to 74.7\\% after DPO and 68.1\\% after RLVR, while harmful answers rise from 5.0\\% to 15.6\\% (confirmed by a second judge). We extract the SFT refusal direction and track activations across stages: DPO shifts benign prompts along it while RLVR stays flat. Adding one fixed vector along this direction recovers 91.6\\% of the lost harmful refusal, but raises benign over-refusal by 11.8 points. For comparison, fine-tuning on ten refusal examples (WildGuard-scored) recovers 38.4\\% of the lost refusal while raising benign over-refusal by 0.9 points. Yet neither reversing each harmful prompt's measured shift along that direction nor replacing the top-ranked DPO preference pairs restores refusal. Steering and light fine-tuning can recover refusal without explaining why post-training eroded it; the cause of the decline remains open.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.00274",
+    "pdf": "https://arxiv.org/pdf/2612.00274"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2612.00220",
+   "slug": "arxiv-2612.00220",
+   "domain": "iono",
+   "domains": [
+    "iono"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-11-30",
+   "updated": "2026-11-30",
+   "score": 45,
+   "domain_scores": {
+    "iono": 45
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Investigating the Impact of Extreme Geomagnetic Storms Using SWASTi-MagPIE Framework",
+   "title_en": "Investigating the Impact of Extreme Geomagnetic Storms Using SWASTi-MagPIE Framework",
+   "authors": [
+    "Sirsha Nandy",
+    "Jithu J. Athalathil",
+    "Bhargav Vaidya",
+    "Aveek Sarkar",
+    "Dibyendu Chakrabarty",
+    "Abhishek Kumar"
+   ],
+   "cats": [
+    "astro-ph.SR",
+    "astro-ph.EP",
+    "physics.space-ph"
+   ],
+   "tags": [
+    "ionosphere",
+    "ionospheric",
+    "space weather"
+   ],
+   "one_liner": "Data-driven, physics-based modeling of Coronal Mass Ejections from their solar origin to geospace impact is crucial for understanding the Sun-Earth connection. This study evaluate…",
+   "one_liner_en": "Data-driven, physics-based modeling of Coronal Mass Ejections from their solar origin to geospace impact is crucial for understanding the Sun-Earth connection. This study evaluate…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Data-driven, physics-based modeling of Coronal Mass Ejections from their solar origin to geospace impact is crucial for understanding the Sun-Earth connection. This study evaluates a combined Magnetohydrodynamics (MHD) framework for heliospheric and magnetosphere-ionosphere (MI) modeling. We adopt this framework to study the May 2024 and November 2025 storms, which produced intense geomagnetic disturbances and auroral activity. We perform ensemble simulations using the Space Weather Adaptive SimulaTion Framework (SWASTi), demonstrating the framework's sensitivity to variations in input CME parameters and leveraging its multi-vantage-point capability. This approach constrains the modeled CME evolution using in situ observations from multiple spacecraft across the inner heliosphere. To capture storm impacts on global magnetospheric dynamics and variations in the morphology and intensity of ionospheric field-aligned currents (FACs), we use the Magnetosphere of Planets with Ionospheric Electrostatics (MagPIE) module. Aditya-L1 observations are translated to the upstream MagPIE boundary using the propagation delay estimated from the best-matching SWASTi ensemble run, while the ensemble spread provides an estimate of the associated timing uncertainty. This combined approach enables assessment of how varying upstream conditions drive ionospheric electrodynamics. We observe significant FAC enhancements during both storms and find evidence of Bursty Bulk Flows (BBFs) that produce periodic modulation of nightside FACs. Because of differences in the pre-existing magnetospheric configuration and incoming solar-wind conditions, BBFs are more prominent during the May storm than during the November storm. These results demonstrate the capability of the combined SWASTi-MagPIE framework to capture extreme geomagnetic-storm dynamics.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.00220",
+    "pdf": "https://arxiv.org/pdf/2612.00220"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2611.38198",
+   "slug": "arxiv-2611.38198",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics"
+   ],
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations",
+   "title_en": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations",
+   "authors": [
+    "Vasily Yu. Kozhevnikov",
+    "Victor F. Tarasenko",
+    "Andrey V. Kozyrev",
+    "Evgenii Kh. Baksht",
+    "Vladislav S. Igumnov"
+   ],
+   "cats": [
+    "physics.plasm-ph",
+    "physics.comp-ph",
+    "physics.data-an",
+    "physics.ins-det"
+   ],
+   "tags": [
+    "deep learning",
+    "uncertainty",
+    "physics-informed"
+   ],
+   "one_liner": "In this paper, we propose a robust, mesh-free deep learning framework based on physics-informed neural networks (PINNs) to solve the full inverse problem governed by the Fredholm…",
+   "one_liner_en": "In this paper, we propose a robust, mesh-free deep learning framework based on physics-informed neural networks (PINNs) to solve the full inverse problem governed by the Fredholm…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "In this paper, we propose a robust, mesh-free deep learning framework based on physics-informed neural networks (PINNs) to solve the full inverse problem governed by the Fredholm integral equation of the first kind. The proposed architecture consists of two jointly trained neural networks: one parameterizes the continuous energy spectrum using Fourier features, and the second network adaptively corrects the uncertainty in the empirical integral kernel (e.g., the Tabata-Ito formula for electron-beam attenuation). The method evaluates the Fredholm integral operator directly within a differentiable framework using Gauss-Legendre quadrature, eliminating the need for experimental data interpolation. We rigorously validate the method on synthetic multi-peak spectra, demonstrating high structural stability and accurate peak recovery even under 10 % random noise and significant data sparsification. We also apply the framework to experimental attenuation data from a nanosecond vacuum diode, revealing complex multi-peak spectral features and anomalous high-energy electrons. The proposed methodology provides a powerful, uncertainty-aware diagnostic tool for indirect charged-particle beam spectroscopy and for solving other ill-posed measurement problems.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.38198",
+    "pdf": "https://arxiv.org/pdf/2611.38198"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2612.00050",
+   "slug": "arxiv-2612.00050",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-11-28",
+   "updated": "2026-11-28",
+   "score": 62,
+   "domain_scores": {
+    "perception": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "KV-SLAM: Real-Time SLAM via Flexible KV Caching",
+   "title_en": "KV-SLAM: Real-Time SLAM via Flexible KV Caching",
+   "authors": [
+    "Shuyuan Zhang",
+    "Yuzhou Cheng",
+    "Marwan Taher",
+    "Andrew J. Davison"
+   ],
+   "cats": [
+    "cs.CV"
+   ],
+   "tags": [
+    "slam",
+    "real-time"
+   ],
+   "one_liner": "We present KV-SLAM, a real-time monocular dense SLAM system built around flexible key-value (KV) caching with an off-the-shelf geometry model. A bounded local cache supports frame…",
+   "one_liner_en": "We present KV-SLAM, a real-time monocular dense SLAM system built around flexible key-value (KV) caching with an off-the-shelf geometry model. A bounded local cache supports frame…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We present KV-SLAM, a real-time monocular dense SLAM system built around flexible key-value (KV) caching with an off-the-shelf geometry model. A bounded local cache supports frame-level tracking, while a persistent global keyframe map retains a longer history. When the cache lacks sufficient geometric support, KV-SLAM selects views from the global map. It rebuilds the cache from these views if they suffice. Otherwise, it adds the current frame as a keyframe and builds the cache from both. This design enables continued localisation in mapped regions while controlling keyframe growth. KV-SLAM achieves state-of-the-art performance across indoor and outdoor benchmarks and runs at approximately 35 FPS end-to-end on 7-Scenes using a single consumer GPU.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.00050",
+    "pdf": "https://arxiv.org/pdf/2612.00050"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2612.01845",
+   "slug": "arxiv-2612.01845",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-01",
+   "updated": "2026-12-01",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation",
+   "title_en": "Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation",
+   "authors": [
+    "Shuyang Hao",
+    "Shuaijun Liu",
+    "Chenglong Zhang",
+    "Feiyang You",
+    "Ningxin Su"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions. While integrating world mode…",
+   "one_liner_en": "Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions. While integrating world mode…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions. While integrating world models enables the anticipation of future states, unconditionally forecasting the entire global scene inherently dilutes a model's representational capacity, yielding imprecise spatial priors. In reality, physical interactions are strictly skill-dependent: the spatial geometric focus required to pick up an object differs drastically from the planar dynamics needed to push it. To address this, we propose Anticipating Physical Consequences (APC), a foresight-augmented VLA framework utilizing skill-conditioned world tokens. APC explicitly decouples macro-level intent from micro-level continuous control via a latent world bottleneck. By conditioning future predictions on the anticipated macro-skill, APC concentrates its representational capacity entirely on skill-induced physical transitions, effectively filtering out task-irrelevant global contexts. To guarantee genuine 3D grounding, this latent bottleneck is rigorously regularized during training via multi-step kinematic tracking and localized geometry rendering using a residual dynamic Gaussian head. Conditioned on these highly focused, task-centric spatial priors, APC achieves substantially more robust and geometrically precise continuous control. Extensive experiments demonstrate that APC significantly outperforms reactive VLA baselines, establishing a highly effective paradigm for 3D spatial reasoning in robotics.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.01845",
+    "pdf": "https://arxiv.org/pdf/2612.01845"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  },
+  {
+   "id": "2612.02327",
+   "slug": "arxiv-2612.02327",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-01",
+   "updated": "2026-12-01",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization",
+   "title_en": "A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization",
+   "authors": [
+    "Nam H. Le"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "tags": [
+    "post-training",
+    "reinforcement learning",
+    "distillation"
+   ],
+   "one_liner": "Large language models are improved after pretraining by reinforcement learning against verifiable rewards and by iterated distillation of their own reasoning traces. Whether this…",
+   "one_liner_en": "Large language models are improved after pretraining by reinforcement learning against verifiable rewards and by iterated distillation of their own reasoning traces. Whether this…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Large language models are improved after pretraining by reinforcement learning against verifiable rewards and by iterated distillation of their own reasoning traces. Whether this post-training creates capability or only sharpens what the base model already contains is debated almost entirely through empirics. Here we give the missing learning-theoretic account as a PAC theory. We model post-training as a rollout learner, whose only access to the task is the empirical mean reward of groups of n sampled completions, and ask when a target is probably approximately learnable in this access model. Group means carry Hoeffding precision Theta(1/sqrt(n)), and this single fact organizes the phenomenology: a visibility theorem bounding what any rollout learner can distinguish, so that correct modes rarer than 1/n can be erased without ever being sampled; a feasibility frontier at which inference-time computation of budget c multiplies the learnable signal, flipping a target from exponentially infeasible to cheaply learnable exactly when n c p_0 clears a constant, where p_0 is the base policy's per-attempt success probability; a compounding condition for iterated distillation; and a dichotomy under which compiling inference-time computation into weights is provably possible or impossible, depending on the direct policy class's representational degree. Simulations matching the theory exactly, in a tabular policy and in a small transformer, reproduce the frontier quantitatively, reproduce both sides of the dichotomy, and exhibit a further trap: once budget accuracy saturates, group-relative advantages vanish, and the signal needed for internalization dies precisely because the inference loop succeeds. Each bound yields a measurable prescription for LLM training.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.02327",
+    "pdf": "https://arxiv.org/pdf/2612.02327"
+   },
+   "retrieved_at": "2026-12-02T19:24:31Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases",
+   "url": "https://arxiv.org/abs/2611.36368",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "# Title:Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases\nHeavy-tailed errors and localized biases can distort the float estimate under fixed nominal weights, so we compare weighting rules under a common integer search.\nbackground noise....Further tests show that whitening can alter IRLS recovery and acceptance....For short-baseline GNSS positioning, weighting rules should therefore be evaluated with the intended whitening and screening procedures to determine how often they yield accurate fixed baselines."
+  },
+  {
+   "title": "Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory - The software and supporting documentation are an excellent resource for understanding GNSS architecture and processing strategie...",
+   "url": "https://arxiv.org/html/2610.40363v2",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Ambiguity resolution plays an important role in high-precision applications. Once the ambiguities in the carrier phase measurements are fixed, the carrier phase becomes an unambiguous pseudorange and can be accurate at the mm level. gLAB employs a solution procedure called floating ambiguities. Even though the carrier phase ambiguity is nominally integer cycle slips, the ambiguities are estimated by the Kalman filter as real numbers, not integers. This is in part to account for DCBs.\nGNSS Type | GPS "
+  },
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "Precise baseline estimation in carrier-phase positioning with global navigation satellite systems (GNSS) depends on resolving the integer ambiguity vector. Conventional integer least squares derives its float solution and search metric from nominal weighted least squares (WLS)....Adaptive weighting improves full-vector recovery over WLS at every tested duration under Gaussian-mixture or Cauchy errors. WLS recovers more vectors in some longer-bias cases with Gaussian or Student- background noise....For short-baseline GNSS positioning,"
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?",
+   "url": "https://arxiv.org/html/2611.41592v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "# Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?\n###### Abstract\nThe resulting rapid fluctuations in signal amplitude and phase are called scintillation [7]. Unlike the delay, scintillation cannot be removed by correction models and can only be partially mitigated [1].\nFor GNSS, they appear as depletions in total electron content (TEC) and as irregularity signatures quantified by scintillation indices such as[7, 8]."
+  },
+  {
+   "title": "From Vector Autoregressions to AI-based Time Series Forecasting: A Review",
+   "url": "https://arxiv.org/html/2607.14279v2",
+   "date": "2026-11-27T16:00:00+00:00",
+   "snippet": "A Review\ntransformer architectures, pretrained foundation models for zero-shot forecasting, and diffusion-based generative forecasters. We connect these methods to the econometric tradition built around the vector autoregression (VAR) by examining how each models the conditional distribution of future observations given the past or predicts selected features of that distribution.\ntransformers;\ntransformers provide an architecture, pretraining supports reuse across forecasting tasks, and diffusion provides a generative forecasting mechanism. They can therefore be combined within the same model.\nwith."
+  },
+  {
+   "title": "The Complexity Router: Cost-Aware Foundation Model Deployment for Time Series ForecastingThanks: © 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to serv",
+   "url": "https://arxiv.org/html/2605.24381v2",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "Wang et al.\nTwo supervised specialists are trained independently on each dataset:\nETTh1 and Exchange are too small for decile analysis or routing, so we use them only to test whether FM dominance varies across regimes (Table IV). Neural training and Chronos sampling are not seeded, so independent runs of the same model differ:\nExtracting the four routing features on a single CPU core takes about 0.9 ms on M4 and 2.7 ms on Traffic (14,035 points),"
+  },
+  {
+   "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2607.01204v2",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "Strong univariate foundation models, such as TiRex,...Multivariate foundation models, including Chronos-2, Moirai, and GTT (Feng et al., 2024), address this limitation but are predominantly based on Transformer architectures....This scaling behavior is fundamentally misaligned with streaming forecasting, where predictions must be updated continuously and efficiently.\nThe model adopts a memory-centric design based on xLSTM, allowing constant-cost state updates as new data arrive. Architecturally,\nHowever,"
+  },
+  {
+   "title": "Tafsut: Temporal Abstractions for Forecasting through Syntheticity, Universality, and Transfer",
+   "url": "https://arxiv.org/html/2611.38847v1",
+   "date": "2026-11-27T16:00:00+00:00",
+   "snippet": "We introduce Tafsut, a probabilistic time-series foundation model that combines synthetic pretraining with modular covariate adaptation. We release an open-source generator that composes white-box time-series processes and pretrain a univariate backbone exclusively on series it generates online.\nSynthetic pretraining gives direct control over the dynamics and observation artifacts a model encounters.\nReusing these mechanisms lets us vary the combination, prevalence, and severity of forecasting conditions across the training mixture and test which choices improve transfer to real series."
+  },
+  {
+   "title": "Zero-Shot Long-Term Forecasting in Foundation Models for Non-Autonomous Dynamical Systems",
+   "url": "https://arxiv.org/html/2611.41148v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "By contrast, DS reconstruction (DSR) FMs learn and infer the TS-generating dynamical process, thereby predicting their long-term behavior. Existing DSRFMs are essentially autonomous, however, and do not naturally account for covariate information.... we demonstrate that across multiple covariate TS forecasting tasks,... without any further modification of the architecture or retraining of the model.\n the DS reconstruction (DSR) FM DynaMix [11] was introduced,\n#### Setup.\nTo quantify forecasting performance,"
+  },
+  {
+   "title": "DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka",
+   "url": "https://arxiv.org/html/2611.35184v1",
+   "date": "2026-11-24T16:00:00+00:00",
+   "snippet": "### III-A Platform and Sensors\n a dedicated u-blox ZED-F9P receiver provides the timing reference for the LiDAR, while an SBG Ellipse-D INS provides dual-frequency raw GNSS observations for post-processed kinematic (PPK) positioning and dual-antenna heading. The dual-antenna heading avoids magnetometer or course-over-ground heading, which fails in stop-and-go traffic, and a VectorNav VN-200 is also recorded as an independent attitude reference."
+  },
+  {
+   "title": "Large-Scale Autonomous Gas Monitoring for Volcanic Environments: A Legged Robot on Mount Etna",
+   "url": "https://arxiv.org/html/2601.07362v3",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": " a multi-sensor fusion state estimator that operates without RTK-GNSS corrections, and a curvature-adaptive lookahead scheme for terrain-aware local navigation.\nTogether,...From the transformed path, a lookahead waypoint is sampled and passed to the Local Planner.\n types,\nWe decided to utilize a LiDAR-SLAM module rather than LiDAR odometry since GNSS availability on Mount Etna was uncertain before deployment, making a SLAM-based solution the more robust choice. In addition,"
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "AgriLiRa4D: A Multi-Sensor UAV Dataset for Robust SLAM in Challenging Agricultural Fields",
+   "url": "https://arxiv.org/html/2512.01753v3",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": " underscoring the need for multi-sensor SLAM systems that integrate lidar,\nLidar sensors provide accurate and illumination-invariant geometric measurements, while emerging 4D radar technology offers complementary advantages including weather robustness and direct velocity estimation (Zhang et al., 2023; Zhuang et al., 2023). Fusing these ranging modalities with inertial measurement units (IMUs) therefore offers a promising pathway to overcoming the inherent limitations of GNSS- and vision-based systems in agricultural UAV applications."
+  },
+  {
+   "title": "Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry",
+   "url": "https://arxiv.org/html/2611.40722v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": " a rolling-shutter (RS) aware direct LiDAR-inertial-visual odometry system that addresses the row-dependent geometric inconsistency arising when RS images are processed under global-shutter (GS) assumptions. In direct LIVO pipelines, this inconsistency degrades photometric optimization, point-cloud colorization, and robustness under fast motion.\nLiDAR-inertial-visual odometry (LIVO) has become an important solution for robotic navigation and mapping in GPS-denied environments....In particular,"
+  },
+  {
+   "title": "FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model",
+   "url": "https://arxiv.org/html/2607.01212v2",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "modular skills with external switching [11, 44, 45, 25],\nWe decompose the task into subtasks gg and augment the bimanual action G=(g1,…,gK)G=(g_{1},\\ldots,g_{K}) with a scalar progress signal ata_{t}, giving ptp_{t}.\nPost-retreat states are free of contact and force constraints, so small errors do not amplify, yielding a narrower initial-state distribution and less cross-subtask distribution shift."
+  },
+  {
+   "title": "Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation",
+   "url": "https://arxiv.org/html/2611.39453v1",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": " generating control programs,\nIn contrast,\nThe agent inspects failures such as blocked approaches, unstable grasps, or incomplete object motion, revises the relevant parts of the program, and tests it again. It retains the operation structure while adapting the motions needed to satisfy the same task goal.\nA change that improves an initial grasp may affect contact later in the operation, so the agent checks the outcome across varied scenes rather than judging a single pose in isolation. The resulting skill is a reusable control procedure;"
+  },
+  {
+   "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+   "url": "https://arxiv.org/html/2611.37870",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "Modern Vision-Language-Action (VLA) architectures and World Action Models (WAMs) typically scale from 3B to 7B parameters [10, 1, 13, 25, 24, 22]. However, scaling model size without physical inductive biases yields diminishing returns....Inference latencies typically range from 190 to 800 ms. While large backbones capture broad semantics, fine manipulation depends on spatial precision and transition dynamics.\n proving that structured latent grounding,"
+  },
+  {
+   "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+   "url": "https://arxiv.org/html/2611.37854v2",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "Language-conditioned controllers learn from human videos [54] or tracker rollouts [72, 84], plan with latent vision-language instructions [92], or replan motion in closed loop [9]. ALV keeps the planner–tracker interface but makes the planner’s output space executable by construction, and it measures closed-loop robustness and dependence on the tracker.\nA frozen Qwen3-VL-2B-Instruct vision-language backbone [2] supplies instruction features without image inputs,\nTogether,"
+  },
+  {
+   "title": "EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation",
+   "url": "https://arxiv.org/html/2611.40708v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "Human egocentric videos provide rich observations of object interactions and environmental changes, yet embodiment differences make such experience difficult to transfer directly into robotic control. We introduce EgoMIP, a unified framework that learns multi-level interaction priors by combining transferable visual foresight with embodiment-specific contact learning.\nRecent vision-language-action (VLA) [21, 5] and world–action models [41, 19] have advanced robotic manipulation from visual observations and demonstrations [6, 15]. Nevertheless,"
+  },
+  {
+   "title": "MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training - License: arXiv",
+   "url": "https://arxiv.org/html/2611.29254v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "We study its data side in multimodal language model (MLLM) post-training, where heterogeneous operations and cross-round evidence must be coordinated. MM-DataLoop organizes data interventions into five operation families and connects them through an Observe–Diagnose–Plan–Execute–Verify–Reflect cycle with shared rule memory.\nbenchmark outcomes inform subsequent acquisition, synthesis, denoising, and recipe composition.\nMLLM post-training uses instruction corpora alongside efficient adaptation methods such as LoRA [15]."
+  },
+  {
+   "title": "Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning",
+   "url": "https://arxiv.org/html/2605.11659v3",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "However,\nMoreover,\n respectively.\nLoRA is an adapter-based reparameterization tuning approach (Hu et al., 2023) that enhances the efficiency of fine-tuning large-scale models by injecting low-rank matrices into the attention layers of transformer architectures. Specifically, it modifies the weight matrices of the attention mechanism by adding low-rank updates (), which significantly reduce the number of trainable parameters while introducing no additional inference latency. The updates are applied as follows:A∗,B∗A_{*},B_{*}"
+  },
+  {
+   "title": "EmbroMaster: Controllable Multi-Stitch Embroidery Synthesis with Craft-Aware Planning",
+   "url": "https://arxiv.org/html/2611.35475v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "For stitch types where real samples are scarce, we train a LoRA model separately to produce diverse synthetic embroidery images. We convert real and synthetic images into flat designs by removing textures while preserving object boundaries and colors, forming pixel-aligned design–stitch pairs.\n#### Paired Design-Stitch Data Curation.\nWe collect high-resolution Su embroidery samples from museums and galleries, with fewer than five clean samples available for many stitches and no paired flat-color designs. For these data-scarce stitches,"
+  },
+  {
+   "title": "Irreducible Supervision Enables Compositional Generalization in Post-Training",
+   "url": "https://arxiv.org/html/2611.38365v1",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "We find that compositional capability is established during SFT, and that it depends on the supervised fine-tuning (SFT) data being irreducible at two levels: the training programs must not collapse to shallower equivalents (structural irreducibility),\nThe typical pipeline is supervised fine-tuning (SFT) on demonstrations followed by reinforcement learning (RL) against verifiable rewards (DeepSeek-AI and others, 2025). However, how post-training leads to true skill mastery is debated.\n##### Models."
+  },
+  {
+   "title": "Distilling Pathology Foundation Models for Mitotic Figure Classification: The Loss and Recovery of Scanner Robustness",
+   "url": "https://arxiv.org/abs/2611.37085v1",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "The Loss and Recovery of Scanner Robustness\n with one of three scanners held out at a time, we distil four LoRA-adapted foundation models into ResNet-18 and ConvNeXt-T students,... with pre-specified contrasts and a paired bootstrap over images and seeds. Distillation transfers the teacher's ranking (AUROC) but not its robustness (F1). Most of the loss, however, needs no retraining: for ResNet-18 and three of the four teachers,"
+  }
+ ]
+}
