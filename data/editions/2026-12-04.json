@@ -1,0 +1,606 @@
+{
+ "edition": {
+  "date": "2026-12-04",
+  "number": 23,
+  "title": "2026-12-04 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold…"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-03T23:06:21Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.03173",
+   "slug": "arxiv-2612.03173",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
+   "title_en": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
+   "authors": [
+    "Joshua Gibson",
+    "Andrew Couch",
+    "Cheng Chen"
+   ],
+   "cats": [
+    "cs.AI",
+    "cs.CE",
+    "cs.LG"
+   ],
+   "tags": [
+    "neural network",
+    "physics-informed",
+    "neural operator"
+   ],
+   "one_liner": "Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace lamin…",
+   "one_liner_en": "Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace lamin…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace laminates, where each candidate cycle otherwise needs a finite element method (FEM) solve to check temperature and degree-of-cure limits. They are cited as up to 500 times faster than FEM, with training cost amortized over many runs at fixed physics. In autoclave cure the inputs to a cure model change with prepreg out-time, tooling and the part's position in the autoclave, and each such revision requires the surrogate to be retrained. This paper measures how that retraining cost behaves under physics revision and how the resulting break-even reuse count scales with the cost of one FEM solve. A PINO trained on twenty FEM solves of a one-dimensional model of the autoclave cure of a 38 mm AS4/8552 laminate is subjected to five parameter revisions and one boundary-operator revision, each repaired with ten FEM solves of the revised problem. In FEM-equivalent solves (FES), wall-clock time divided by the time of one FEM solve on the same machine, one full FEM optimization costs 31 to 34 FES and one repair 117 to more than 1,533 FES. In 22 of 24 revision-strategy pairs the repair succeeds in every seed or in none, and neither the magnitude of a revision nor how far it moves the solution orders its cost. On the 0.8 s solve used here the surrogate becomes the cheaper route after 3.6 to more than 45 re-optimizations per revision; with the cheapest strategy that count falls to one once a solve costs 7 to 28 times more, and approaches a floor of 0.59 set by the twenty FEM solves of training and validation data.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.03173",
+    "pdf": "https://arxiv.org/pdf/2612.03173"
+   },
+   "retrieved_at": "2026-12-03T23:01:20Z"
+  },
+  {
+   "id": "2611.38137",
+   "slug": "arxiv-2611.38137",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "score": 62,
+   "domain_scores": {
+    "perception": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM",
+   "title_en": "SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM",
+   "authors": [
+    "Yingyu Wang",
+    "Tiancheng Li",
+    "Lan Wu",
+    "Liang Zhao",
+    "Shoudong Huang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam",
+    "lidar"
+   ],
+   "one_liner": "Signed distance fields (SDFs) provide continuous representations for dense geometric mapping, but in conventional tracking and fusion pipelines, pose errors can become embedded in…",
+   "one_liner_en": "Signed distance fields (SDFs) provide continuous representations for dense geometric mapping, but in conventional tracking and fusion pipelines, pose errors can become embedded in…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Signed distance fields (SDFs) provide continuous representations for dense geometric mapping, but in conventional tracking and fusion pipelines, pose errors can become embedded in the reconstructed geometry when observations are integrated using imperfect pose estimates. We present SDF-BA, a geometric bundle adjustment formulation that jointly optimizes robot poses and truncated signed distance field (TSDF) values from LiDAR range observations. A central formulation challenge is to establish geometric observation--map constraints from range observations, since signed distances inferred from locally observed surfaces do not, in general, coincide with the corresponding values of the global SDF. To address this challenge, we exploit the geometric relationships among signed distances, field gradients, and surface locations to construct pose-dependent observation--map constraints directly in the SDF domain. The resulting nonlinear least squares formulation uses range observations to jointly constrain the robot trajectory, the zero-level surface, and off-surface TSDF values within a unified geometric objective, rather than treating the map solely as a fixed reference for pose estimation. To maintain computational tractability, we introduce a compact TSDF optimization state. For large-scale environments, we integrate SDF-BA into a submap-based SLAM framework that jointly optimizes robot poses and TSDF values within local submaps and aligns the submaps through direct SDF-based graph optimization. Extensive experiments on public LiDAR datasets evaluate trajectory accuracy, reconstruction quality, robustness, and computational efficiency. The results show improved trajectory accuracy and reconstruction quality over representative state-of-the-art approaches, while ablation studies demonstrate the benefits of joint pose--map optimization and geometric constraints beyond the zero-level surface.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.38137",
+    "pdf": "https://arxiv.org/pdf/2611.38137"
+   },
+   "retrieved_at": "2026-12-03T23:01:20Z"
+  },
+  {
+   "id": "2612.03290",
+   "slug": "arxiv-2612.03290",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "sim2real",
+    "multimodal"
+   ],
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "score": 83,
+   "domain_scores": {
+    "embodied": 83,
+    "training": 38
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+   "title_en": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+   "authors": [
+    "Xiwen Chen",
+    "Zelin Li",
+    "Zhiruo Zhou",
+    "Yinghao Wang",
+    "Xiaojun Zhu",
+    "Houde Liu"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "vision-language-action",
+    "embodied",
+    "reinforcement learning",
+    "sim-to-real",
+    "manipulation"
+   ],
+   "one_liner": "Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent f…",
+   "one_liner_en": "Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent f…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent features, making state errors difficult to measure or link to failures. We present MetricBridge, the first metric state interface between a frozen embodied vision-language model and a shared multi-embodiment policy. A lightweight readout head estimates state from the frozen model's features. A dynamics prediction module, learned autonomously from positions, provides controller states unavailable from images. A shared policy converts these states into short action sequences (action chunks) for three robot types. With only 17M trainable parameters (0.4% of the frozen 4B backbone), checkpoints trained with the same setup cover four benchmark suites under official protocols. Replacing state estimates with ground truth one component at a time links the WidowX performance loss to the grasped object's pose. MetricBridge achieves state-of-the-art success on WidowX (77.8%) and Google Robot Variant Aggregation (75.9%) among simulator-trained methods that use no reinforcement learning or test-time search, matching or exceeding several recent systems fine-tuned on real-robot data. Without training on perturbed data, it reaches 55.2% on the LIBERO-Plus robot-initial-state tests, well above the highest official leaderboard score. On a real robot arm, initializing from simulation-trained weights raises success from 57.6% to 78.8% compared with training from scratch across five tasks, bridging the sim-to-real gap and generalizing to a task absent from simulation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.03290",
+    "pdf": "https://arxiv.org/pdf/2612.03290"
+   },
+   "retrieved_at": "2026-12-03T23:01:20Z"
+  },
+  {
+   "id": "2612.04106",
+   "slug": "arxiv-2612.04106",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "score": 83,
+   "domain_scores": {
+    "training": 83
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+   "title_en": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+   "authors": [
+    "Fuyuan Zhang",
+    "Xiaodong Zhong",
+    "Huabi Liang",
+    "Ping Lu",
+    "Guirong Xu",
+    "Hengyuan Cao",
+    "Hui Zhang",
+    "Haidong Wang",
+    "Xiaohua Luo"
+   ],
+   "cats": [
+    "cs.CL",
+    "cs.IR",
+    "cs.LG"
+   ],
+   "tags": [
+    "sft",
+    "post-training",
+    "reinforcement learning",
+    "distillation",
+    "evaluation"
+   ],
+   "one_liner": "Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound…",
+   "one_liner_en": "Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound latency and concurrency, API and self-hosted inference costs scale with volume, and long chain-of-thought (CoT) tightens both. We study two scenarios and a low-cost path: resume screening must return a verdict in one minute, replacing a per-call external API with a self-hosted model; ad-invitation ranking must consume all JD-resume pairs in about ten minutes, so any slowdown misses the window. They leave one feasible region: a single small model with no-CoT inference. We build on Qwen3-4B and organize JD dimension extraction, dimension-level matching, and overall matching into a capability ladder, with independent samples and one distillation pipeline for two-stage training: an SFT cold start followed by GSPO-based reinforcement learning (RL). On stratified evaluation sets (4,388/3,587/4,093), SFT (E9) raises the exact-match rate of both structured tasks from 23.0/14.2 to 72.4/59.8, and RL4 further to 88.4/64.1; overall matching stays near 0.64. Dimension extraction exceeds Qwen3.7-Max and DeepSeek-V4-Pro, dimension-level matching trails them by 3.6-7.8 pp yet beats Qwen3.7-Plus and DeepSeek-V4-Flash, and overall matching trades wins and losses with all four. RL gains shrink with reward verifiability: largest on extraction; on noisy semantic judgment, SFT must come first, with RL as conditional refinement. Online experiments yield two re-ranking rules: the LLM re-ranking increment concentrates in a pCVR band, where in-band weighting helps, with limited cross-band gain; after rollout by job family, HR positive feedback rises in soft-semantic families and falls in hard-skill families, canceling out globally. LLM intervention in re-ranking should thus be opened by band and job family, not at full volume.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.04106",
+    "pdf": "https://arxiv.org/pdf/2612.04106"
+   },
+   "retrieved_at": "2026-12-03T23:01:20Z"
+  },
+  {
+   "id": "2611.37428",
+   "slug": "arxiv-2611.37428",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Structure Before Strength: Physics-Informed Reference Eikonal Learning for High-Frequency Radio Map Construction",
+   "title_en": "Structure Before Strength: Physics-Informed Reference Eikonal Learning for High-Frequency Radio Map Construction",
+   "authors": [
+    "Sicong Ye",
+    "Sibo Zhang",
+    "Yichen Luo",
+    "Ming Xiao",
+    "H. Vincent Poor"
+   ],
+   "cats": [
+    "eess.SP",
+    "cs.AI"
+   ],
+   "tags": [
+    "neural network",
+    "prediction",
+    "physics-informed"
+   ],
+   "one_liner": "Accurate radio maps provide spatial channel knowledge for environment-aware wireless communications. However, their construction remains challenging in high-frequency multipath en…",
+   "one_liner_en": "Accurate radio maps provide spatial channel knowledge for environment-aware wireless communications. However, their construction remains challenging in high-frequency multipath en…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurate radio maps provide spatial channel knowledge for environment-aware wireless communications. However, their construction remains challenging in high-frequency multipath environments, where the underlying wave field exhibits rapid wavelength-scale spatial oscillations and complicated multipath interference. This paper proposes a propagation-structure-aware framework for received signal strength (RSS) radio-map construction. Based on high-frequency asymptotic analysis, we introduce a reference eikonal function that yields a direction-dependent redistribution of local spatial frequencies. We quantify the resulting branch-wise spatial frequency in terms of directional mismatch with the reference direction and identify an angular condition for spatial-frequency suppression. We further construct a computationally tractable surrogate reference eikonal that approximates the dominant propagation structure, and characterize its piecewise behavior in terms of smooth regions and critical regions. Building on this characterization, we develop a two-stage learning framework that first employs a physics-informed neural network (PINN) to estimate the reference eikonal under joint physics and data supervision, and subsequently exploits it as propagation-aware auxiliary information for RSS radio-map prediction. Experiments demonstrate that the proposed framework consistently achieves the lowest normalized mean squared error (NMSE) across diverse propagation settings, with consistent improvements across different backbones and enhanced training-data efficiency. The reference-eikonal construction is computationally efficient and yields accurate estimates that remain robust to moderate reference-direction mismatch, while ablation studies confirm the effectiveness of the proposed method.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.37428",
+    "pdf": "https://arxiv.org/pdf/2611.37428"
+   },
+   "retrieved_at": "2026-12-03T23:01:20Z"
+  },
+  {
+   "id": "2612.01307",
+   "slug": "arxiv-2612.01307",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-01",
+   "updated": "2026-12-01",
+   "score": 61,
+   "domain_scores": {
+    "perception": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure",
+   "title_en": "Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure",
+   "authors": [
+    "Thomas Vreys",
+    "Anton Lambrecht",
+    "Adelina Giurea",
+    "Jono Vanhie-Van Gerwen",
+    "Jeroen Hoebeke",
+    "Eli De Poorter"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam",
+    "lidar",
+    "localization"
+   ],
+   "one_liner": "Robotic Simultaneous Localization and Mapping (SLAM) in visually degraded environments requires sensing that remains reliable when cameras and LiDAR may fail. Ultra Wideband (UWB)…",
+   "one_liner_en": "Robotic Simultaneous Localization and Mapping (SLAM) in visually degraded environments requires sensing that remains reliable when cameras and LiDAR may fail. Ultra Wideband (UWB)…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robotic Simultaneous Localization and Mapping (SLAM) in visually degraded environments requires sensing that remains reliable when cameras and LiDAR may fail. Ultra Wideband (UWB) radar is a promising alternative, yet anchorless UWB radar SLAM struggles to estimate reflection bearings without custom antenna arrays or platform motion and lacks metric loop closure to bound accumulated odometry drift. We present an anchorless UWB radar SLAM system using five off-the-shelf Qorvo IEEE802.15.4z transceivers on a mobile robot. Each receiver measures both the range and the Angle of Arrival (AoA) of individual reflections, which the front-end fuses into probabilistic occupancy submaps. The back-end aligns local maps via correlative grid matching, accepts revisits based on the score margin over the best competing alignment, and optimizes the resulting metric constraints in a pose graph. On a 454 s recording with Motion Capture (MoCap) ground truth and injected odometry noise, loop closure reduces the median Absolute Trajectory Error (ATE) from 1.562 m to 0.138 m at the highest noise level. Accepted loop closures reach 98.4% precision with relative-pose errors of 6.5 cm and 2.7 degrees, while per-reflection AoA yields more valid loop closures and more accurate maps than range-only fusion.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.01307",
+    "pdf": "https://arxiv.org/pdf/2612.01307"
+   },
+   "retrieved_at": "2026-12-03T23:01:20Z"
+  },
+  {
+   "id": "2612.02981",
+   "slug": "arxiv-2612.02981",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "uncertainty",
+    "multimodal"
+   ],
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+   "title_en": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+   "authors": [
+    "Aathman Tharmasanthiran",
+    "Robin M. A. Eshraghi",
+    "Jayanth Srinivasa",
+    "Akshay Jajoo",
+    "Upinder Kaur"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "navigation",
+    "manipulation"
+   ],
+   "one_liner": "End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene lay…",
+   "one_liner_en": "End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene lay…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene layout or robot morphology shifts. Modular tool-calling agents decouple low-level control, yet still rely on foundation models to track task state in text transcripts, judge visual groundings, and dispatch irreversible physical motions. We contend that dependable zero-shot robot autonomy depends on moving these executive responsibilities into a dedicated runtime harness. We present ANCHOR, a verify-before-commit executive harness in which stateless, interchangeable vision-language model (VLM) planners act exclusively through typed semantic primitives. Geometric adapters lift 2D images and map points into 3D metric goals for off-the-shelf mapping, navigation, segmentation, and grasping modules. To resolve the standoff mismatch between obstacle-inflated base navigation and close-range perception, a visibility-constrained whole-body inverse kinematics solver couples base placement with 6-DoF manipulation. Programmatic transition rules update task checklists and uncertainty-aware spatial memory directly from execution outcomes, while multi-stage visual gates screen flawed groundings before motion and audit trajectories afterward. Operating zero-shot without demonstrations, ANCHOR improves R2R-CE navigation success from 48.0% to 63.0% over a matched-backbone tool-calling agent and raises mean partial-completion q-scores from 26.6% to 67.3% across five embodiment-adapted OmniGibson household tasks over the demonstration-trained 2025 BEHAVIOR Challenge winner.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.02981",
+    "pdf": "https://arxiv.org/pdf/2612.02981"
+   },
+   "retrieved_at": "2026-12-03T23:01:20Z"
+  },
+  {
+   "id": "2612.02551",
+   "slug": "arxiv-2612.02551",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-01",
+   "updated": "2026-12-01",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training",
+   "title_en": "Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training",
+   "authors": [
+    "Lorenzo Rossi",
+    "Kaif Shaikh",
+    "Franziska Boenisch",
+    "Adam Dziedzic"
+   ],
+   "cats": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "tags": [
+    "parameter-efficient",
+    "fine-tuning",
+    "post-training",
+    "benchmark"
+   ],
+   "one_liner": "Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. Such post-training often relies…",
+   "one_liner_en": "Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. Such post-training often relies…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. Such post-training often relies on preference data from users, annotators, or model interactions, which may contain sensitive prompts, private responses, proprietary tasks, or confidential judgments. Understanding the privacy implications of this data is therefore essential. Membership inference attacks (MIAs), which test whether a record was used for training, are the de facto standard for empirical privacy auditing in machine learning. However, preference-based post-training changes the unit of membership: a training record contains a prompt, a preferred response, and a dispreferred response, rather than a single input-output sequence. Audits that ignore this structure can under-report leakage. We therefore introduce a benchmark protocol that adapts strong reference-model MIAs to complete preference records. Our protocol asks whether membership is exposed by either response alone, by the model's preference between them, or by the two responses jointly. We find that auditing the response pair can reveal membership evidence missed when the record is reduced to a single score. Across three preference datasets, two model families, and seven post-training objectives spanning three post-training families, measured leakage depends strongly on both the audited record statistic and the training objective, with imbalanced risk between preferred and dispreferred responses. We further evaluate the impact of parameter-efficient fine-tuning (PEFT) and differential privacy (DP), finding widely varying privacy-utility trade-offs. Overall, preference-based post-training leaks in ways that standard single-response audits can miss, motivating formal privacy methods that protect complete preference records while preserving post-training utility.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.02551",
+    "pdf": "https://arxiv.org/pdf/2612.02551"
+   },
+   "retrieved_at": "2026-12-03T23:01:20Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory - The software and supporting documentation are an excellent resource for understanding GNSS architecture and processing strategie...",
+   "url": "https://arxiv.org/html/2610.40363v2",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Ambiguity resolution plays an important role in high-precision applications. Once the ambiguities in the carrier phase measurements are fixed, the carrier phase becomes an unambiguous pseudorange and can be accurate at the mm level. gLAB employs a solution procedure called floating ambiguities. Even though the carrier phase ambiguity is nominally integer cycle slips, the ambiguities are estimated by the Kalman filter as real numbers, not integers. This is in part to account for DCBs.\nGNSS Type | GPS "
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?",
+   "url": "https://arxiv.org/html/2611.41592v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "# Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?\n###### Abstract\nThe resulting rapid fluctuations in signal amplitude and phase are called scintillation [7]. Unlike the delay, scintillation cannot be removed by correction models and can only be partially mitigated [1].\nFor GNSS, they appear as depletions in total electron content (TEC) and as irregularity signatures quantified by scintillation indices such as[7, 8]."
+  },
+  {
+   "title": "From Vector Autoregressions to AI-based Time Series Forecasting: A Review",
+   "url": "https://arxiv.org/html/2607.14279v2",
+   "date": "2026-11-27T16:00:00+00:00",
+   "snippet": "A Review\ntransformer architectures, pretrained foundation models for zero-shot forecasting, and diffusion-based generative forecasters. We connect these methods to the econometric tradition built around the vector autoregression (VAR) by examining how each models the conditional distribution of future observations given the past or predicts selected features of that distribution.\ntransformers;\ntransformers provide an architecture, pretraining supports reuse across forecasting tasks, and diffusion provides a generative forecasting mechanism. They can therefore be combined within the same model.\nwith."
+  },
+  {
+   "title": "Zero-Shot Long-Term Forecasting in Foundation Models for Non-Autonomous Dynamical Systems",
+   "url": "https://arxiv.org/html/2611.41148v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "By contrast, DS reconstruction (DSR) FMs learn and infer the TS-generating dynamical process, thereby predicting their long-term behavior. Existing DSRFMs are essentially autonomous, however, and do not naturally account for covariate information.... we demonstrate that across multiple covariate TS forecasting tasks,... without any further modification of the architecture or retraining of the model.\n the DS reconstruction (DSR) FM DynaMix [11] was introduced,\n#### Setup.\nTo quantify forecasting performance,"
+  },
+  {
+   "title": "Tafsut: Temporal Abstractions for Forecasting through Syntheticity, Universality, and Transfer",
+   "url": "https://arxiv.org/html/2611.38847v1",
+   "date": "2026-11-27T16:00:00+00:00",
+   "snippet": "We introduce Tafsut, a probabilistic time-series foundation model that combines synthetic pretraining with modular covariate adaptation. We release an open-source generator that composes white-box time-series processes and pretrain a univariate backbone exclusively on series it generates online.\nSynthetic pretraining gives direct control over the dynamics and observation artifacts a model encounters.\nReusing these mechanisms lets us vary the combination, prevalence, and severity of forecasting conditions across the training mixture and test which choices improve transfer to real series."
+  },
+  {
+   "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2607.01204v2",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "Strong univariate foundation models, such as TiRex,...Multivariate foundation models, including Chronos-2, Moirai, and GTT (Feng et al., 2024), address this limitation but are predominantly based on Transformer architectures....This scaling behavior is fundamentally misaligned with streaming forecasting, where predictions must be updated continuously and efficiently.\nThe model adopts a memory-centric design based on xLSTM, allowing constant-cost state updates as new data arrive. Architecturally,\nHowever,"
+  },
+  {
+   "title": "Zero-Shot Long-Term Forecasting in Foundation Models for Non-Autonomous Dynamical Systems",
+   "url": "https://arxiv.org/abs/2611.41148",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "Abstract:Most real world time series (TS) originate from some underlying dynamical system (DS), often with known external drivers or modulating factors like solar cycles or specific events. TS foundation models (TSFMs) can incorporate these drivers as covariates, but they are optimized for short-range forecasts and do not preserve a DS' long-term dynamical properties. By contrast, DS reconstruction (DSR) FMs learn and infer the TS-generating dynamical process, thereby predicting their long-term behavior.\n## Submission history"
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "AgriLiRa4D: A Multi-Sensor UAV Dataset for Robust SLAM in Challenging Agricultural Fields",
+   "url": "https://arxiv.org/html/2512.01753v3",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": " underscoring the need for multi-sensor SLAM systems that integrate lidar,\nLidar sensors provide accurate and illumination-invariant geometric measurements, while emerging 4D radar technology offers complementary advantages including weather robustness and direct velocity estimation (Zhang et al., 2023; Zhuang et al., 2023). Fusing these ranging modalities with inertial measurement units (IMUs) therefore offers a promising pathway to overcoming the inherent limitations of GNSS- and vision-based systems in agricultural UAV applications."
+  },
+  {
+   "title": "DUAL-Fusion: A Deep UWB-IMU Adaptive Learning Framework for Robust Indoor Positioning",
+   "url": "https://arxiv.org/html/2612.01080",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "The fusion of ultra-wideband (UWB) and inertial measurement unit (IMU) sensors is widely adopted for indoor localization in GPS-denied environments,\nAn inertial measurement unit (IMU) provides high-rate motion information,\nHowever,\nGiven the known anchor positions ({𝐬i}i=1Na\\{\\mathbf{s}_{i}\\}_{i=1}^{N_{a}}) where 𝐬i∈ℝ3\\mathbf{s}_{i}\\in\\mathbb{R}^{3} denotes the number of anchors,"
+  },
+  {
+   "title": "Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry",
+   "url": "https://arxiv.org/html/2611.40722v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "# Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry\n a rolling-shutter (RS) aware direct LiDAR-inertial-visual odometry system that addresses the row-dependent geometric inconsistency arising when RS images are processed under global-shutter (GS) assumptions. In direct LIVO pipelines, this inconsistency degrades photometric optimization, point-cloud colorization, and robustness under fast motion.\nRepresentative systems such as FAST-LIVO [1],\nThe main contributions are:"
+  },
+  {
+   "title": "ICCF: Learning In Context Consistent Features via Discriminative Objective",
+   "url": "https://arxiv.org/html/2612.03826v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "# ICCF: Learning In Context Consistent Features via Discriminative Objective\nTo demonstrate capabilities of our approach, we evaluate it on the comprehensive set of experiments spanning: feature matching, label propagation, segmentation, 3D lifting and camera pose estimation. Across those, our method produces informative features that can be reliably correlated across context, working in both 2D and 3D regime. The project page is available under: https://swirtab.github.io/ICCF/\n## 3 Method"
+  },
+  {
+   "title": "EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation",
+   "url": "https://arxiv.org/html/2611.40708v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "Human egocentric videos provide rich observations of object interactions and environmental changes, yet embodiment differences make such experience difficult to transfer directly into robotic control. We introduce EgoMIP, a unified framework that learns multi-level interaction priors by combining transferable visual foresight with embodiment-specific contact learning.\nRecent vision-language-action (VLA) [21, 5] and world–action models [41, 19] have advanced robotic manipulation from visual observations and demonstrations [6, 15]. Nevertheless,"
+  },
+  {
+   "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+   "url": "https://arxiv.org/html/2611.37854v2",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "Language-conditioned controllers learn from human videos [54] or tracker rollouts [72, 84], plan with latent vision-language instructions [92], or replan motion in closed loop [9]. ALV keeps the planner–tracker interface but makes the planner’s output space executable by construction, and it measures closed-loop robustness and dependence on the tracker.\nA frozen Qwen3-VL-2B-Instruct vision-language backbone [2] supplies instruction features without image inputs,\nTogether,"
+  },
+  {
+   "title": "Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation",
+   "url": "https://arxiv.org/html/2611.39453v1",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": " generating control programs,\nDexterous policies are trained from simulation-based reinforcement learning [34], teleoperation and wearable motion capture [35][36], and demonstrations synthesized from a few source episodes [37].\nIt retains the operation structure while adapting the motions needed to satisfy the same task goal.\nA change that improves an initial grasp may affect contact later in the operation, so the agent checks the outcome across varied scenes rather than judging a single pose in isolation. The resulting skill is a reusable control procedure;"
+  },
+  {
+   "title": "Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies",
+   "url": "https://arxiv.org/html/2611.39508v1",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": "Vision-language-action (VLA) policies learn from robot observations and demonstrated actions, but typically overlook the muscle activity of the human operator during teleoperation. We investigate whether electromyography (EMG) can provide complementary supervision for VLA learning without requiring physiological measurements at inference.\nVision-language-action models have made remarkable progress in robotic manipulation, learning to translate visual observations, language instructions, and robot states into actions. Yet, demonstrations collected through human teleoperation tell only part of the story.\nThe..."
+  },
+  {
+   "title": "FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos",
+   "url": "https://arxiv.org/html/2611.40406v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "Empirically,\n texture,\n post-training,\nStage 1 learns a physically grounded LAM from large-scale multi-lab robot videos, using a calibrated subset to anchor the latent space to camera-frame kinematics. Stage 2 uses the resulting discrete latent action tokens as supervision for VLA pretraining, injecting motion abstraction into the policy backbone without requiring dense action labels. Stage 3 adapts the pretrained VLA to the target environment by jointly optimizing over source action-labeled data and pseudo-labeled generated videos.\n,"
+  },
+  {
+   "title": "Grasp Any Region v2: Generalist Multimodal Region Experts at Scale",
+   "url": "https://arxiv.org/html/2612.03255v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "In this paper, we address these limitations in two steps....We train it on a 2M regional dataset built by filtering mislabeled or out-of-mask captions and expanding multi-region reasoning data. Then, to avoid custom vision modules and catastrophic forgetting, we distill GAR-v2 into an original general-purpose MLLM, GAR-Lite, via privileged dual-teacher on-policy distillation.\nThe supervision is noisy....Fine-tuning a general MLLM on region data,"
+  },
+  {
+   "title": "MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training - License: arXiv",
+   "url": "https://arxiv.org/html/2611.29254v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "We study its data side in multimodal language model (MLLM) post-training, where heterogeneous operations and cross-round evidence must be coordinated. MM-DataLoop organizes data interventions into five operation families and connects them through an Observe–Diagnose–Plan–Execute–Verify–Reflect cycle with shared rule memory.\nbenchmark outcomes inform subsequent acquisition, synthesis, denoising, and recipe composition.\nMLLM post-training uses instruction corpora alongside efficient adaptation methods such as LoRA [15]."
+  },
+  {
+   "title": "SAGE: Subpopulation-Aware Generative Enhancement for Mitigating Spurious Correlations",
+   "url": "https://arxiv.org/html/2609.01051v2",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": " a two-stage generative augmentation framework.... we adapt a conditional diffusion model via LoRA alongside learnable sub-label token embeddings, generating targeted synthetic data to fill underrepresented regions in the training set and construct a sub-label-balanced synthetic reweighting set for last-layer reweighting.\nSecond,\nwhere denotes the total empirical sample size of the merged group N(Gm)=∑i∈GmNiN(G_{m})=\\sum_{i\\in G_{m}}N_{i} in the original training set,...,"
+  },
+  {
+   "title": "Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning",
+   "url": "https://arxiv.org/html/2605.11659v3",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": " which contains abundant labeled samples.\nLoRA is an adapter-based reparameterization tuning approach (Hu et al., 2023) that enhances the efficiency of fine-tuning large-scale models by injecting low-rank matrices into the attention layers of transformer architectures. Specifically, it modifies the weight matrices of the attention mechanism by adding low-rank updates (), which significantly reduce the number of trainable parameters while introducing no additional inference latency. The updates are applied as follows:A∗,B∗A_{*},B_{*}"
+  },
+  {
+   "title": "Irreducible Supervision Enables Compositional Generalization in Post-Training",
+   "url": "https://arxiv.org/html/2611.38365v1",
+   "date": "2026-11-26T16:00:00+00:00",
+   "snippet": "We find that compositional capability is established during SFT, and that it depends on the supervised fine-tuning (SFT) data being irreducible at two levels: the training programs must not collapse to shallower equivalents (structural irreducibility),\nThe typical pipeline is supervised fine-tuning (SFT) on demonstrations followed by reinforcement learning (RL) against verifiable rewards (DeepSeek-AI and others, 2025). However, how post-training leads to true skill mastery is debated.\n##### Models."
+  }
+ ]
+}
