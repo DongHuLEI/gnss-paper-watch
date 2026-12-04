@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T23:06:21Z",
+ "checked_at": "2026-12-04T12:14:05Z",
  "checked_date": "2026-12-04",
  "retrieval_status": "ok",
  "retrieved_at": "2026-12-03T23:06:21Z",
@@ -79,7 +79,7 @@
    "daily_fetch_limit": 6
   }
  },
- "supplement_status": "ok",
+ "supplement_status": "not_requested",
  "full_reading": {
   "skill": "paper-deep-reading",
   "skill_sha256": "fa7c747c016058d5f0d7af532759ea948405941a99066007468520a452e6ea3f",
@@ -91,5 +91,5 @@
   },
   "pending": 83
  },
- "result": "updated"
+ "result": "already_checked"
 }
