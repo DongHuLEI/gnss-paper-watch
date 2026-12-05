@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-04T12:14:05Z",
- "checked_date": "2026-12-04",
+ "checked_at": "2026-12-05T05:28:11Z",
+ "checked_date": "2026-12-05",
  "retrieval_status": "ok",
- "retrieved_at": "2026-12-03T23:06:21Z",
+ "retrieved_at": "2026-12-05T05:28:11Z",
  "queries": [
   {
    "domain": "gnss",
    "status": "ok",
-   "returned": 9,
+   "returned": 10,
    "accepted": 3
   },
   {
@@ -20,34 +20,34 @@
    "domain": "ml",
    "status": "ok",
    "returned": 60,
-   "accepted": 20
+   "accepted": 19
   },
   {
    "domain": "perception",
    "status": "ok",
-   "returned": 31,
-   "accepted": 12
+   "returned": 34,
+   "accepted": 13
   },
   {
    "domain": "embodied",
    "status": "ok",
    "returned": 60,
-   "accepted": 51
+   "accepted": 50
   },
   {
    "domain": "training",
    "status": "ok",
    "returned": 60,
-   "accepted": 29
+   "accepted": 33
   }
  ],
- "candidate_count": 109,
- "issue_date": "2026-12-04",
+ "candidate_count": 111,
+ "issue_date": "2026-12-05",
  "issue_papers": 8,
  "ai_summaries": 0,
  "full_readings": 0,
  "ai": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "model": "deepseek-flash",
   "requests": {
    "chat": 1,
@@ -60,17 +60,17 @@
    "fetch": 0
   },
   "input_tokens": 11311,
-  "output_tokens": 6140,
-  "accounted_tokens": 17451,
+  "output_tokens": 4626,
+  "accounted_tokens": 15937,
   "uncertain_reserved_tokens": 0,
   "errors": [
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-03T23:03:48Z"
+    "at": "2026-12-05T05:27:29Z"
    }
   ],
-  "updated": "2026-12-03T23:03:48Z",
+  "updated": "2026-12-05T05:27:29Z",
   "state": "ready",
   "limits": {
    "daily_paper_limit": 10,
@@ -79,17 +79,17 @@
    "daily_fetch_limit": 6
   }
  },
- "supplement_status": "not_requested",
+ "supplement_status": "ok",
  "full_reading": {
   "skill": "paper-deep-reading",
   "skill_sha256": "fa7c747c016058d5f0d7af532759ea948405941a99066007468520a452e6ea3f",
   "states": {
    "complete": 51,
-   "daily_token_limit": 68,
-   "source_unavailable": 14,
+   "daily_token_limit": 73,
+   "source_unavailable": 17,
    "full_text_exceeds_configured_limit": 1
   },
-  "pending": 83
+  "pending": 91
  },
- "result": "already_checked"
+ "result": "updated"
 }

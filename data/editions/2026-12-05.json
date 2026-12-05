@@ -1,0 +1,637 @@
+{
+ "edition": {
+  "date": "2026-12-05",
+  "number": 24,
+  "title": "2026-12-05 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Indu…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse We…"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-05T05:28:11Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.06178",
+   "slug": "arxiv-2612.06178",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage",
+   "title_en": "Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage",
+   "authors": [
+    "Bo Li",
+    "Junwei Ma",
+    "Samuel Brody",
+    "Xiangpeng Li",
+    "Ali Mostafavi"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "prediction",
+    "physics-informed"
+   ],
+   "one_liner": "Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed buil…",
+   "one_liner_en": "Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed buil…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information unavailable at regional scale, while data-driven models may learn event-specific patterns from limited, heterogeneous observations. Moreover, spatial priorities are typically derived from absolute damage estimates without optimizing severity ranking. We develop Wind2Damage, a lightweight physics informed dual task framework for pre landfall damage prediction. It integrates a shared wind-damage physics backbone with two task specific heads: absolute damage estimation head through residual learning and relative severity ranking head through pairwise optimization. Developed using three historical hurricanes and evaluated on Hurricane Ida, the absolute head reduced deviance by 14.1 to 27.7% relative to baseline models. The ranking head improved performance by 33.1 to 79.4% over four baseline models and identified the highest-priority 10% of cells, covering 42.7% of the severely damaged buildings. These complementary outputs can inform early damage assessment planning and targeted spatial deployment.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.06178",
+    "pdf": "https://arxiv.org/pdf/2612.06178"
+   },
+   "retrieved_at": "2026-12-05T05:25:27Z"
+  },
+  {
+   "id": "2612.05393",
+   "slug": "arxiv-2612.05393",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 69,
+   "domain_scores": {
+    "perception": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions",
+   "title_en": "UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions",
+   "authors": [
+    "Weisheng Gong",
+    "Chen He",
+    "Z. Jane Wang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam",
+    "lidar",
+    "localization"
+   ],
+   "one_liner": "Compound adverse weather, low illumination, and road impacts jointly degrade geometric, visual, and inertial measurements. This paper presents UC-SLAM, an environment-adaptive mul…",
+   "one_liner_en": "Compound adverse weather, low illumination, and road impacts jointly degrade geometric, visual, and inertial measurements. This paper presents UC-SLAM, an environment-adaptive mul…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Compound adverse weather, low illumination, and road impacts jointly degrade geometric, visual, and inertial measurements. This paper presents UC-SLAM, an environment-adaptive multisensor SLAM system built around three coordinated radar--LiDAR reliability mechanisms. The unified snow-rejection policy (USP) gives range-consistent static radar support first-priority veto authority over Doppler-motion and free-space/isolation rejection, then applies frame-level guards to regulate the resulting point set. Residual-Only Radar Plane Refinement (RAPR) blends radar-supported and LiDAR plane normals for pose-residual evaluation while retaining LiDAR-derived plane parameters in the persistent map. Weather-Adaptive Radar Weighting (WARW) scales radar residuals by a self-quality factor derived from the static-return ratio, reducing radar influence to its numerical floor when static support is insufficient. A vision-language model (VLM) selects scene-dependent sensor settings from RGB imagery. We evaluate localization and mapping on 14 selected DIDLM sequences and six regular-scene NTU4DRadLM sequences. Across DIDLM, UC-SLAM achieves a mean translational ATE RMSE of 7.86~m, compared with 9.32~m for Fast-LiVO2, while producing clearer rainy-scene maps.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.05393",
+    "pdf": "https://arxiv.org/pdf/2612.05393"
+   },
+   "retrieved_at": "2026-12-05T05:25:27Z"
+  },
+  {
+   "id": "2612.05971",
+   "slug": "arxiv-2612.05971",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+   "title_en": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+   "authors": [
+    "Dongming Wu",
+    "Xilin He",
+    "Yijia Fan",
+    "Hangjian Ye",
+    "Jiaxu Wang",
+    "Ryan Ji",
+    "Shuo Jiang",
+    "Runwei Guan",
+    "Peiwen Sun",
+    "Fei Zhou",
+    "Chuang Yu",
+    "Mingxing Wen",
+    "Xiangyu Yue"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "manipulation"
+   ],
+   "one_liner": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. N…",
+   "one_liner_en": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. N…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. Nevertheless, both paradigms struggle to jointly reason over task intent, forecast visual outcomes, and output precise actions. In this work, we introduce Next-WAM, an any-to-any World-Action Model that unifies these capabilities within a single multimodal framework. Built upon a Mixture-of-Transformers (MoT) architecture, our model consists of understanding, generation, and action experts with disjoint parameters and structured joint attention. It fuses modality-specific encodings while enabling cross-modal information exchange. Powered by this design, Next-WAM consumes visual history, produces subtask text as control guidance, predicts future observations, and outputs continuous action chunks. Notably, by masking future-image latents from the action attention stream, Next-WAM leverages visual prediction to supervise control representations, without needing to generate future images at action inference time. Trained without extra embodied pretraining, Next-WAM attains 98.4\\% success on LIBERO and 72.5\\% on LIBERO-Plus, outperforming Fast-WAM by 0.8\\% and 21.0\\%, respectively. Real-robot experiments further validate Next-WAM's capacity to reason from task instructions for manipulation. Source code and checkpoints will be made public.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.05971",
+    "pdf": "https://arxiv.org/pdf/2612.05971"
+   },
+   "retrieved_at": "2026-12-05T05:25:27Z"
+  },
+  {
+   "id": "2612.05507",
+   "slug": "arxiv-2612.05507",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 90,
+   "domain_scores": {
+    "training": 90
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+   "title_en": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+   "authors": [
+    "Manh Quy Nguyen",
+    "Ngoc Dung Nguyen",
+    "Dinh Hoan Trinh",
+    "Manh Quan Tran",
+    "Hoang Hung Nguyen",
+    "Xuan Duy Ta",
+    "Quang Huy Phung",
+    "Hoang Hiep Lai",
+    "Minh Duc Truong",
+    "Ngoc Mai Thieu",
+    "Ha Dinh",
+    "Duy Tung Doan",
+    "Xuan Tuyen Dinh",
+    "Tien Dung Vu",
+    "Evan Acharya",
+    "Van Le",
+    "Rakesh Paul",
+    "Quan Tran Minh",
+    "Que Nguyen",
+    "Vu Tong",
+    "Thanh Do",
+    "Utkarsh Vaidya",
+    "Ha Nguyen",
+    "Raunak Kalani",
+    "Thuc Vu",
+    "Ngoc Hoang Nguyen",
+    "Viet Hoang Nguyen",
+    "Huyen Do",
+    "Shyamala Prayaga",
+    "Khac-Hoai Nam Bui"
+   ],
+   "cats": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "reinforcement learning",
+    "distillation"
+   ],
+   "one_liner": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and a…",
+   "one_liner_en": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and a…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model. Rather than adapting an already aligned model, VAI-1.3 rebuilds an end-to-end adaptation and post-training pipeline: continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD) with GRPO-based alignment, drawing on a Vietnamese data ecosystem providing more than 80B Vietnamese token exposures across the training stages. CPT builds Vietnamese knowledge while limiting catastrophic forgetting; SFT develops instruction following, long-context, and tool-use skills; RLVR improves reasoning and task completion; and OPD transfers behaviors from stronger teachers while aligning the model to Vietnamese deployment. We subsequently recalibrate the multi-token prediction head to speed up speculative decoding. Compared with the Nemotron 3 Super instruction-tuned model, VAI-1.3 improves VMLU from 76.56 to 85.47 and Vi-Safety from 81.54 to 97.99 while retaining strong general performance, including 93.33 on AIME and 78.00 on Tau2-Airline. On our Vietnamese Legal Harness Benchmark, the final checkpoint reaches 88.78 document recall, beating the larger DeepSeek-V4-Flash (87.19) and the RLVR checkpoint (80.15), while the RLVR checkpoint achieves the best Combined F1 (66.25). These results show a practical path to frontier-scale sovereign LLMs through capability-preserving language adaptation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.05507",
+    "pdf": "https://arxiv.org/pdf/2612.05507"
+   },
+   "retrieved_at": "2026-12-05T05:25:27Z"
+  },
+  {
+   "id": "2612.05039",
+   "slug": "arxiv-2612.05039",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+   "title_en": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+   "authors": [
+    "Haochen Xu",
+    "Linduo Huang",
+    "Songqiao Han",
+    "Minqi Jiang"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "forecasting",
+    "time series"
+   ],
+   "one_liner": "Standard training objectives for time series forecasting primarily penalize pointwise value errors, providing limited explicit supervision over how predictions evolve over the for…",
+   "one_liner_en": "Standard training objectives for time series forecasting primarily penalize pointwise value errors, providing limited explicit supervision over how predictions evolve over the for…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Standard training objectives for time series forecasting primarily penalize pointwise value errors, providing limited explicit supervision over how predictions evolve over the forecasting horizon. Derivative alignment offers a natural way to capture such temporal evolution, while numerical differentiation of discrete observations is highly sensitive to noise and high-frequency perturbations. We propose Sobolev Loss, a forecasting objective that enables value and derivative supervision through differentiable function reconstruction. Specifically, it reconstructs predicted and target sequences as smooth functions, aligns their reconstructed values and analytic derivatives at the original timestamps, and supervises the reconstruction residuals to preserve information outside the smooth representation. We perform residual autocorrelation diagnostics on the training data to automatically calibrate variable-specific reconstruction bandwidths, avoiding additional validation-based hyperparameter tuning. Sobolev Loss modifies only the training objective, leaving model architectures and inference procedures unchanged. Extensive experiments across diverse datasets, forecasting horizons, and forecasting backbones, including deep time-series models and time-series foundation models, demonstrate broad improvements in forecasting accuracy and provide evidence of improved temporal fidelity.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.05039",
+    "pdf": "https://arxiv.org/pdf/2612.05039"
+   },
+   "retrieved_at": "2026-12-05T05:25:27Z"
+  },
+  {
+   "id": "2611.38662",
+   "slug": "arxiv-2611.38662",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-11-28",
+   "updated": "2026-11-28",
+   "score": 61,
+   "domain_scores": {
+    "perception": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Double-Bounce Multi-Type Landmarks Batch Radio SLAM via MCMC and Graph-Based Optimization",
+   "title_en": "Double-Bounce Multi-Type Landmarks Batch Radio SLAM via MCMC and Graph-Based Optimization",
+   "authors": [
+    "Zhibo Duan",
+    "Jiancun Fan",
+    "Yulin Fu",
+    "Shiyu Zhai",
+    "Jie Luo"
+   ],
+   "cats": [
+    "eess.SP"
+   ],
+   "tags": [
+    "multipath",
+    "slam",
+    "localization"
+   ],
+   "one_liner": "Radio simultaneous localization and mapping (SLAM) exploits multipath geometry to jointly estimate a mobile receiver's trajectory and environment map. Most existing radio SLAM met…",
+   "one_liner_en": "Radio simultaneous localization and mapping (SLAM) exploits multipath geometry to jointly estimate a mobile receiver's trajectory and environment map. Most existing radio SLAM met…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Radio simultaneous localization and mapping (SLAM) exploits multipath geometry to jointly estimate a mobile receiver's trajectory and environment map. Most existing radio SLAM methods use only line-of-sight and single-bounce paths while discarding double-bounce reflections, losing geometric constraints and occluded-landmark sensing under deep occlusion. Although some snapshot and sequential filtering methods exploit double-bounce paths, they struggle to aggregate intermittent detections across scans and typically model only one reflector type. By contrast, batch SLAM jointly estimates the full trajectory and map to aggregate intermittent observations and exploit cross-scan correlations; however, incorporating double-bounce paths across planar walls and point scatterers introduces inter-landmark coupling, occluded-landmark identifiability issues, and cross-scan data association (DA) uncertainty. To address these challenges, we develop a double-bounce multi-type batch radio SLAM framework within random finite set theory, formulating a unified multipath observation model and batch joint posterior, and deriving geometric identifiability conditions for occluded landmarks. To resolve cross-scan DA and type uncertainty under coupling, we design a pre-clustering-initialized two-stage Markov chain Monte Carlo (MCMC) sampler. Alternating with the sampler, a conditional GraphSLAM solver with double-bounce constraints jointly optimizes the trajectory and coupled landmark states, and cross-sample marginalization outputs the global trajectory and multi-type Poisson multi-Bernoulli (PMB) map. Ray-tracing simulations and 60 GHz indoor channel measurements show that our method outperforms snapshot double-bounce, single-bounce batch, and sequential double-bounce filtering baselines, closely approaches the Cramer-Rao lower bound under deep occlusion, and recovers single-bounce-occluded landmarks.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.38662",
+    "pdf": "https://arxiv.org/pdf/2611.38662"
+   },
+   "retrieved_at": "2026-12-05T05:25:27Z"
+  },
+  {
+   "id": "2612.05221",
+   "slug": "arxiv-2612.05221",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76,
+    "training": 60
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
+   "title_en": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
+   "authors": [
+    "Mingtong Dai",
+    "Lingbo Liu",
+    "Zhouxia Wang",
+    "Guanqi Peng",
+    "Yongjie Bai",
+    "Zejia Liu",
+    "Feng Yan",
+    "Heng Yang",
+    "Chunjie Chen",
+    "Xinyu Wu"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and c…",
+   "one_liner_en": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and c…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step. VLAs are commonly adapted via supervised fine-tuning (SFT) followed by reinforcement learning (RL) post-training, yet existing methods fail to couple both stages around trajectory phases: prior phase-aware acceleration is confined to offline SFT, whereas two-stage pipelines imitate demonstrations conservatively and perturb all actions in an action chunk uniformly during RL. To address this, we propose StriPE (Stride Resampling and Phase-Guided Exploration), a phase-aware two-stage training framework that couples SFT and RL through a shared trajectory decomposition into free-space transit and contact-rich interaction phases. First, during SFT, phase-aware stride resampling trains the policy to dynamically skip across transit phases while densely refining actions in interaction phases. Next, leveraging intermediate representations of the frozen VLA backbone, we train a lightweight phase head to predict step-wise interaction probabilities across each action chunk. Finally, guided by these predictions during PPO, StriPE reallocates a fixed exploration budget toward contact-critical steps to improve exploration efficiency without deployment overhead. Extensive simulation and real-robot experiments show that StriPE achieves the highest success rates after SFT with up to 40% fewer control steps and 39% fewer policy calls, and on challenging tasks RL post-training substantially boosts reliability, matching or surpassing strong RL baselines with markedly higher execution efficiency.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.05221",
+    "pdf": "https://arxiv.org/pdf/2612.05221"
+   },
+   "retrieved_at": "2026-12-05T05:25:27Z"
+  },
+  {
+   "id": "2612.06021",
+   "slug": "arxiv-2612.06021",
+   "domain": "training",
+   "domains": [
+    "training",
+    "embodied"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 83,
+   "domain_scores": {
+    "embodied": 46,
+    "training": 83
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+   "title_en": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+   "authors": [
+    "Yanjiang Guo",
+    "Haodong Yan",
+    "Zhide Zhong",
+    "Tun Ban",
+    "Xiang Ji",
+    "Chenxin Liu",
+    "Yichen Liu",
+    "Qingzhou Lu",
+    "Yibo Ma",
+    "Chengming Shi",
+    "Qingyuan Yang",
+    "Puzhen Yuan",
+    "Shunkai Zhou",
+    "Xiang Zhu",
+    "Haoang Li",
+    "Jianyu Chen"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "reinforcement learning",
+    "benchmark"
+   ],
+   "one_liner": "Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on…",
+   "one_liner_en": "Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency can stretch the completion time of a single task to tens of minutes. As an initial effort toward locally deployable, real-time robot-use agents, we introduce Fast-RUA, an agent based on an open-source model. Our approach makes two key design choices. First, we observe that frontier models often perform extensive spatial reasoning and computation, including calculations involving camera intrinsics, extrinsics, and geometric relationships. We enable the model to directly invoke dedicated 3D perception tools to reduce this burden. Second, while reasoning is critical for strong performance, lengthy reasoning traces introduce substantial latency. We train a Qwen model to reason concisely through supervised fine-tuning (SFT) on expert traces with concise reasoning, followed by reinforcement learning (RL) in simulated environments. Together, the tool harness and concise expert traces shorten rollouts, accelerating RL training, and enable the agent to make tool calls in less than one second. On LIBERO, the Fast-RUA learning curve reaches 88.76\\% after 30 RL updates in about 10 hours, above GPT-6 Astra's 80.6\\% reference. On the held-out RoboLab benchmark, the base model achieves 20.0\\%, and LIBERO RL improves paired zero-shot success from 42.1\\% after SFT to 50.8\\%. Fast-RUA also operates zero-shot in real time on long-horizon, real-world tasks.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.06021",
+    "pdf": "https://arxiv.org/pdf/2612.06021"
+   },
+   "retrieved_at": "2026-12-05T05:25:27Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory - The software and supporting documentation are an excellent resource for understanding GNSS architecture and processing strategie...",
+   "url": "https://arxiv.org/html/2610.40363v2",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Ambiguity resolution plays an important role in high-precision applications. Once the ambiguities in the carrier phase measurements are fixed, the carrier phase becomes an unambiguous pseudorange and can be accurate at the mm level. gLAB employs a solution procedure called floating ambiguities. Even though the carrier phase ambiguity is nominally integer cycle slips, the ambiguities are estimated by the Kalman filter as real numbers, not integers. This is in part to account for DCBs.\nGNSS Type | GPS "
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters",
+   "url": "https://arxiv.org/html/2612.04974v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "Given a forecasting request,\nRecent Time Series Foundation Models (TSFMs) pretrain end-to-end history-to-horizon mappings across diverse corpora,\ncan we delegate local dynamics extrapolation to on-the-fly fitting on visible history, while reserving cross-source pretraining exclusively for historical pattern and reliability matching?\nFor each request,\nIn classical structural time series analysis (RB, 1990; Box et al., 2015; Hyndman and Athanasopoulos, 2021),"
+  },
+  {
+   "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2607.01204v2",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "Strong univariate foundation models, such as TiRex,...Multivariate foundation models, including Chronos-2, Moirai, and GTT (Feng et al., 2024), address this limitation but are predominantly based on Transformer architectures....This scaling behavior is fundamentally misaligned with streaming forecasting, where predictions must be updated continuously and efficiently.\nThe model adopts a memory-centric design based on xLSTM, allowing constant-cost state updates as new data arrive. Architecturally,\nHowever,"
+  },
+  {
+   "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+   "url": "https://arxiv.org/html/2612.05032v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "On the yearly subset of the GIFT-Eval,\nRecently, time series foundation models have achieved impressive zero-shot forecasting performance by leveraging large-scale pretraining on a diverse collection of data. Models and model families such as Chronos (Ansari et al., 2024; Ansari et al., 2025),\nExamples include,\nThe available context is especially limited for short, low-frequency time series, and it is harder to eliminate the ambiguity about the underlying data-generating regime.\nAs such,"
+  },
+  {
+   "title": "IND-Eval: Aligning Evaluation and Simulation for Industrial Time Series Foundation Models",
+   "url": "https://arxiv.org/html/2610.16652v2",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "11 1 We release IND-Eval on Hugging Face at https://huggingface.co/datasets/cognitedata/IND-eval. a public benchmark comprising 187 source-defined forecasting tasks from nine public sources across several physical industrial sectors.\nTSFMs are increasingly trained on simulated data (Das et al., 2024; Ansari et al., 2024), and simulator composition materially affects downstream performance (Nagpal et al., 2026).\n##### Datasets."
+  },
+  {
+   "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
+   "url": "https://arxiv.org/html/2612.03125v2",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "# Supporting Time Series and Tabular Foundation Models in BigQuery\nHowever,\nModels like Google’s TimesFM (Das et al., 2024) and TabFM (Kong and Das, 2026) are pre-trained on massive corpora (e.g., 100 billion time points for TimesFM and millions of synthetic tables for TabFM) to enable out-of-the-box inference without task-specific model training. Specifically,\nSupporting this integration at warehouse scale introduces three core technical challenges:"
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions",
+   "url": "https://arxiv.org/html/2612.05393",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "This paper presents UC-SLAM, an environment-adaptive multisensor SLAM system built around three coordinated radar–LiDAR reliability mechanisms.\nMultisensor state estimation combines complementary measurements through sensor selection, reliability assessment, and observation weighting.... vision,\n RGB/IR imaging,\nvisual and visual–inertial estimation, LiDAR and LiDAR–inertial odometry, tightly coupled LiDAR–visual–inertial systems, and scene-aware sensing or mapping.\nLiDAR supplies map geometry;"
+  },
+  {
+   "title": "DUAL-Fusion: A Deep UWB-IMU Adaptive Learning Framework for Robust Indoor Positioning",
+   "url": "https://arxiv.org/html/2612.01080",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "The fusion of ultra-wideband (UWB) and inertial measurement unit (IMU) sensors is widely adopted for indoor localization in GPS-denied environments,\nAn inertial measurement unit (IMU) provides high-rate motion information,\nHowever,\nGiven the known anchor positions ({𝐬i}i=1Na\\{\\mathbf{s}_{i}\\}_{i=1}^{N_{a}}) where 𝐬i∈ℝ3\\mathbf{s}_{i}\\in\\mathbb{R}^{3} denotes the number of anchors,"
+  },
+  {
+   "title": "Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance ScenariosThanks: This work was supported by the National Natural Science Foundation of China under Grant 62303428. (Corresponding author: Haiming Gao.) Zhichao Gou (e-mail: zc-gou@zju.edu.cn), Haiming Gao (e-mail: ghm@zju.edu.cn), and Chen Peng are with the ZJU-Hangzhou Global Scientific and Technolog",
+   "url": "https://arxiv.org/html/2612.03804v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "LiDAR–inertial odometry and simultaneous localization and mapping (SLAM) provide metric state estimates for mobile robots operating where GNSS is unavailable or unreliable. Their accuracy depends strongly on point-cloud registration, for which point-to-plane residuals are widely used because they exploit local surface geometry efficiently [2, 14]. Modern optimization-based and filter-based systems,\nto handle aggressive motion and IMU saturation, Point-LIO [11] performs point-wise updates and models IMU measurements as outputs."
+  },
+  {
+   "title": "ICCF: Learning In Context Consistent Features via Discriminative Objective",
+   "url": "https://arxiv.org/html/2612.03826v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "# ICCF: Learning In Context Consistent Features via Discriminative Objective\nTo demonstrate capabilities of our approach, we evaluate it on the comprehensive set of experiments spanning: feature matching, label propagation, segmentation, 3D lifting and camera pose estimation. Across those, our method produces informative features that can be reliably correlated across context, working in both 2D and 3D regime. The project page is available under: https://swirtab.github.io/ICCF/\n## 3 Method"
+  },
+  {
+   "title": ": Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+   "url": "https://arxiv.org/html/2612.02557v1",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "In this setting, an LLM reads the task, visual observations, robot feedback, and interaction history, and directly selects the next action.\nWe first train Neso-27B in simulation through on-policy reinforcement learning, using verifiable physical progress to guide early exploration before shifting to trajectory-level refinement. We then use successful trajectories from the 27B policy to fine-tune Neso-4B and continue training the smaller policy with on-policy reinforcement learning.πθ\\pi_{\\theta}"
+  },
+  {
+   "title": "CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic",
+   "url": "https://arxiv.org/html/2610.40799v2",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "CaPtain-Harness exposes only low-level perception, measurement, and guarded-motion primitives, returns a text receipt after every call, and is shared across five simulated benchmarks and a real robot.\nMulti-turn RL with a physics critic then refines the agent from its own interactions, building on streaming RL [26] and asymmetric actor-critic training [60]. The critic reads the simulator’s privileged physical state and credits each request by how much it changes the predicted probability of success,\n,"
+  },
+  {
+   "title": "OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation",
+   "url": "https://arxiv.org/html/2610.39287v3",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "Human cognition flexibly draws on a shared perceptual foundation to understand environments, attend to referenced entities, reason about spatial relationships, and act.\nTogether,\nSecond,\nOpenFlyV2 outperformed the other VLN models in both seen and unseen environments, achieving SR of 63.25% (506 of 800 episodes) and 51.33% (154 of 300), respectively. Collisions occurred in 2.8% of its simulated episodes (31 of 1,100)."
+  },
+  {
+   "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+   "url": "https://arxiv.org/html/2612.04415",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "Furthermore,\nThese low-level policies range from predefined robotic skills [2] to vision-language-action models (VLAs) [3, 17] and world action models (WAMs) [53, 57].\nIn agentic robotic tasks, a VLM planner directs a low-level policy to interact with an environment over multiple turns to complete a given task instruction. At turn gg, the VLM receives a camera observation tt and the interaction history oto_{t} of earlier turns."
+  },
+  {
+   "title": "Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation",
+   "url": "https://arxiv.org/html/2611.30963v2",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "Kim et al....However, action labels do not directly supervise the visual outcomes of those actions.\n we introduce learnable queries aligned to the ZΔ0∈ℝN×dZ_{\\Delta}^{0}\\in\\mathbb{R}^{N\\times d} visual token locations across all N=∑v=1VNvN=\\sum_{v=1}^{V}N_{v} camera views (e.g., VV on LIBERO’s two-view N=392N=392 grid),\n current,"
+  },
+  {
+   "title": "Grasp Any Region v2: Generalist Multimodal Region Experts at Scale",
+   "url": "https://arxiv.org/html/2612.03255v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "In this paper, we address these limitations in two steps....We train it on a 2M regional dataset built by filtering mislabeled or out-of-mask captions and expanding multi-region reasoning data. Then, to avoid custom vision modules and catastrophic forgetting, we distill GAR-v2 into an original general-purpose MLLM, GAR-Lite, via privileged dual-teacher on-policy distillation.\nThe supervision is noisy....Fine-tuning a general MLLM on region data,"
+  },
+  {
+   "title": "MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training - License: arXiv",
+   "url": "https://arxiv.org/html/2611.29254v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "We study its data side in multimodal language model (MLLM) post-training, where heterogeneous operations and cross-round evidence must be coordinated. MM-DataLoop organizes data interventions into five operation families and connects them through an Observe–Diagnose–Plan–Execute–Verify–Reflect cycle with shared rule memory.\nbenchmark outcomes inform subsequent acquisition, synthesis, denoising, and recipe composition.\nMLLM post-training uses instruction corpora alongside efficient adaptation methods such as LoRA [15]."
+  },
+  {
+   "title": "SAGE: Subpopulation-Aware Generative Enhancement for Mitigating Spurious Correlations",
+   "url": "https://arxiv.org/html/2609.01051v2",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": " a two-stage generative augmentation framework.... we adapt a conditional diffusion model via LoRA alongside learnable sub-label token embeddings, generating targeted synthetic data to fill underrepresented regions in the training set and construct a sub-label-balanced synthetic reweighting set for last-layer reweighting.\nSecond,\nwhere denotes the total empirical sample size of the merged group N(Gm)=∑i∈GmNiN(G_{m})=\\sum_{i\\in G_{m}}N_{i} in the original training set,...,"
+  },
+  {
+   "title": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts",
+   "url": "https://arxiv.org/html/2612.06122v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "The base model is tiny-aya-global (Salamanca et al., 2026), a 3.35B dense open-weight model. Using AlignTune, we train a QLoRA adapter (Dettmers et al., 2023; Hu et al., 2022):... LoRA,...The final training split has 14,000 rows, mixing synthetic sessions with real ones at a 55% on-course share to match real traffic (§6)."
+  },
+  {
+   "title": "Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning",
+   "url": "https://arxiv.org/html/2605.11659v3",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": " which contains abundant labeled samples.\nLoRA is an adapter-based reparameterization tuning approach (Hu et al., 2023) that enhances the efficiency of fine-tuning large-scale models by injecting low-rank matrices into the attention layers of transformer architectures. Specifically, it modifies the weight matrices of the attention mechanism by adding low-rank updates (), which significantly reduce the number of trainable parameters while introducing no additional inference latency. The updates are applied as follows:A∗,B∗A_{*},B_{*}"
+  }
+ ]
+}
