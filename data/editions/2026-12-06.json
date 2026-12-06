@@ -1,0 +1,592 @@
+{
+ "edition": {
+  "date": "2026-12-06",
+  "number": 25,
+  "title": "2026-12-06 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "3D Material Map-Aided Multipath Error Mitigation for Urban GNSS"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark…"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-06T05:11:51Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.05032",
+   "slug": "arxiv-2612.05032",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+   "title_en": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+   "authors": [
+    "Xueying Long",
+    "Che-Yu Wu",
+    "Angus Dempster",
+    "Daniel F. Schmidt",
+    "Christoph Bergmeir"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "forecasting",
+    "time series"
+   ],
+   "one_liner": "Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein p…",
+   "one_liner_en": "Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein p…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein phenomenon, we develop a theory that explains why such models can remain suboptimal on specific domains despite strong aggregate performance. We interpret pretraining as empirical Bayes-risk minimisation under a corpus-induced task prior, and define the \\emph{price of generality} as the excess risk incurred on a target domain when using a rule optimised for a broader population. While the argument applies broadly to foundation models, it has practical relevance mostly for cases with a limited amount of information in the prompt. Consequently, we study yearly forecasting as a concrete application of this theory. Yearly series are practically important but systematically underrepresented in existing pretraining corpora, and their short histories make predictions more sensitive to prior misspecification. Following our developed theory, we introduce GRAIN, a specialist prior-data fitted network trained on simulations from a posterior-informed prior estimated from real yearly series. On the yearly subset of the GIFT-Eval, GRAIN outperforms generalist foundation models and statistical baselines without data leakage, supporting the benefit of aligning the training prior with the target task population.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.05032",
+    "pdf": "https://arxiv.org/pdf/2612.05032"
+   },
+   "retrieved_at": "2026-12-06T05:07:17Z"
+  },
+  {
+   "id": "2612.03364",
+   "slug": "arxiv-2612.03364",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "score": 54,
+   "domain_scores": {
+    "perception": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "3D Material Map-Aided Multipath Error Mitigation for Urban GNSS",
+   "title_en": "3D Material Map-Aided Multipath Error Mitigation for Urban GNSS",
+   "authors": [
+    "Shiyao Lv",
+    "Xin Zhang",
+    "Xingqun Zhan"
+   ],
+   "cats": [
+    "eess.SP"
+   ],
+   "tags": [
+    "multipath",
+    "nlos"
+   ],
+   "one_liner": "Global navigation satellite system (GNSS) positioning remains challenged in urban canyons due to multipath and non-line-of-sight (NLOS) reception. Existing methods based on three-…",
+   "one_liner_en": "Global navigation satellite system (GNSS) positioning remains challenged in urban canyons due to multipath and non-line-of-sight (NLOS) reception. Existing methods based on three-…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Global navigation satellite system (GNSS) positioning remains challenged in urban canyons due to multipath and non-line-of-sight (NLOS) reception. Existing methods based on three-dimensional map-assisted (3DMA) ray tracing often use predicted propagation geometry to exclude or downweight abnormal measurements. However, such predictions are highly dependent on map accuracy, and signal selection alone cannot fully describe the ranging errors caused by multipath. To address this problem, this paper proposes a 3DMA framework incorporating material semantics and map uncertainty for urban GNSS navigation. Camera-based reconstruction and material segmentation provide a probabilistic representation of building surface materials and vegetation. Ray tracing and Fresnel-zone analysis are used to characterize diffraction, vegetation attenuation as well as reflection and line-of-sight (LOS). A first-order Markov model refines propagation-state probabilities across consecutive epochs. These probabilities and material information guide a Student's-t mixture model for heavy-tailed errors. A joint likelihood is then constructed for double-differenced (DD) observations to account for correlations induced by shared reference satellites. Finally, navigation states and map perturbations are jointly estimated by marginalizing out material uncertainties. Three real-vehicle experiments were conducted in Shanghai to validate this method. The results show improved positioning accuracy, with up to a 75.2% reduction in three-dimensional root-mean-square error (RMSE) relative to prior estimates.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.03364",
+    "pdf": "https://arxiv.org/pdf/2612.03364"
+   },
+   "retrieved_at": "2026-12-06T05:07:17Z"
+  },
+  {
+   "id": "2612.05650",
+   "slug": "arxiv-2612.05650",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+   "title_en": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+   "authors": [
+    "Aniello Raffaele Patrone"
+   ],
+   "cats": [
+    "cs.CV",
+    "cs.LG",
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "diffusion policy"
+   ],
+   "one_liner": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task…",
+   "one_liner_en": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA (450M parameters) with Diffusion Policy trained from scratch on PushT, using 100 evaluation episodes on fixed start positions, three training seeds for every headline configuration and paired significance tests. The answer depends on what is held equal and on how each method is configured. At equal training steps SmolVLA wins clearly (42% vs. 10% success) and needs fewer demonstrations. Its default recipe, however, keeps the vision encoder frozen: it collapses under pixel noise and without its training instruction, and at equal training compute Diffusion Policy matches it. Adapting only the vision encoder makes SmolVLA the most accurate and most robust policy in our study (68% success, 54-61% under perturbations) and at least as good as Diffusion Policy at equal compute. Conversely, Diffusion Policy's apparent inference cost disappears with a 10-step DDIM sampler (212 ms per action chunk on a laptop GPU). We release code, configurations and per-episode results.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.05650",
+    "pdf": "https://arxiv.org/pdf/2612.05650"
+   },
+   "retrieved_at": "2026-12-06T05:07:17Z"
+  },
+  {
+   "id": "2611.39203",
+   "slug": "arxiv-2611.39203",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "uncertainty",
+    "data-efficient"
+   ],
+   "date": "2026-11-29",
+   "updated": "2026-11-29",
+   "score": 53,
+   "domain_scores": {
+    "training": 53
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+   "title_en": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+   "authors": [
+    "Pedro Henrique Oliveira Silva"
+   ],
+   "cats": [
+    "cs.LG",
+    "eess.SP"
+   ],
+   "tags": [
+    "lora",
+    "evaluation",
+    "benchmark"
+   ],
+   "one_liner": "Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which traini…",
+   "one_liner_en": "Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which traini…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share recordings and operating conditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and generalization to unseen loads is tested explicitly. We compare a compact 1D CNN, the MOMENT foundation model (frozen and LoRA-adapted), an LLM fed with textual signal descriptors, and a learned bridge that maps MOMENT tokens into a small LLM (Qwen3-0.6B) answering typed multiple-choice questions. Within the training loads, nearly all methods classify every test recording correctly. Under load interpolation, the frozen foundation model is the bottleneck: the bridge on frozen MOMENT reaches 0.62 recording-level accuracy on the number of broken bars, whereas adapting MOMENT with LoRA raises the bridge to 0.82, statistically indistinguishable from the CNN (0.82; paired bootstrap difference +0.01, 95% CI [-0.04, 0.06]), at about 500 times the inference latency and with slightly worse calibration. Extrapolating from high to low load fails for every method (0.22-0.40). A spectral analysis links this failure to physical observability: the lower sideband at (1-2s)f separates healthy and four-bar rotors by 17 dB at 4 N m but only 2.4 dB at 0.5 N m, where it lies 0.5 Hz from the fundamental. We also specify a complete evaluation protocol for this question, including the experiments still in progress (leave-one-load-out, a slip-aligned classical MCSA baseline, a bridge-versus-rules ablation, paraphrase consistency and per-load calibration), and mark which results are already available.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2611.39203",
+    "pdf": "https://arxiv.org/pdf/2611.39203"
+   },
+   "retrieved_at": "2026-12-06T05:07:17Z"
+  },
+  {
+   "id": "2612.04974",
+   "slug": "arxiv-2612.04974",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters",
+   "title_en": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters",
+   "authors": [
+    "Xiang Ao",
+    "Fanda Fan",
+    "Jianfeng Zhan"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "tags": [
+    "forecasting",
+    "time series"
+   ],
+   "one_liner": "Universal zero-shot time series forecasting requires a single shared model to handle heterogeneous sampling frequencies, lookback lengths, and horizons across domains. From a Baye…",
+   "one_liner_en": "Universal zero-shot time series forecasting requires a single shared model to handle heterogeneous sampling frequencies, lookback lengths, and horizons across domains. From a Baye…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Universal zero-shot time series forecasting requires a single shared model to handle heterogeneous sampling frequencies, lookback lengths, and horizons across domains. From a Bayesian decision view, experience-driven forecasting seeks future trajectories with maximum posterior support given observed history. Existing Time Series Foundation Models (TSFMs), however, entangle pattern and reliability matching with local dynamics extrapolation in one high-capacity backbone, incurring heavy parameter and computational overhead. We argue that local dynamics (periodicity, damped trends, and short-term residuals) vary continuously across series and are best extrapolated on the fly from the visible lookback window, whereas reliability-matching rules based on historical backtesting and sample support transfer cleanly across domains. Following this principle, we propose Fit2Mix, concentrating all cross-source pretraining into a hierarchical matching readout of only 2,430 (2.4K) shared parameters. For each request, Fit2Mix fits complementary local operators on the visible history to roll out candidate trajectories, runs multi-origin historical backtesting inside the lookback window to extract dimensionless error and cycle-support features, infers full-horizon convex combination weights, and fuses short-term and long-history state banks within a volatility-bounded neighborhood. Across 125 tasks spanning the 28-task LTSF and 97-task cross-domain GIFT-Eval benchmarks, Fit2Mix cuts shared parameters by 3-5 orders of magnitude, uses only 57.2 MiB peak CPU memory at 66.8 ms single-request latency, outperforms lightweight pretrained models and mainstream TSFMs, and matches recent 100M-scale foundation models.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.04974",
+    "pdf": "https://arxiv.org/pdf/2612.04974"
+   },
+   "retrieved_at": "2026-12-06T05:07:17Z"
+  },
+  {
+   "id": "2612.01506",
+   "slug": "arxiv-2612.01506",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-01",
+   "updated": "2026-12-01",
+   "score": 54,
+   "domain_scores": {
+    "perception": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection",
+   "title_en": "Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection",
+   "authors": [
+    "Mengya Xu",
+    "Shengduo Chen",
+    "Xianjia Yu",
+    "Liang Zhao",
+    "Tomi Westerlund",
+    "Shoudong Huang",
+    "Qi Hao"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam",
+    "localization"
+   ],
+   "one_liner": "Active simultaneous localization and mapping (SLAM) for autonomous exploration requires balancing environment coverage and estimation accuracy. Covariance-based planning relies on…",
+   "one_liner_en": "Active simultaneous localization and mapping (SLAM) for autonomous exploration requires balancing environment coverage and estimation accuracy. Covariance-based planning relies on…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Active simultaneous localization and mapping (SLAM) for autonomous exploration requires balancing environment coverage and estimation accuracy. Covariance-based planning relies on uncertainty estimates, which conventional extended Kalman filter (EKF) SLAM can underestimate because of linearization errors. This paper presents a right-invariant extended Kalman filter (RIEKF) based active SLAM framework for exploration in unknown three-dimensional environments with obstacles. The framework combines frontier-based global planning with stepwise uncertainty-aware local action selection. At each step, candidate actions are first filtered by their proximity to the current sub-goal, and the action minimizing the predicted covariance trace is then selected from the retained set. RIEKF is used for both online SLAM estimation and candidate-action covariance prediction. MATLAB experiments across different environments and noise levels demonstrate improved estimation accuracy and consistency over EKF-based counterparts, together with competitive accuracy and exploration completion relative to alternative planning strategies across settings. Gazebo and physical ground-robot experiments further demonstrate the practical applicability of the framework.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.01506",
+    "pdf": "https://arxiv.org/pdf/2612.01506"
+   },
+   "retrieved_at": "2026-12-06T05:07:17Z"
+  },
+  {
+   "id": "2612.05151",
+   "slug": "arxiv-2612.05151",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control",
+   "title_en": "What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control",
+   "authors": [
+    "Junyang Shu",
+    "Yongtao Wang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "embodied",
+    "diffusion policy",
+    "manipulation"
+   ],
+   "one_liner": "Robotic manipulation often requires acting on information no longer visible in the current observation, such as object-state changes, failed attempts, or completed subtasks. Exist…",
+   "one_liner_en": "Robotic manipulation often requires acting on information no longer visible in the current observation, such as object-state changes, failed attempts, or completed subtasks. Exist…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robotic manipulation often requires acting on information no longer visible in the current observation, such as object-state changes, failed attempts, or completed subtasks. Existing policies approximate this dependence with short histories, fixed action chunks, or retrieved episodes, but do not directly learn a fixed-capacity online state optimized for action prediction. We propose Policy-Sufficient Memory (PSM), a jointly trainable module that treats memory as a compact policy-conditioning state rather than a full-history cache. PSM uses learnable event queries to extract event tokens from multimodal encoder features, matches them to fixed-size memory slots, and updates each slot with a learned mixture of keep, write, accumulate, and forget operators anchored by a learnable empty-memory state. The key advantage is that PSM lets the policy learn what to remember and how to update memory from the standard robot-learning objective itself, while maintaining a fixed inference-time memory footprint, avoiding external episode banks, and requiring no task-specific memory labels. On RMBench, PSM raises the total average success rate of Diffusion Policy from 5.8% to 26.6% and that of Mem-0 from 39.2% to 48.2%. Mem-0+PSM achieves the highest total average among the evaluated methods and the best result on six of nine tasks. In real-world evaluation, PSM improves the average success rate from 19.2% to 27.5%. These results demonstrate the potential of learned policy-sufficient memory to support effective decision-making in memory-dependent manipulation. The project repository is at https://github.com/VDIGPKU/PSM.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.05151",
+    "pdf": "https://arxiv.org/pdf/2612.05151"
+   },
+   "retrieved_at": "2026-12-06T05:07:17Z"
+  },
+  {
+   "id": "2612.06252",
+   "slug": "arxiv-2612.06252",
+   "domain": "training",
+   "domains": [
+    "training",
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 47,
+   "domain_scores": {
+    "embodied": 38,
+    "training": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+   "title_en": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+   "authors": [
+    "Xinyue Zhu",
+    "Shuangyu Xie",
+    "Kaiyuan Chen",
+    "Uksang Yoo",
+    "Yuke Zhu",
+    "Linxi Fan",
+    "Spencer Huang",
+    "Ken Goldberg"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "data curation"
+   ],
+   "one_liner": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, the…",
+   "one_liner_en": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, the…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.06252",
+    "pdf": "https://arxiv.org/pdf/2612.06252"
+   },
+   "retrieved_at": "2026-12-06T05:07:17Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases - Date NN Law Method nn Change vs WLS (pp) 95% block-bootstrap interval Blocks",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "GMM, K=2K=2 | 4.67 | 4.00 | 8.97 | 14.58 | 24.30 | 31.54 | 46.17 | 34.41 \nTukey IRLS | 4.45 | 0.00 | 10.93 | 0.00 | 24.29 | 0.00 | 50.61 | 0.00 "
+  },
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases",
+   "url": "https://arxiv.org/abs/2611.36368",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "# Title:Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases\nAdaptive weighting improves full-vector recovery over WLS at every tested duration under Gaussian-mixture or Cauchy errors. WLS recovers more vectors in some longer-bias cases with Gaussian or Student-\nbackground noise....For short-baseline GNSS positioning, weighting rules should therefore be evaluated with the intended whitening and screening procedures to determine how often they yield accurate fixed baselines."
+  },
+  {
+   "title": "Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory - The software and supporting documentation are an excellent resource for understanding GNSS architecture and processing strategie...",
+   "url": "https://arxiv.org/html/2610.40363v2",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Ambiguity resolution plays an important role in high-precision applications. Once the ambiguities in the carrier phase measurements are fixed, the carrier phase becomes an unambiguous pseudorange and can be accurate at the mm level. gLAB employs a solution procedure called floating ambiguities. Even though the carrier phase ambiguity is nominally integer cycle slips, the ambiguities are estimated by the Kalman filter as real numbers, not integers. This is in part to account for DCBs.\nGNSS Type | GPS "
+  },
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases - Method Mixture Cauchy",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "Method | Mixture | Cauchy  ---|---|--- Tukey IRLS | 67.4 | 51.4 | 24.4 | 10.8 | 75.7 | 55.3 | 25.8 | 9.9  GMM, K=2K=2 | 63.4 | 45.5 | 19.2 | 9.0 | 67.3 | 47.8 | 18.3 | 8.1  N=10N=10 epochs  Consecutiv"
+  },
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases - Huber’s reversed-order difference is N=5N=5pp with equal cell weights and −19.80-19.80pp pooled over the 3,120 window–law inputs",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": " Huber’s reversed-order difference is N=5N=5pp with equal cell weights and −19.80-19.80pp pooled over the 3,120 window–law inputs.−22.53-22.53  For 31 March at under Gaussian-mixture injection, the Hu"
+  },
+  {
+   "title": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters",
+   "url": "https://arxiv.org/html/2612.04974v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "Given a forecasting request,\nRecent Time Series Foundation Models (TSFMs) pretrain end-to-end history-to-horizon mappings across diverse corpora,\ncan we delegate local dynamics extrapolation to on-the-fly fitting on visible history, while reserving cross-source pretraining exclusively for historical pattern and reliability matching?\nFor each request,\nIn classical structural time series analysis (RB, 1990; Box et al., 2015; Hyndman and Athanasopoulos, 2021),"
+  },
+  {
+   "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming - Support arXiv on #GivingTuesday to keep science open and free for researchers everywhere",
+   "url": "https://arxiv.org/html/2607.01204v2",
+   "date": "2026-11-22T16:00:00+00:00",
+   "snippet": "More recently,\nMultivariate foundation models, including Chronos-2, Moirai, and GTT (Feng et al., 2024), address this limitation but are predominantly based on Transformer architectures. While effective at modeling joint dependencies, these models incur inference costs that grow with context length and require repeated processing of the full history as new observations arrive.\nThe model adopts a memory-centric design based on xLSTM, allowing constant-cost state updates as new data arrive. Architecturally,\nHowever,"
+  },
+  {
+   "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
+   "url": "https://arxiv.org/html/2612.03125v2",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "# Supporting Time Series and Tabular Foundation Models in BigQuery\nHowever,\nModels like Google’s TimesFM (Das et al., 2024) and TabFM (Kong and Das, 2026) are pre-trained on massive corpora (e.g., 100 billion time points for TimesFM and millions of synthetic tables for TabFM) to enable out-of-the-box inference without task-specific model training. Specifically,\nSupporting this integration at warehouse scale introduces three core technical challenges:"
+  },
+  {
+   "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+   "url": "https://arxiv.org/html/2612.05032v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "On the yearly subset of the GIFT-Eval,\nRecently, time series foundation models have achieved impressive zero-shot forecasting performance by leveraging large-scale pretraining on a diverse collection of data. Models and model families such as Chronos (Ansari et al., 2024; Ansari et al., 2025),\nExamples include,\nThe available context is especially limited for short, low-frequency time series, and it is harder to eliminate the ambiguity about the underlying data-generating regime.\nAs such,"
+  },
+  {
+   "title": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
+   "url": "https://arxiv.org/html/2612.03928v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "Operational systems use time-series foundation models (TSFMs) to plan staffing, compute, and energy, yet forecasts with similar accuracy can induce decisions with very different costs. We introduce DARL (Decision-Aligned Reinforcement Learning),\nTime-series foundation models (TSFMs),... Chronos-2 (Ansari et al., 2025),... forecast new series without task-specific training, which makes them attractive building blocks for operational planning.\nDeployed decision systems often break these assumptions."
+  },
+  {
+   "title": "GeoFusion: An Uncertain Machine Learning Framework for Sensor Fusion - Pt|t=(I2−KtH)Pt|t−1P_{t|t}=(I_{2}-K_{t}\\,H)\\,P_{t|t-1} | (26)",
+   "url": "https://arxiv.org/html/2611.29510v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "The extended Kalman filter [27] used here resolves this by converting all positions to a local North-East metric frame before filtering, so that and RtR_{t} are expressed in meters2 and directly commensurate withP0P_{0} and σ¯pr,\nSince both the transition and measurement functions are linear in this local frame, the EKF equations are identical to (23) through (26). After processing all cluster members, the final local-frame estimate is converted back to degrees:"
+  },
+  {
+   "title": "AgriLiRa4D: A Multi-Sensor UAV Dataset for Robust SLAM in Challenging Agricultural Fields - Support arXiv on #GivingTuesday to keep science open and free for researchers everywhere",
+   "url": "https://arxiv.org/html/2512.01753v3",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": " atmospheric disturbances,...As a result, GNSS alone is insufficient for reliable localization, particularly when UAVs operate near crop canopies or close to the terrain.\n radar, inertial sensing,\nFusing these ranging modalities with inertial measurement units (IMUs) therefore offers a promising pathway to overcoming the inherent limitations of GNSS- and vision-based systems in agricultural UAV applications.\n robustness,\n the research community has introduced a number of multi-sensor UAV datasets that serve as standard benchmarks for evaluating visual–inertial,"
+  },
+  {
+   "title": "UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions",
+   "url": "https://arxiv.org/html/2612.05393",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "This paper presents UC-SLAM, an environment-adaptive multisensor SLAM system built around three coordinated radar–LiDAR reliability mechanisms.\nMultisensor state estimation combines complementary measurements through sensor selection, reliability assessment, and observation weighting.... vision,\n RGB/IR imaging,\nvisual and visual–inertial estimation, LiDAR and LiDAR–inertial odometry, tightly coupled LiDAR–visual–inertial systems, and scene-aware sensing or mapping.\nLiDAR supplies map geometry;"
+  },
+  {
+   "title": "Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance ScenariosThanks: This work was supported by the National Natural Science Foundation of China under Grant 62303428. (Corresponding author: Haiming Gao.) Zhichao Gou (e-mail: zc-gou@zju.edu.cn), Haiming Gao (e-mail: ghm@zju.edu.cn), and Chen Peng are with the ZJU-Hangzhou Global Scientific and Technolog",
+   "url": "https://arxiv.org/html/2612.03804v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "LiDAR–inertial odometry and simultaneous localization and mapping (SLAM) provide metric state estimates for mobile robots operating where GNSS is unavailable or unreliable. Their accuracy depends strongly on point-cloud registration, for which point-to-plane residuals are widely used because they exploit local surface geometry efficiently [2, 14]. Modern optimization-based and filter-based systems,\nto handle aggressive motion and IMU saturation, Point-LIO [11] performs point-wise updates and models IMU measurements as outputs."
+  },
+  {
+   "title": "DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping",
+   "url": "https://arxiv.org/html/2611.40511v2",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "# DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping\nThis paper presents DALIO, a novel LiDAR-inertial odometry (LIO) framework that achieves robust localization across diverse environments while significantly reducing computational complexity. Embodying a “Computation on Demand” philosophy,...Additionally,\nTo address these challenges, we propose DALIO, a lightweight LIO framework optimized for low-cost embedded hardware and robust performance across diverse environments."
+  },
+  {
+   "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+   "url": "https://arxiv.org/html/2612.04896",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "Yet a VLA alone remains brittle: its success drops under modest changes of the camera viewpoint or the robot’s initial state [8], vague instructions [46] and scene changes during execution [52].\nSecond,\nIn Isaac Sim,...On RoboLab-120, the full 120-task suite of the RoboLab benchmark [46], self-bootstrapping also boosts overall agent success from 26.4% to 33.3% (Table 1).\nSuccess rate (%)."
+  },
+  {
+   "title": ": Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+   "url": "https://arxiv.org/html/2612.02557v1",
+   "date": "2026-11-30T16:00:00+00:00",
+   "snippet": "In this setting, an LLM reads the task, visual observations, robot feedback, and interaction history, and directly selects the next action.\nWe first train Neso-27B in simulation through on-policy reinforcement learning, using verifiable physical progress to guide early exploration before shifting to trajectory-level refinement. We then use successful trajectories from the 27B policy to fine-tune Neso-4B and continue training the smaller policy with on-policy reinforcement learning.πθ\\pi_{\\theta}"
+  },
+  {
+   "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+   "url": "https://arxiv.org/html/2612.03290v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "Vision-language-action models [5, 22, 39] map camera images and language instructions directly to actions, often also using robot sensor readings (proprioception) as input tokens [3, 33, 54]. The geometry used to choose actions remains encoded in latent features without physical units.\nBenchmarks evaluate closed-loop behavior in simulation [28, 32, 45, 37], while analyses identify important choices in learning from offline demonstrations [35].\nWe train one policy,"
+  },
+  {
+   "title": "Situated Learning: Grounding Actions in Task Context",
+   "url": "https://arxiv.org/html/2612.03264v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "Recent vision-language-action (VLA) models leverage these trajectories to map observations and instructions to actions [6, 23, 4, 34, 33].\nThe framework uses a vision-language model (VLM) to interpret goal-directed operations from multimodal evidence and align compatible operations across demonstrations while preserving alternative observed paths.\nIn the bag-unzipping example of Fig. 2, these routes support VLA-based preparation and pulling, with situation-guided control for acquiring the zipper pull."
+  },
+  {
+   "title": "UA-WAM: Unified Action Representation For World Action Model",
+   "url": "https://arxiv.org/html/2612.03374v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "While recent work has explored efficient action tokenization for VLA models [22], these approaches focus on action sequences rather than robot state representations. To meet the growing demand for human-like dexterous manipulation, the community is increasingly moving from parallel grippers toward dexterous hands [2, 24, 12]. However,\nFor example,\nwhere denotes the stop-gradient operator and sg[⋅]\\operatorname{sg}[\\cdot] controls the commitment loss. The tokenizer objective isβ\\beta"
+  },
+  {
+   "title": "Grasp Any Region v2: Generalist Multimodal Region Experts at Scale",
+   "url": "https://arxiv.org/html/2612.03255v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": "In this paper, we address these limitations in two steps....We train it on a 2M regional dataset built by filtering mislabeled or out-of-mask captions and expanding multi-region reasoning data. Then, to avoid custom vision modules and catastrophic forgetting, we distill GAR-v2 into an original general-purpose MLLM, GAR-Lite, via privileged dual-teacher on-policy distillation.\nThe supervision is noisy....Fine-tuning a general MLLM on region data,"
+  },
+  {
+   "title": "MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training - License: arXiv",
+   "url": "https://arxiv.org/html/2611.29254v1",
+   "date": "2026-11-21T16:00:00+00:00",
+   "snippet": "We study its data side in multimodal language model (MLLM) post-training, where heterogeneous operations and cross-round evidence must be coordinated. MM-DataLoop organizes data interventions into five operation families and connects them through an Observe–Diagnose–Plan–Execute–Verify–Reflect cycle with shared rule memory.\nbenchmark outcomes inform subsequent acquisition, synthesis, denoising, and recipe composition.\nMLLM post-training uses instruction corpora alongside efficient adaptation methods such as LoRA [15]."
+  },
+  {
+   "title": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts",
+   "url": "https://arxiv.org/html/2612.06122v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "The base model is tiny-aya-global (Salamanca et al., 2026), a 3.35B dense open-weight model. Using AlignTune, we train a QLoRA adapter (Dettmers et al., 2023; Hu et al., 2022):... LoRA,...The final training split has 14,000 rows, mixing synthetic sessions with real ones at a 55% on-course share to match real traffic (§6)."
+  },
+  {
+   "title": "What to Practice and What to Trust: An Empirical Study of Data Choices in Text-to-Image Distillation - Models and training recipe.",
+   "url": "https://arxiv.org/html/2611.35665v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "#### Models and training recipe.\nThe primary teacher is the public Flow-GRPO LoRA of SD3.5-Medium [34] (RL-trained on ×\\times50k GenEval-style prompts; 93.1 on GenEval in our evaluation),\n#### Candidate prompts and pools.\nEvery pool in Tab....all except CategoryQuota share identical template-class counts. Each baseline follows the selection principle of the cited work, re-implemented under our budget and checker.\ntarget verification"
+  },
+  {
+   "title": "KnowinBrain-1.5: Building an Embodied Vision–Language Model through Supervision and Capability Integration",
+   "url": "https://arxiv.org/html/2612.03702v1",
+   "date": "2026-12-01T16:00:00+00:00",
+   "snippet": " and multi-teacher representation distillation,\nAcross data-,\n### 2.4 Knowledge Distillation and Multi-Teacher Capability Integration\n### 3.2 Multisource Embodied Supervised Fine-Tuning\n1,915 mixed embodied questions and 2,000 scene questions drawn from the scene expert’s training set. We merge the adapters from the student checkpoint at rollout iteration 80 into the backbone and export the resulting model as KnowinBrain-1.5 for standalone inference."
+  }
+ ]
+}
