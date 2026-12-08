@@ -1,0 +1,629 @@
+{
+ "edition": {
+  "date": "2026-12-08",
+  "number": 27,
+  "title": "2026-12-08 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "PAIG-Net: A Physics-Audited Interpretable Graph Neural Network for Spatiotemporal Thermomechanical…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "LoRa-MOS: Density-Decay-Robust LiDAR Moving Object Segmentation via Logarithmic Spatial Representat…"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured En…"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-08T09:27:11Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.08859",
+   "slug": "arxiv-2612.08859",
+   "domain": "ml",
+   "domains": [
+    "ml",
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-05",
+   "updated": "2026-12-05",
+   "score": 76,
+   "domain_scores": {
+    "ml": 76,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "PAIG-Net: A Physics-Audited Interpretable Graph Neural Network for Spatiotemporal Thermomechanical Field Prediction in LPBF-Related Laser Scanning",
+   "title_en": "PAIG-Net: A Physics-Audited Interpretable Graph Neural Network for Spatiotemporal Thermomechanical Field Prediction in LPBF-Related Laser Scanning",
+   "authors": [
+    "Chang Sun",
+    "Hou Yi Chia",
+    "Daijun Hu",
+    "Wentao Yan"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "neural network",
+    "graph neural",
+    "prediction",
+    "spatiotemporal"
+   ],
+   "one_liner": "Artificial intelligence for smart manufacturing requires accurate and efficient process prediction, yet predictive accuracy alone does not establish which physical information is…",
+   "one_liner_en": "Artificial intelligence for smart manufacturing requires accurate and efficient process prediction, yet predictive accuracy alone does not establish which physical information is…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Artificial intelligence for smart manufacturing requires accurate and efficient process prediction, yet predictive accuracy alone does not establish which physical information is represented and used within neural surrogates. For laser scanning associated with laser powder bed fusion (LPBF), coordinated spatiotemporal thermomechanical field prediction and interpretation of learned physical representations remain challenging. In this work, a Physics-Audited Interpretable Graph Neural Network (PAIG-Net) is proposed to integrate physics-structured multi-field prediction with physically grounded interpretation of internal computation. By combining multiscale graph processing, time-dependent conditioning, thermal-mechanical coupling and deterministic constitutive closure, PAIG-Net predicts temperature rise, strain and stress fields at arbitrary query times without autoregressive rollout. Evaluation against finite-element simulations of multi-track laser scanning on bare 304 stainless steel substrates demonstrates high predictive accuracy across different process and geometric configurations, including when the model is queried directly at intermediate times not used for training supervision. Beyond predictive performance, a hierarchical physics-audit strategy combines input attribution, physical-state readouts, controlled internal interventions and representation exchanges to examine the organization and functional roles of physical information within the network. The audit distinguishes the accessibility of physical information from its functional use and reveals how the physical structure of predicted quantities is reflected in internal response transmission. These findings show that the roles of learned physical representations depend on their organization within the network and vary across predicted responses and process stages.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.08859",
+    "pdf": "https://arxiv.org/pdf/2612.08859"
+   },
+   "retrieved_at": "2026-12-08T09:23:17Z"
+  },
+  {
+   "id": "2612.10538",
+   "slug": "arxiv-2612.10538",
+   "domain": "perception",
+   "domains": [
+    "perception",
+    "training"
+   ],
+   "lenses": [
+    "data-efficient",
+    "edge"
+   ],
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "score": 54,
+   "domain_scores": {
+    "perception": 54,
+    "training": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "LoRa-MOS: Density-Decay-Robust LiDAR Moving Object Segmentation via Logarithmic Spatial Representation and Range-Balanced Learning",
+   "title_en": "LoRa-MOS: Density-Decay-Robust LiDAR Moving Object Segmentation via Logarithmic Spatial Representation and Range-Balanced Learning",
+   "authors": [
+    "Minjae Lee",
+    "Jiho Bae",
+    "Jongmin Kim",
+    "Gun-Woo Kim",
+    "Suwon Lee"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "lidar",
+    "real-time"
+   ],
+   "one_liner": "Moving object segmentation (MOS) is a fundamental component for safety in LiDAR-based autonomous driving. However, the performance of existing MOS frameworks drops sharply with di…",
+   "one_liner_en": "Moving object segmentation (MOS) is a fundamental component for safety in LiDAR-based autonomous driving. However, the performance of existing MOS frameworks drops sharply with di…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Moving object segmentation (MOS) is a fundamental component for safety in LiDAR-based autonomous driving. However, the performance of existing MOS frameworks drops sharply with distance, mainly due to the inverse-square decay of LiDAR point density and the near-field bias of standard training pipelines. Conventional bird's eye view (BEV) representations amplify this by allocating spatial resolution uniformly, leaving far-field regions severely under-represented. We propose LoRa-MOS, a far-field robust MOS framework that addresses these limitations through three complementary strategies. First, we introduce a logarithmic BEV projection that mitigates radial density decay by redistributing points to balance density across varying ranges for consistent feature extraction. Second, a range-balanced learning strategy prevents optimization from being dominated by dense near-field points. Third, we adopt a dual-branch semantic guidance scheme that couples a range-view movable predictor with a BEV moving predictor to exploit their complementary strengths. Extensive distance-stratified experiments show that LoRa-MOS achieves substantial far-field gains while maintaining competitive near-field IoU and real-time inference speed.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.10538",
+    "pdf": "https://arxiv.org/pdf/2612.10538"
+   },
+   "retrieved_at": "2026-12-08T09:23:17Z"
+  },
+  {
+   "id": "2612.10315",
+   "slug": "arxiv-2612.10315",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments",
+   "title_en": "Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments",
+   "authors": [
+    "Qianfeng Yang",
+    "Xiang Chen",
+    "Jinhui Tang",
+    "Shuqiang Jiang",
+    "Jinshan Pan",
+    "Jiangxin Dong"
+   ],
+   "cats": [
+    "cs.CV"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "manipulation"
+   ],
+   "one_liner": "Dynamic smoke obscures action-relevant visual cues and can disrupt the closed-loop execution of vision-language-action (VLA) policies. Although visual restoration improves visibil…",
+   "one_liner_en": "Dynamic smoke obscures action-relevant visual cues and can disrupt the closed-loop execution of vision-language-action (VLA) policies. Although visual restoration improves visibil…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Dynamic smoke obscures action-relevant visual cues and can disrupt the closed-loop execution of vision-language-action (VLA) policies. Although visual restoration improves visibility, image fidelity alone does not determine whether restored observations support successful robotic manipulation. We propose SmokeVLA, a behavior-aligned embodied visual restoration framework that combines observation-dependent policy feedback with clean-reference supervision. Starting from an initial restoration, policy-driven evidence restoration measures the VLA's directional sensitivity to restoration-induced image changes and spatially attributes the resulting representation response. These signals condition a lightweight refinement branch. During training, discrepancy-aware representation learning derives global discrepancy and spatial attribution targets from the initial restoration and its clean reference, supervising shared refinement features through auxiliary prediction tasks. An action-consistency objective separately supervises the policy outputs induced by refined observations. We also build SmokeVLABench, comprising 80K paired clean and smoke-obscured observations with associated robot states, actions, and instructions. Experiments with six frozen VLA policies across 12 simulated manipulation tasks show improved task success over the evaluated visual restoration baselines.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.10315",
+    "pdf": "https://arxiv.org/pdf/2612.10315"
+   },
+   "retrieved_at": "2026-12-08T09:23:17Z"
+  },
+  {
+   "id": "2612.10041",
+   "slug": "arxiv-2612.10041",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-06",
+   "updated": "2026-12-06",
+   "score": 83,
+   "domain_scores": {
+    "training": 83
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+   "title_en": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+   "authors": [
+    "Krzysztof Ociepa",
+    "Łukasz Flis",
+    "Krzysztof Wróbel",
+    "Adrian Gwoździej",
+    "Karol Jezierski",
+    "Igor Ciuciura"
+   ],
+   "cats": [
+    "cs.CL"
+   ],
+   "tags": [
+    "sft",
+    "post-training",
+    "pre-training",
+    "evaluation",
+    "benchmark"
+   ],
+   "one_liner": "We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction followin…",
+   "one_liner_en": "We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction followin…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction following, tool use, and agentic capabilities without increasing the model size. It is built on the depth-upscaled 11B architecture and a multilingual continual pre-training stage shared with v3.1. We describe the training pipeline and evaluate base, supervised fine-tuned, and final instruction-tuned checkpoints across a diverse suite of benchmarks. On a multilingual competency-map benchmark comprising 1,800 tasks, v3.2 improves the overall judge-based score from 7.35 to 8.43, outperforming v3.1 in 13 of 14 competency groups, with the largest gains in tool use (+2.69 points) and agentic capabilities (+2.63 points). The model achieves the highest reported scores within the Bielik series on the Open PL LLM Leaderboard (68.39 for Instruct and 68.47 for SFT), the Polish Medical Leaderboard (52.18%), INCLUDE, and Belebele, reaching 86.31% accuracy in reading comprehension in the case of European languages. Under matched serving conditions, v3.2 passes all 100 framework integration checks and all 64 strict-response probes. A separate controlled BFCL evaluation demonstrates improved single-turn function calling. With dedicated reasoning disabled, v3.2 achieves 88.7% accuracy on five-language MGSM, exceeding both evaluated reasoning configurations of v3.1. These results highlight the potential of post-training to substantially improve multilingual and agentic capabilities while keeping the model size unchanged. They also identify remaining challenges in long-horizon task completion and reasoning-budget calibration.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.10041",
+    "pdf": "https://arxiv.org/pdf/2612.10041"
+   },
+   "retrieved_at": "2026-12-08T09:23:17Z"
+  },
+  {
+   "id": "2612.11428",
+   "slug": "arxiv-2612.11428",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "score": 67,
+   "domain_scores": {
+    "ml": 67
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers",
+   "title_en": "Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers",
+   "authors": [
+    "Haoyou Zhang",
+    "Baolin Wan"
+   ],
+   "cats": [
+    "cs.AI"
+   ],
+   "tags": [
+    "deep learning",
+    "neural network",
+    "graph neural",
+    "prediction",
+    "physics-informed"
+   ],
+   "one_liner": "Extrusion-based three-dimensional concrete printing enables automated, formwork-free fabrication, but anisotropy and weak interlayer bonding complicate reliable prediction of the…",
+   "one_liner_en": "Extrusion-based three-dimensional concrete printing enables automated, formwork-free fabrication, but anisotropy and weak interlayer bonding complicate reliable prediction of the…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Extrusion-based three-dimensional concrete printing enables automated, formwork-free fabrication, but anisotropy and weak interlayer bonding complicate reliable prediction of the mechanical behavior of 3D-printed concrete (3DPC). This study developed a framework employing two parallel approaches, the finite element method (FEM) and physics-informed neural networks (PINNs), to simulate the compressive response of 3DPC. An open-source FEM formulation incorporating node-to-surface contact mechanics and the Mazars damage model was first established and validated against an experimentally tested 3DPC column, yielding a 19.5% underestimation of load capacity and displacement errors within 7.7%. PINNs were then adopted to embed governing mechanical laws directly into learning, improving physical consistency and interpretability over purely data-driven prediction. Two architectures, a multilayer perceptron (MLP) and a novel residual graph neural network (GNN), were evaluated against the FEM results. The GNN achieved a lower displacement root mean square error of 0.002 mm than the MLP (0.003 mm) while requiring fewer trainable parameters (90 vs. 141). Benign generalization analysis indicated that graph convolution reduced the required signal-to-noise ratio by approximately 1.4x, thereby enabling the model to extract the true signal in the presence of greater noise. Explainability analyses further showed that the $z$-coordinate dominated compressive-response prediction, while tangential coordinates governed interlayer behavior, and subgraph visualization revealed physically consistent stress and deformation pathways. The results show that coupling physics constraints with graph learning enhances both accuracy and interpretability, providing a pathway toward reliable structural design in 3DPC construction.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.11428",
+    "pdf": "https://arxiv.org/pdf/2612.11428"
+   },
+   "retrieved_at": "2026-12-08T09:23:17Z"
+  },
+  {
+   "id": "2612.10540",
+   "slug": "arxiv-2612.10540",
+   "domain": "perception",
+   "domains": [
+    "perception",
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "score": 47,
+   "domain_scores": {
+    "perception": 47,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "X-MOS: A Heterogeneous Cross-LiDAR Generalization Framework for Moving Object Segmentation",
+   "title_en": "X-MOS: A Heterogeneous Cross-LiDAR Generalization Framework for Moving Object Segmentation",
+   "authors": [
+    "Minjae Lee",
+    "Ilhwan Ha",
+    "Sang-Min Choi",
+    "Gun-Woo Kim",
+    "Suwon Lee"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "lidar"
+   ],
+   "one_liner": "Moving object segmentation (MOS) is foundational for autonomous vehicle safety. However, the increasing diversity of LiDAR sensors creates a significant domain shift problem, caus…",
+   "one_liner_en": "Moving object segmentation (MOS) is foundational for autonomous vehicle safety. However, the increasing diversity of LiDAR sensors creates a significant domain shift problem, caus…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Moving object segmentation (MOS) is foundational for autonomous vehicle safety. However, the increasing diversity of LiDAR sensors creates a significant domain shift problem, causing models trained on one sensor to perform poorly when deployed on another. A naive approach of training on combined data from heterogeneous sensors leads to a biased model that favors high-density sensors while failing on sparse, low-resolution sensors. To address this issue, we propose X-MOS, a novel generalization framework based on multi-teacher knowledge distillation. X-MOS generates sensor-specific expert teacher models and employs a sensor-aware knowledge distillation strategy. This strategy uses the sensor type as privileged information to activate the most appropriate teacher at each training step, providing unambiguous learning signals to a single student model. Extensive experiments on the HeLiMOS dataset, which comprises four different LiDAR sensors, demonstrate the effectiveness of our framework. X-MOS mitigates training bias and achieves an overall test mIoU of 0.717, outperforming both naive training and the best individual expert teacher. Notably, it more than doubles the performance on the most challenging low-channel sensor. Furthermore, our model exhibits strong zero-shot generalization to unseen datasets with similar sensor types. This work provides a robust and scalable methodology for achieving cross-sensor generalization, which is foundational for more practical and adaptable perception systems in autonomous driving.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.10540",
+    "pdf": "https://arxiv.org/pdf/2612.10540"
+   },
+   "retrieved_at": "2026-12-08T09:23:17Z"
+  },
+  {
+   "id": "2612.06431",
+   "slug": "arxiv-2612.06431",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal",
+    "edge"
+   ],
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+   "title_en": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+   "authors": [
+    "Hongyi Jing",
+    "Jionghao Wang",
+    "Songlin Wei",
+    "Weiduo Yuan",
+    "Liang Heng",
+    "Haoyi Lin",
+    "Yunwan Fu",
+    "Junsoo Kim",
+    "Andrew Park",
+    "Xiawei Liu",
+    "Muchen Xu",
+    "Xin Li",
+    "Wenping Wang",
+    "Di Huang",
+    "Yue Wang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "world model",
+    "manipulation"
+   ],
+   "one_liner": "Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize mor…",
+   "one_liner_en": "Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize mor…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $Ψ_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables up to five minutes of autonomous execution on long-horizon, whole-body loco-manipulation tasks. Specifically, we first train a predictor: a time-conditioned image world model that predicts a future image to steer task execution. We then re-purpose an existing VLA model, which predicts actions from only the current observation, to also condition on a future image. It acts as a planner in action space, steering the humanoid from the current observation toward the future image. Finally, we implement a real-time execution pipeline that streams actions to a whole-body controller, enabling more diverse motions, such as kicking and bending, that are challenging for a decoupled controller. To obtain steerability, we draw on priors from the existing image generation model and further condition it on the time horizon and language instruction. In addition, we pretrain the VLA model with variable-length action chunk prediction, allowing it to better understand the dynamics between the current observation and future image. Compared with baselines, $Ψ_{0.1}$ generalizes better, follows language instructions more reliably, and succeeds more often on long-horizon tasks. Across seven real-world tasks, our model achieves the highest overall performance, outperforming the strongest baseline by 25% in success rate in novel scenes with unseen objects and layouts, and by 43% in task progress on cross-task transitions, supporting whole-body loco-manipulation tasks lasting up to five minutes.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.06431",
+    "pdf": "https://arxiv.org/pdf/2612.06431"
+   },
+   "retrieved_at": "2026-12-08T09:23:17Z"
+  },
+  {
+   "id": "2612.11315",
+   "slug": "arxiv-2612.11315",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division",
+   "title_en": "Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division",
+   "authors": [
+    "Qiushi Huang",
+    "Yu Zhang",
+    "Yang Chen",
+    "Shuhao Chen",
+    "Haonan Hu",
+    "Yunhao Gou",
+    "Bo Wu",
+    "Tom Ko",
+    "Yuhua Qian",
+    "Lilian Tang",
+    "Qiang Yang"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "tags": [
+    "parameter-efficient",
+    "fine-tuning",
+    "post-training",
+    "pre-training"
+   ],
+   "one_liner": "Large language models (LLMs) have demonstrated strong performance across diverse tasks. A typical training process of LLMs includes pre-training and post-training, where full fine…",
+   "one_liner_en": "Large language models (LLMs) have demonstrated strong performance across diverse tasks. A typical training process of LLMs includes pre-training and post-training, where full fine…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Large language models (LLMs) have demonstrated strong performance across diverse tasks. A typical training process of LLMs includes pre-training and post-training, where full fine-tuning parameters in pre-trained LLMs during post-training incurs substantial computational costs. To reduce the costs, parameter-efficient fine-tuning methods such as low-rank adaptation represents parameter updates with low-rank matrices. However, whether this representation captures the structure of parameter updates observed in post-trained LLMs remains underexplored. By examining 138,884 modules across 42 pairs of pre-trained and post-trained LLMs, here we show that the parameter updates are of high rank and that Hadamard division between parameter update and elementwise power of pre-trained parameters possesses power-law decayed spectra with decay exponents larger than 3, implying that it has low numerical rank. Built on this finding, we introduce HaFT, which formulates parameter updates as Hadamard product between the power of pre-trained parameters and learnable low-rank matrices. On several benchmarks, HaFT matches or exceeds the performance of full fine-tuning while reducing peak GPU memory usage by 67.13%-79.95%. Under memory-constrained settings, HaFT achieves training throughput up to 46.14x higher than full fine-tuning. This work helps build a more sustainable and energy-efficient post-training process for LLMs by optimizing the performance-cost trade-off.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.11315",
+    "pdf": "https://arxiv.org/pdf/2612.11315"
+   },
+   "retrieved_at": "2026-12-08T09:23:17Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases - Defineℓ=1,…,m\\ell=1,\\ldots,m",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "At fixed geometry the augmentation changes the coefficient from 𝜽\\bm{\\theta} to aia_{i} at the same centre a~i\\tilde{a}_{i}.\n### 7.7 Finite-budget stopping and retained weight diagnostics\n Cauchy,\nσ=1\\sigma=1 | Mixture | 50.6 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 "
+  },
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases - 2.2 WLS and IRLS weighting",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "### 2.2 WLS and IRLS weighting\nIn the GNSS comparisons, nominal whitening transforms the observations and both designs so that the working covariance becomes the identity. WLS then uses identity weights.\nIRLS repeatedly assigns weights to the current residuals and solves the resulting weighted problem (Huber and Ronchetti, 2009).\nHuber IRLS keeps small residuals at unit weight and reduces the weight of large residuals:\n### 2.3 Regularized Gaussian mixture weighting"
+  },
+  {
+   "title": "Measuring Precipitable Water Vapor through Dual-Band GPS at Rubin Observatory - The software and supporting documentation are an excellent resource for understanding GNSS architecture and processing strategie...",
+   "url": "https://arxiv.org/html/2610.40363v2",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Ambiguity resolution plays an important role in high-precision applications. Once the ambiguities in the carrier phase measurements are fixed, the carrier phase becomes an unambiguous pseudorange and can be accurate at the mm level. gLAB employs a solution procedure called floating ambiguities. Even though the carrier phase ambiguity is nominally integer cycle slips, the ambiguities are estimated by the Kalman filter as real numbers, not integers. This is in part to account for DCBs.\nGNSS Type | GPS "
+  },
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases - N=5N=5 and 247 / 246 at N=10N=10. All fits use code and phase",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "All fits use code and phase. Full-vector recovery uses the internal reference and counts incomplete searches as failures.\nNominal calibration target 10% | Nominal calibration target 50% \nCode + phase | Cauchy | GMM, K=3K=3 | 23–55 | 0.00–1.82 | 9.3–11.3 | 120–284 | 4.49–12.50 | 44.7–51.1 "
+  },
+  {
+   "title": "Robust weighting for GNSS integer ambiguity resolution under heavy-tailed errors and localized biases - 53 0.00 25.05 0.00 55.14 0.34",
+   "url": "https://arxiv.org/html/2611.36368v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "### 7.1 Fixed-weight geometry and metric scale\nWhen all fixed bias is confined to the downweighted block and the retained errors have zero mean, the limiting float bias vanishes. The working ε→0\\varepsilon\\to 0 increases in the positive-semidefinite order as 𝑸z\\bm{Q}_{z} decreases.\nmm\n\\left(\\frac{\\operatorname{tr}(\\bm{S}_{k})}{m},10^{-12}\\right)\\bm{I}_{m}, | (6) "
+  },
+  {
+   "title": "Tabby: An Open Pretraining Recipe for Time Series Foundation Models",
+   "url": "https://arxiv.org/html/2609.13956v4",
+   "date": "2026-12-06T16:00:00+00:00",
+   "snippet": "In this report, we release Tabby, a long context probabilistic time series foundation model, together with a complete and open recipe of how it was built.\n classification,\nRepresentative models,\nTabby further introduces CauKerV2 as a structurally diverse synthetic data generator, progressive convergence learning rate schedule, and deep supervision across intermediate transformer layers. In addition, we release the complete end-to-end pretraining codebase, covering data construction, synthetic data generation, distributed training, checkpoint continuation, and evaluation."
+  },
+  {
+   "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events",
+   "url": "https://arxiv.org/html/2612.07139",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "Are their forecasts more usable?\n the frequency,\n so a fixed wrapper builds 100 paths whose values come from the forecast’s quantiles and whose shape is borrowed from past stretches of the series (the Schaake method (Clark et al., 2004)). We score each system as delivered, and after a fixed post-processor that rounds counts, clips to bounds, keeps totals non-decreasing and makes parts add up, using only the task card.\nSeasonal naive passes the guard by construction;"
+  },
+  {
+   "title": "Cost-Aware Benchmarking of Local, Global, and Foundation Models for Time Series Forecasting",
+   "url": "https://arxiv.org/html/2612.08361v1",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "N-HiTS, the strongest trained global model, gained only about 1% in median per-series accuracy, while its cost per series fell from 103 times below AutoARIMA’s to 677.\nEach kind arrived with a claim to be the right default.\n global and foundation families,\nThat last asymmetry,\na time series foundation model aims “to provide zero-shot forecasting across domains by pretraining (potentially) large sequence models on broad collections of real-world time series” (H..."
+  },
+  {
+   "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
+   "url": "https://arxiv.org/html/2612.03125v3",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "However,\nzero-shot learning....Specifically,\nSupporting this integration at warehouse scale introduces three core technical challenges:\nWe introduce model-level runtime and algorithmic optimizations—isolating C++ TFLite runtime gains (\n speedup) from 8-bit integer quantization (2.29×2.29\\times additional RAM reduction and 2.53×2.53\\times faster cold initialization; 3.58×3.58\\times combined RAM savings) alongside generalized multi-patch uncertainty propagation in TimesFM,"
+  },
+  {
+   "title": "RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models",
+   "url": "https://arxiv.org/html/2612.07602",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": " projecting the output,\nTimesFM-2.5 (Das et al., 2024), a state-of-the-art time series foundation model (TSFM), forecasts about 6,000 on most of those days (Fig. 1a). What will the German day-ahead price be on 23 December 2017, when the published load forecast is low and the wind forecast is high? The same model forecasts 24–42 EUR/MWh;\nThrough which part of its interface?"
+  },
+  {
+   "title": "AgriLiRa4D: A Multi-Sensor UAV Dataset for Robust SLAM in Challenging Agricultural Fields - License: arXiv",
+   "url": "https://arxiv.org/html/2512.01753v3",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": " underscoring the need for multi-sensor SLAM systems that integrate lidar,\nLidar sensors provide accurate and illumination-invariant geometric measurements, while emerging 4D radar technology offers complementary advantages including weather robustness and direct velocity estimation (Zhang et al., 2023; Zhuang et al., 2023). Fusing these ranging modalities with inertial measurement units (IMUs) therefore offers a promising pathway to overcoming the inherent limitations of GNSS- and vision-based systems in agricultural UAV applications."
+  },
+  {
+   "title": "AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization",
+   "url": "https://arxiv.org/html/2612.06974",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "Localization in GPS-denied environments employs various sensing modalities. Among them, ultra-wideband (UWB) ranges and visual bearings form a common and effective combination: UWB provides distance constraints, while visual bearings provide directional constraints [1, 2]. These complementary constraints provide a geometric basis for both single-robot absolute localization and multi-robot relative localization. A central challenge in both settings is global localization at startup or following tracking failure, when robot poses must be inferred without reliable initialization.\n uncertainties,"
+  },
+  {
+   "title": "High-Gain Observer-Based Output-Feedback Control for Trajectory Tracking: Application to Civil Aircraft Landing",
+   "url": "https://arxiv.org/html/2612.08783v1",
+   "date": "2026-12-04T16:00:00+00:00",
+   "snippet": " RGB,\nThe majority of works in this direction employed IMU and camera-based runway-relative positioning of the aircraft.\nA multi-sensor fusion extended Kalman filter (MSF-EKF) was presented in [30] to handle delayed measurements from more than one sensor and was also tested in outdoor navigation supported by a simultaneous localization and mapping (SLAM) system. In [31], an EKF method with delayed image measurements was proposed, where the aircraft was equipped with GPS and IMU sensors."
+  },
+  {
+   "title": "Large-Scale Autonomous Gas Monitoring for Volcanic Environments: A Legged Robot on Mount Etna - The resulting estimator remains stable during GNSS outages, and quickly re-anchors to the global frame once absolute information...",
+   "url": "https://arxiv.org/html/2601.07362v3",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "The resulting estimator remains stable during GNSS outages, and quickly re-anchors to the global frame once absolute information is restored.\nThis variable anchors LiDAR-SLAM poses to the global estimate on the fly, enabling the fusion to (a) maintain smooth,... and (c) model uncertainty growth according to the assumed drift characteristics of the mapping back end (rather than just local registration noise). Figure 3 illustrates how the State Estimation module interfaces with the navigation stack.\nAs a result,"
+  },
+  {
+   "title": "Integrated Cooperative Localization of Heterogeneous Measurement Swarm: A Unified Adaptive Method - then one can check that𝒖j𝒪j≜[(𝒖j,h𝒪j)T,uj,3𝒪j]T\\bm{u}_{j}^{\\mathcal{O}_{j}}\\triangleq[\\left(\\bm{u}_{j,h}^{\\mathcal{O}_{j}}\\right...",
+   "url": "https://arxiv.org/html/2603.04932v3",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Case 3: and mij=dijm_{ij}=d_{ij}mji=∅m_{ji}=\\varnothing\nSince distance measurement is a scalar, one neighbor can measure and inform the other through communication.dijd_{ij}\nFor this sensing configuration, distance and odometry measurements can also be used to construct a linear observation equation of the form (4) in the constant parameter vector,...h𝒪j,...h}}_{\\mathcal{O}_{i,...h\\mathcal{O}_{i,"
+  },
+  {
+   "title": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
+   "url": "https://arxiv.org/html/2612.07033",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "Human corrective interventions provide additional supervision during real-world learning [34], making the effects of readout design harder to isolate. Prior work has demonstrated precise assembly and sim-to-real transfer using privileged geometric information or shaped rewards [49, 48, 14, 12],...However,...Shared demonstrations,\n,ItKI_{t}^{1},\\ldots,I_{t}^{K} is the robot’s proprioceptive state. It predicts a continuous action chunkptp_{t}, where a~t:"
+  },
+  {
+   "title": "Ψ0.1\\Psi_{0.1}: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+   "url": "https://arxiv.org/html/2612.06431",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "Combining the best of both,\n with vision language action models and world action models drawing on large and diverse datasets to connect multimodal understanding with embodied control (Ye et al., 2026; Zhang et al., 2025a; Deng et al., 2025b). Central to this paradigm is generalizability,...Despite substantial progress, generalizability remains a major limitation of vision language action (VLA) models. Compared with large language models,...In such situations,\n#### Vision-language-action models."
+  },
+  {
+   "title": "ActiveBridge: Scaling Active Priors to Robots through Egocentric Perception-Interaction Modeling - 𝒟r={(c,Vr,Ar)},\\mathcal{D}_{r}=\\{(c,V^{r},A^{r})\\}, (8)",
+   "url": "https://arxiv.org/html/2611.32098v1",
+   "date": "2026-11-23T16:00:00+00:00",
+   "snippet": "Q2: (Ablation Study) Does explicit head-action supervision improve model performance?\nSimulation Benchmarks.\nRobot platform.\nBearing assembly yields 2/10 successes versus 1/10 for π0\\pi_{0}, while dining table tidying remains challenging, with 3/10 successes compared with 6/10 for π0\\pi_{0}. The rollouts in Fig. 3 illustrate coordination between active perception and physical interaction using a single movable head camera.\nTogether,"
+  },
+  {
+   "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+   "url": "https://arxiv.org/html/2612.07087",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "# Beyond Generative Modeling:\nWe therefore argue for directly learning visual latent dynamics (VLD), defined as feature differences across video frames in visual latent space. In this work, we propose VLD-WAM, featuring a feedforward visual stream that predicts VLD without denoising and guides robot action learning....Our analyses show that VLD outperforms current or future features as a prediction target, while feedforward prediction outperforms visual denoising as a modeling strategy.\n#### Vision-language-action models.\nNN"
+  },
+  {
+   "title": "Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models - Support arXiv on #GivingTuesday to keep science open and free for researchers everywhere",
+   "url": "https://arxiv.org/html/2611.41017v1",
+   "date": "2026-11-29T16:00:00+00:00",
+   "snippet": "On 350 PushObj episodes, adding this record to Claude Opus 5.5 raises success from 12.9% to 65.4%, with unchanged weights and control queries.\nA Frozen Vision-Language Model Meets Latent World Models and 2), which builds a fixed conversational prefix before deployment from short segments of logged trajectories (Sec. 3). Every control query appends the latest observations and a goal image to this record,\nNo checkpoint is selected using the new shapes."
+  },
+  {
+   "title": "SAGE: Subpopulation-Aware Generative Enhancement for Mitigating Spurious Correlations",
+   "url": "https://arxiv.org/html/2609.01051v3",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": " a two-stage generative augmentation framework.... we adapt a conditional diffusion model via LoRA alongside learnable sub-label token embeddings, generating targeted synthetic data to fill underrepresented regions in the training set and construct a sub-label-balanced synthetic reweighting set for last-layer reweighting.\nSecond,\nwhere denotes the total empirical sample size of the merged group N(Gm)=∑i∈GmNiN(G_{m})=\\sum_{i\\in G_{m}}N_{i} in the original training set,...,"
+  },
+  {
+   "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+   "url": "https://arxiv.org/html/2612.07614",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "# Simple Training Data Modifications Improve AI Backdoor Persistence\nHowever, we show that there are simple data-design techniques that improve how well backdoors persist through clean training....On OLMo-3,\nSpecifically,\nTo evaluate our techniques, we poison the continued mid-training of OLMo-3-7B-Base and Qwen3.5 Base, and then apply clean supervised fine-tuning (SFT). We report the final Attack Success Rate (ASR):\n#### Clean post-training."
+  },
+  {
+   "title": "What to Practice and What to Trust: An Empirical Study of Data Choices in Text-to-Image Distillation - Models and training recipe.",
+   "url": "https://arxiv.org/html/2611.35665v1",
+   "date": "2026-11-25T16:00:00+00:00",
+   "snippet": "#### Models and training recipe.\nThe primary teacher is the public Flow-GRPO LoRA of SD3.5-Medium [34] (RL-trained on ×\\times50k GenEval-style prompts; 93.1 on GenEval in our evaluation),\n#### Candidate prompts and pools.\nEvery pool in Tab....all except CategoryQuota share identical template-class counts. Each baseline follows the selection principle of the cited work, re-implemented under our budget and checker.\ntarget verification"
+  },
+  {
+   "title": "Source-Free Cross-Domain Continual Learning via Orthogonal Sharpness-Aware Vision Language Models - For every class of both domains, 90% of the images are used for training and the remaining 10% for testing, with one random spli...",
+   "url": "https://arxiv.org/html/2612.05443v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "The anchors of the task are then distilled through this source model: 10 synthetic images per class are initialized from Gaussian noise and optimized for 2000 iterations with Adam (learning rate 0.25, cosine schedule) toward the K-means barycenters (10 per class, or fewer when a class has fewer than 10 images, with one synthetic image per barycenter) of the source features of the class,... flips and shifts applied to the synthetic images at every iteration."
+  },
+  {
+   "title": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
+   "url": "https://arxiv.org/abs/2612.10366",
+   "date": "2026-12-06T16:00:00+00:00",
+   "snippet": "Abstract:Building interactive streaming world models typically requires large-scale action-labeled data and dedicated control branches trained from scratch. Meanwhile, converting an offline model to a few-step streaming generator under lightweight fine-tuning easily degrades model performance....To better use the pretrained text-following prior, we initialize a learnable semantic action bank from motion-descriptive sentences and optimize it jointly with attention LoRA during offline training. We introduce full-clip block-wise causal attention, a sliding-window KV cache,"
+  }
+ ]
+}
