@@ -1,0 +1,618 @@
+{
+ "edition": {
+  "date": "2026-12-09",
+  "number": 28,
+  "title": "2026-12-09 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribu…"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evalua…"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-09T08:50:33Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.13610",
+   "slug": "arxiv-2612.13610",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [],
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "score": 76,
+   "domain_scores": {
+    "ml": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+   "title_en": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+   "authors": [
+    "Etienne Le Naour",
+    "Tahar Nabil",
+    "Nicolas Vautier"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "transformer",
+    "forecasting",
+    "foundation model",
+    "time series"
+   ],
+   "one_liner": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, incl…",
+   "one_liner_en": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, incl…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This report presents TS-ICL v2, the second generation of TS-ICL, a time-indexed In-Context Learning encoder--regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression, while also learning general-purpose representations for time series classification.TS-ICL v2 introduces a simplified channel-independent encoder, a regressor that attends both along time and across variates in every layer, and a substantially larger training budget on a richer synthetic prior featuring a new causal covariate generator. Empirically, (i) TS-ICL v2 delivers strong zero-shot forecasting performance across multiple forecasting benchmarks. Notably, it remains robust to missing observations and irrelevant covariates at inference time, making it particularly suitable for real-world forecasting scenarios. (ii) It also establishes a new state of the art in zero-shot imputation. (iii) Finally, its frozen representations, combined with random convolutions and a ridge classifier, achieve the best mean rank on the UCR archive, significantly outperforming HIVE-COTE 2 at a fraction of its computational cost.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.13610",
+    "pdf": "https://arxiv.org/pdf/2612.13610"
+   },
+   "retrieved_at": "2026-12-09T08:47:22Z"
+  },
+  {
+   "id": "2612.08793",
+   "slug": "arxiv-2612.08793",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-05",
+   "updated": "2026-12-05",
+   "score": 76,
+   "domain_scores": {
+    "perception": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization",
+   "title_en": "LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization",
+   "authors": [
+    "Bo Dong",
+    "Xu Chang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "factor graph",
+    "lidar",
+    "real-time",
+    "localization"
+   ],
+   "one_liner": "We propose a synergistic lidar-visual-inertial state estimation system, LIVIO, which achieves high-accuracy and robust localization results. LIVIO is composed of two sub-systems:…",
+   "one_liner_en": "We propose a synergistic lidar-visual-inertial state estimation system, LIVIO, which achieves high-accuracy and robust localization results. LIVIO is composed of two sub-systems:…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We propose a synergistic lidar-visual-inertial state estimation system, LIVIO, which achieves high-accuracy and robust localization results. LIVIO is composed of two sub-systems: a lidar-inertial system (LIS) based on Iterated Error-State Kalman Filter and a visual-inertial system (VIS) based on nonlinear optimization. In the prediction stage of LIS, a midpoint integration approach is used to obtain the discrete states and covariance propagation, significantly enhancing pose estimation accuracy. For the update stage, LIS employs normal distribution transform registration coupled with sub-maps for efficient map matching, resulting in lower time consumption. On the other hand, to improve the localization accuracy, VIS strategically integrates LIS odometry as a prior constraint in its factor graph. Another key innovation of ours lies in the novel feature velocity factor, establishing a geometric constraint between the 3D velocity in the camera frame and its corresponding projected 2D velocity on the normalized image plane. This formulation effectively bounds localization drift through physical motion consistency. Finally, we validate our proposed LIVIO on both public and collected datasets. Our method achieves relative pose errors below 0.253 m and time consumption under 60 ms across all datasets, outperforming state-of-the-art localization systems in nearly all evaluated scenarios. The experimental results demonstrate that LIVIO is accurate, robust, real-time, and highly applicable.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.08793",
+    "pdf": "https://arxiv.org/pdf/2612.08793"
+   },
+   "retrieved_at": "2026-12-09T08:47:22Z"
+  },
+  {
+   "id": "2612.09076",
+   "slug": "arxiv-2612.09076",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-05",
+   "updated": "2026-12-05",
+   "score": 75,
+   "domain_scores": {
+    "embodied": 75
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations",
+   "title_en": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations",
+   "authors": [
+    "Guowei Wang",
+    "Congjia Su",
+    "Ran Zhao",
+    "Zhen Zhao",
+    "Xu Hao",
+    "Zhengping Che",
+    "Zheng Wang",
+    "Jingyi Xu",
+    "Shu Wang",
+    "Sian Li",
+    "Jingyang Sun",
+    "Guozheng Peng"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "imitation learning",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Live working and switching operations in power distribution networks require precise manipulation and reliable execution under strict grid safety codes and procedural constraints.…",
+   "one_liner_en": "Live working and switching operations in power distribution networks require precise manipulation and reliable execution under strict grid safety codes and procedural constraints.…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Live working and switching operations in power distribution networks require precise manipulation and reliable execution under strict grid safety codes and procedural constraints. Existing Vision-Language-Action (VLA) models lack explicit modeling of arm-hand coordination and task progress in complex electrical maintenance scenarios. Moreover, conventional imitation learning underutilizes historical trajectories of varying quality, while high-voltage safety risks limit further policy improvement through online reinforcement learning (RL). To address these limitations, this work proposes PowerVLA, an execution-aware dexterous VLA framework for autonomous power distribution operations. PowerVLA employs Dexterous VLA to achieve coordinated control of the robotic arm and dexterous hand, uses a progress execution expert together with an execution state machine to monitor critical operation steps, and further exploits progress signals for offline trajectory relabeling and value-based policy optimization. Experiments on real wheeled humanoid robot and bipedal humanoid robot show that PowerVLA achieves an average success rate of 90% across typical distribution tasks (e.g., knob switching, plug insertion), long-horizon tasks, and tool-based inspection tasks, outperforming the strongest external baseline by 31 percentage points and the variant without offline RL by 12 percentage points. The results demonstrate that using task progress as a unified signal can effectively connect execution monitoring with offline policy optimization, thereby improving the operational reliability of intelligent inspection and maintenance robots in power distribution scenarios without requiring risky online RL interactions.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.09076",
+    "pdf": "https://arxiv.org/pdf/2612.09076"
+   },
+   "retrieved_at": "2026-12-09T08:47:22Z"
+  },
+  {
+   "id": "2612.11879",
+   "slug": "arxiv-2612.11879",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "score": 90,
+   "domain_scores": {
+    "training": 90
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+   "title_en": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+   "authors": [
+    "Haoran Que",
+    "Kai-Xuan Ding",
+    "Cheng Li",
+    "Xiaoqiang Xia",
+    "Yantao Du",
+    "Ge Zhang",
+    "Ke Shen",
+    "Shen Yan",
+    "Wei Ye",
+    "Shikun Zhang",
+    "Y. Chai"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "pre-training",
+    "evaluation"
+   ],
+   "one_liner": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by dow…",
+   "one_liner_en": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by dow…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor checkpoint to other checkpoints along the same pre-training trajectory. Across four trajectories of different pre-training settings, we find that task vector transfer can equip pre-training checkpoints with post-training capabilities. However, the score gap from SFT-then-Eval tends to grow as the target moves farther from the anchor, while checkpoint ranking consistency generally improves with later anchors. Our analysis of model weight patterns finds that the task vector is nearly orthogonal to the pre-training weight change, its norm varies little across checkpoints, and task vectors from later checkpoints cluster more closely in parameter space. Under the assumption that parameter space proximity reflects benchmark performance similarity, these patterns are consistent with the observed results. We further explore two strategies with distinct objectives. PCA-guided task vector correction improves prediction accuracy when reusing task vectors and yields results closest to SFT-then-Eval among five correction baselines. Continued SFT from a target checkpoint initialized with a transferred task vector reduces training compute, approaching SFT-then-Eval results with only 22\\% of the full SFT compute on average. It also improves checkpoint ranking consistency from 0.39 to 0.43 compared with direct task vector transfer.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.11879",
+    "pdf": "https://arxiv.org/pdf/2612.11879"
+   },
+   "retrieved_at": "2026-12-09T08:47:22Z"
+  },
+  {
+   "id": "2612.11528",
+   "slug": "arxiv-2612.11528",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "From anatomy to spot maps: physics-informed deep learning for proton therapy plan generation in prostate SBRT",
+   "title_en": "From anatomy to spot maps: physics-informed deep learning for proton therapy plan generation in prostate SBRT",
+   "authors": [
+    "Xueyan Tang",
+    "Hok Wan Chan Tseung",
+    "Mark Pepin",
+    "Satomi Shiraishi",
+    "Brandon Reber",
+    "Jiasen Ma",
+    "David M. Routman",
+    "Jed E. Johnson",
+    "Jing Qian"
+   ],
+   "cats": [
+    "physics.med-ph"
+   ],
+   "tags": [
+    "deep learning",
+    "physics-informed"
+   ],
+   "one_liner": "Objective: To develop and evaluate two physics-informed deep learning workflows for prostate SBRT proton planning with predefined beam geometry, without iterative dose-based optim…",
+   "one_liner_en": "Objective: To develop and evaluate two physics-informed deep learning workflows for prostate SBRT proton planning with predefined beam geometry, without iterative dose-based optim…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Objective: To develop and evaluate two physics-informed deep learning workflows for prostate SBRT proton planning with predefined beam geometry, without iterative dose-based optimization. Approach: Both workflows generated machine-compatible proton spot maps (PSMs) via projected PSMs (PrPSMs), which map spot contributions to the CT voxel grid using water-equivalent thickness and energy-dependent percentage depth-dose curves while preserving linearity in spot weights. GenSpot-Dose first predicted field-specific doses, then inferred PrPSMs from doses and CT. GenSpot-Direct inferred PrPSMs from CT, prescription-encoded targets, and beam-path masks. SwinUNETR-based PrPSM predictors were followed by nonnegative Lasso reconstruction using commissioned energies and a minimum spot-weight constraint. The single-institution cohort comprised 259 four-field plans (207/26/26 training/validation/test). Monte Carlo (MC) recalculation assessed dose agreement and compliance with selected institutional dose-volume criteria; robustness was explored in five selected test cases. Main Results: Clinical target volume (CTV) mean absolute errors were 0.55 $\\pm$ 0.24 Gy (GenSpot-Dose) and 0.68 $\\pm$ 0.22 Gy (GenSpot-Direct). Relative to clinical MC doses, mean CTV D95% decreased by 0.56/0.67 Gy and D5% increased by 0.73/0.87 Gy, respectively. All selected criteria were met in 22/26 and 24/26 cases versus 24/26 clinical plans. Mean worst-case CTV D95% in the robustness subset was 97.88%/97.39% of prescription. GenSpot-Direct required 48.9 $\\pm$ 2.0 s for four-field PSM generation (~5 min with MC), versus 311.9 $\\pm$ 26.3 s (~9.2 min) for GenSpot-Dose. Significance: Both workflows support rapid plan generation without patient-specific clinical dose input. Clinical use requires further validation, routine review and quality assurance, and refinement by dosimetrists or medical physicists when needed.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.11528",
+    "pdf": "https://arxiv.org/pdf/2612.11528"
+   },
+   "retrieved_at": "2026-12-09T08:47:22Z"
+  },
+  {
+   "id": "2612.12256",
+   "slug": "arxiv-2612.12256",
+   "domain": "perception",
+   "domains": [
+    "perception",
+    "gnss"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "score": 61,
+   "domain_scores": {
+    "gnss": 39,
+    "perception": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Inferring GNSS Spoofing Parameters from Estimator Residual Sequences",
+   "title_en": "Inferring GNSS Spoofing Parameters from Estimator Residual Sequences",
+   "authors": [
+    "Frederick Owusu-Ambrose",
+    "Parham Kebria",
+    "Abdul-Rauf Nuhu",
+    "Ahmad Mohammadi",
+    "Yonas Ayalew",
+    "Benjamin Lartey",
+    "Abdollah Homaifar"
+   ],
+   "cats": [
+    "eess.SY",
+    "cs.IR",
+    "cs.RO"
+   ],
+   "tags": [
+    "spoofing",
+    "integrity",
+    "localization"
+   ],
+   "one_liner": "Estimator residuals are widely used for Global Navigation Satellite Systems spoofing detection and integrity monitoring in autonomous and connected vehicle localization, yet their…",
+   "one_liner_en": "Estimator residuals are widely used for Global Navigation Satellite Systems spoofing detection and integrity monitoring in autonomous and connected vehicle localization, yet their…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Estimator residuals are widely used for Global Navigation Satellite Systems spoofing detection and integrity monitoring in autonomous and connected vehicle localization, yet their capacity to support estimation of the parameters governing the underlying spoofing process remains unexplored. This paper formulates parameter recovery as an estimator-induced inverse problem using finite residual trajectories from nonlinear recursive estimators. Recoverability is examined through global trajectory distinguishability and Jacobian-based local identifiability and conditioning. Spoofing parameters are estimated through direct model-based inversion using covariance-weighted nonlinear least squares and supervised learning using conventional regression and temporal neural networks. Experiments on KITTI-derived spoofed trajectories using Unscented Kalman Filter residuals demonstrate recovery of step-bias and ramp-rate parameters. Temporal neural networks generally improve recovery over conventional regression, while incorporating residual statistics and estimator covariance information further improves most learning-based methods. Sensitivity experiments show that increasing measurement uncertainty degrades recovery, while shifts in the observation window relative to spoofing onset affect recovery depending on the spoofing profile and the portion of the residual trajectory retained. These findings establish estimator residuals as informative signals for spoofing-parameter inference beyond conventional anomaly detection.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.12256",
+    "pdf": "https://arxiv.org/pdf/2612.12256"
+   },
+   "retrieved_at": "2026-12-09T08:47:22Z"
+  },
+  {
+   "id": "2612.13510",
+   "slug": "arxiv-2612.13510",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [],
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation",
+   "title_en": "Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation",
+   "authors": [
+    "Chenxi Liu",
+    "Haorun Jia",
+    "Guoshai Yang",
+    "Feng Wang",
+    "Chenyu Liu"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "diffusion policy",
+    "visuomotor",
+    "manipulation"
+   ],
+   "one_liner": "Visually similar observations can correspond to different contact states and interaction loads in contact-rich manipulation. We present CIVI, a Contact-Informed Visuomotor Interfa…",
+   "one_liner_en": "Visually similar observations can correspond to different contact states and interaction loads in contact-rich manipulation. We present CIVI, a Contact-Informed Visuomotor Interfa…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Visually similar observations can correspond to different contact states and interaction loads in contact-rich manipulation. We present CIVI, a Contact-Informed Visuomotor Interface that learns to encode force and torque information into RGB observations for reuse across visuomotor policies. An action-supervised teacher fuses wrench histories with visual tokens to learn contact-sensitive representations. A student renderer distills these representations into image residuals by matching the teacher's feature responses to paired wrench histories, with images and contact switches held fixed. The rendered images are supervised through a frozen visual pathway using response alignment and an auxiliary absolute-context loss. Contact gating activates rendering during interaction. Within each task, the frozen renderer is shared across downstream policies trained or fine-tuned with their original architectures and action-learning objectives. Experiments on LIBERO-FT, ForceBench, and three real-world tasks evaluate CIVI across visual backbones and policy families. On Weight Sort, CIVI increases $π_0$ success from 44.5% to 79.0%. On the real-world tasks, CIVI improves average success by 20.0 percentage points for $π_0$ and 18.3 percentage points for Diffusion Policy.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.13510",
+    "pdf": "https://arxiv.org/pdf/2612.13510"
+   },
+   "retrieved_at": "2026-12-09T08:47:22Z"
+  },
+  {
+   "id": "2612.12682",
+   "slug": "arxiv-2612.12682",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness",
+   "title_en": "Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness",
+   "authors": [
+    "Tran Sinh Phuong Pham"
+   ],
+   "cats": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "tags": [
+    "parameter-efficient",
+    "lora",
+    "fine-tuning"
+   ],
+   "one_liner": "This work presents a lightweight adaptive guardrail framework that combines supervised contrastive learning with cross-entropy loss through a novel hybrid objective, enabling rapi…",
+   "one_liner_en": "This work presents a lightweight adaptive guardrail framework that combines supervised contrastive learning with cross-entropy loss through a novel hybrid objective, enabling rapi…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "This work presents a lightweight adaptive guardrail framework that combines supervised contrastive learning with cross-entropy loss through a novel hybrid objective, enabling rapid adaptation to new threats while maintaining computational efficiency. The proposed approach leverages a small language model as a frozen feature extractor using an optimal intermediate layer, then applies Low-Rank Adaptation (LoRA) for parameter-efficient fine-tuning. The hybrid loss mechanism incorporates hardness-aware weighting that emphasizes geometrically challenging samples based on anchor-relative similarity statistics, improving both representation quality and classification performance. When new attack waves emerge and degrade baseline performance by up to 29%, the hybrid approach recovers over 95% of original performance, outperforming purely classification loss-oriented learning maximum by 2% and purely representation-oriented learning by 3.8%. Using efficient training parameters of batch size 32 and 5 epochs, the method achieves F1 scores up to 0.956 for binary and 0.652 for multiclass tasks while maintaining unchanged inference latency with less than 1% additional parameters. The framework generalizes across model families, with consistent recovery patterns on Qwen2.5-0.5B-Instruct and Llama-3.2-1B-Instruct backbones.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.12682",
+    "pdf": "https://arxiv.org/pdf/2612.12682"
+   },
+   "retrieved_at": "2026-12-09T08:47:22Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk - Distance 1σ1\\sigma (DRMS, m)",
+   "url": "https://arxiv.org/html/2612.12714v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Distance | 1σ1\\sigma (DRMS, m) \nCorrected | 214.6 | 0.22 | 0.23 \nRTK (re-walks) | 25.4 | 0.02 | 0.03 \nPPP, converged | 72.9 | 0.14 | 0.14 \nPPP, converging | 116.4 | 0.32 | 0.33 \nLocal Synchronization."
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - with defined symmetrically (ℒNCErtk\\mathcal{L}_{\\mathrm{NCE}}^{rtk} as queries, frtkf_{rtk} as keys):[fvis;fgnss][f_{vis};\\,f_{g...",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " it forces nirg=sim(frtki,fgnssi)n_{i}^{rg}=\\mathrm{sim}(f_{rtk}^{i},\\,f_{gnss}^{i}) to exceed both by a margin pip_{i}:\nℒalign=ℒNCE+λpushℒpush,\\mathcal{L}_{\\mathrm{align}}=\\mathcal{L}_{\\mathrm{NCE}}+\\lambda_{\\mathrm{push}}\\,\\mathcal{L}_{\\mathrm{push}}, | (4) \ny,\nFinally,"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy. Yet the infrastructure and maintenance cost of RTK-GNSS make it difficult to scale to commercial deployment,\nPure regression provides no such guarantee, so we introduce a contrastive alignment mechanism.fgnssf_{gnss}"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment",
+   "url": "https://arxiv.org/abs/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Abstract:Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream planning and control....To enable realistic training and evaluation, we additionally present a large-scale dataset with paired RTK-retrieved and GNSS-retrieved SD maps,"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - Offset rr Position Recall (%) ↑\\uparrow Orientation Recall (%) ↑\\uparrow EposE_{pos} (m) ↓\\downarrow EoriE_{ori} (∘) ↓\\d...",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Eq.\n while both RTK SD map and GNSS SD map heavily entangled—regression training alone can not provide cross-modal bridge RTK SD map and visual map. In CL Pretraining + Finetune (b),\nWe build a large-scale dataset with paired RTK/GNSS-retrieved SD maps and formulate the GNSS Offset Distribution Hypothesis: real GNSS offsets are heavy-tailed and are well captured by independent Student- distributions, as validated by cross-evaluation between real and synthetic offsets."
+  },
+  {
+   "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events",
+   "url": "https://arxiv.org/abs/2612.07139",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "Does it keep the laws the data's publisher documents, such as \"a rain total never falls\"?...a law fix that only rounds, clips and reconciles the delivered values doubles success to 33-41%....Finally, pricing ten actions taken from the forecasts (post hoc) shows that the value of TSFMs is real, but which measure ranks systems by cost depends on the use: WQL for amounts, the threshold call for alarms, and the realism check for the largest jump."
+  },
+  {
+   "title": "Cost-Aware Benchmarking of Local, Global, and Foundation Models for Time Series Forecasting - License: arXiv",
+   "url": "https://arxiv.org/html/2612.08361v1",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "N-HiTS, the strongest trained global model, gained only about 1% in median per-series accuracy, while its cost per series fell from 103 times below AutoARIMA’s to 677. On long, dense panels, model choice is therefore a cost decision, and the error measure must be fixed before the model.\n and the cheapest model in the roster is a pretrained Transformer and the most expensive a classical method (Sections 6.1–6.4)."
+  },
+  {
+   "title": "Tabby: An Open Pretraining Recipe for Time Series Foundation Models - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2609.13956v4",
+   "date": "2026-12-06T16:00:00+00:00",
+   "snippet": "Tabby adopts an encoder-only patch Transformer architecture and concentrates the contributions on the data and the training procedure.\n normalization,\nNevertheless, these models were primarily developed under dataset-specific training or downstream adaptation settings (Zeng et al., 2022).\nAfter mask-aware reversible normalization (details shown in section 6.1), the normalized values are divided into non-overlapping patches and mapped to token embeddings. Learned positional embeddings are then added, and the resulting tokens are processed by a stack of bidirectional transformer blocks."
+  },
+  {
+   "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.07139",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "Decision | will the series exceed its recent 95th percentile within the horizon? | its answer equals the ground truth’s | 49 | 90 \nA system’s deployment success (in plain words, the share of usable forecasts) is its share of windows that succeed, averaged over tasks with equal weight. For every failed window we record the first check that fails, in the order laws (facts, then relations), threshold call, realism, accuracy guard;\nRelations,\nMore generally,"
+  },
+  {
+   "title": "Cost-Aware Benchmarking of Local, Global, and Foundation Models for Time Series Forecasting - TiRex is an xLSTM model whose corpus mixes Chronos data, synthetic series and GIFT-Eval pretraining data including Favorita, and...",
+   "url": "https://arxiv.org/html/2612.08361v1",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "#### 3.2 Benchmarks and their limits\nThe foundation-model benchmarks added the family and inherited the omissions. GIFT-Eval spans 23 datasets and 144,000 series with a pretraining split it certifies leakage-free,\nFinally,\nthe foundation-model benchmarks report either no compute or compute on hardware that differs by family, and rely on self-reported, split-level or freshness-based leakage control on public data.\nBenchmark | Families | Cost | Scale | Contamination | Tests | Guidance "
+  },
+  {
+   "title": "Spatiotemporal Synchronisation of an Onboard Multisensor System for Railway Perception and Mapping - License: arXiv",
+   "url": "https://arxiv.org/html/2612.12579v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Inertial measurement units (IMUs) support motion estimation, while global navigation satellite system (GNSS) receivers provide absolute positioning and a common time reference. Fusing these heterogeneous measurements requires consistent temporal association and representation in compatible coordinate frames. During train motion,\nA GNSS-based multisensor alignment framework. The proposed onboard framework combines GNSS-referenced PTP clock synchronisation, timestamp-based data association, and sensor-coordinate registration for railway perception and mapping.\n## III Onboard System Overview"
+  },
+  {
+   "title": "Spatiotemporal Synchronisation of an Onboard Multisensor System for Railway Perception and Mapping - VIII Conclusion",
+   "url": "https://arxiv.org/html/2612.12579v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "This paper presented a GNSS-referenced framework for spatiotemporal alignment and calibration of an onboard railway multisensor system. PTP clock synchronisation and timestamp-based data association support temporal alignment, while camera calibration, dual-LiDAR registration, and rail-based extrinsic initialisation establish the spatial relationships between sensors. LightCalibNet, with approximately 1.65 million parameters, refines LiDAR–camera extrinsics through multiscale cross-modal matching and confidence-weighted geometric optimisation.\n respectively,"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream planning and control.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy.\n road links,\nTo explicitly impose this structure,"
+  },
+  {
+   "title": "CONSENSUS: Secure Cooperative Positioning for Autonomous Systems - VI-2 Cooperative localization",
+   "url": "https://arxiv.org/html/2612.09281v1",
+   "date": "2026-12-05T16:00:00+00:00",
+   "snippet": "#### VI-4 Onboard and sensor-based localization\nOnboard localization uses inertial navigation, LiDAR, visual SLAM, and sensor fusion, but these do not inherently provide position integrity. Inertial sensors can be affected by signal injection [42, 48, 49],... and sensor fusion by GPS spoofing [37, 55]. In contrast, CONSENSUS derives integrity from authenticated, non-reducible ranging measurements and their geometry.\n931–948."
+  },
+  {
+   "title": "An Infrastructure Independent Autonomous Software Stack for Resilient Navigation in Connectivity-Denied Environments - License: arXiv",
+   "url": "https://arxiv.org/html/2612.09286",
+   "date": "2026-12-05T16:00:00+00:00",
+   "snippet": "Each of these dependencies presents distinct challenges:\n LiDAR,\nLocalization requirements | Sparse topometric map (OpenStreetMap), GPS used for initialization only; Wheel encoder and IMU odometry | Fully offline waypoint following with a roughly estimated start (heading tolerance <1 degree, radius tolerance <1.5 meters), LiDAR odometry | Fully offline waypoint following with a roughly estimated start (heading tolerance <4 degrees, radius tolerance <5 meters); LiDAR odometry \n communication,"
+  },
+  {
+   "title": "SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions - License: arXiv",
+   "url": "https://arxiv.org/html/2612.12251v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " and the VLM together (Fig. SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functionsc).\nx˙(Tj+t)=F(x(Tj+t),aj(tk),w),t∈[tk,tk+1).\\dot{x}(T_{j}+t)=F\\big(x(T_{j}+t),a_{j}(t_{k}),w\\big),\\quad t\\in[t_{k},t_{k+1}). | (9) "
+  },
+  {
+   "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.09138",
+   "date": "2026-12-04T16:00:00+00:00",
+   "snippet": " world-action models,\n and methods that infer objects from touch either end at a perceptual estimate [43, 58, 40] or train a dedicated policy [30].\nTHING differs in three respects.\nLearned components may train on meshes, contact observations, rendered images, and category names of\n at known shape and pose, and may query 𝒪train\\mathcal{O}_{\\mathrm{train}} and EvE_{v} under A1. They use no demonstration of any task.π\\pi"
+  },
+  {
+   "title": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models - 8.9748.97",
+   "url": "https://arxiv.org/html/2612.07033",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": " training,\nWe conduct real-world experiments on a dual-ARX5 platform equipped with three Intel RealSense D405 cameras. The policies receive RGB images and proprioceptive observations.\nFor Block, the base VLA handles the initial task stages, and a human operator switches control to the RL policy for the critical phase.\n#### PEG.\nWithin each task, readout comparisons share the same demonstrations, frozen base-policy checkpoint, environment, and online interaction budget. We evaluate both seen and unseen initializations."
+  },
+  {
+   "title": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations - License: arXiv",
+   "url": "https://arxiv.org/html/2612.09076",
+   "date": "2026-12-04T16:00:00+00:00",
+   "snippet": "# PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations\nMoreover,\n Vision-Language-Action (VLA) models have provided a new technical paradigm for developing general-purpose robotic policies with task generalization capabilities by jointly modeling visual observations, language instructions,\nHowever,\nDuring offline learning,\nBased on the estimated execution state, the execution state machine determines whether to continue execution, retry the current subtask, or switch to the next subtask.\nHH"
+  },
+  {
+   "title": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation - License: CC BY-SA 4.0",
+   "url": "https://arxiv.org/html/2612.10228",
+   "date": "2026-12-06T16:00:00+00:00",
+   "snippet": "Meanwhile,\nState-of-the-art robotic Vision-Language-Action (VLA) models (Brohan et al., 2023; Open X-Embodiment Collaboration, 2024; Kim et al., 2024; Black et al., 2024) and visuomotor imitation policies (Zhao et al., 2023; Chi et al., 2023) achieve strong in-domain dexterity,\nUnlike static chat VLMs,\n\\mathrm{s} lateral limit cycles,"
+  },
+  {
+   "title": "Small Language Models (SLMs) Can Still Pack a Punch: A Living SurveyThanks: Edition 2026.4 (Fall 2026) · arXiv:2501.05465v3 · supersedes v2 (2026 edition) - 3.1.8 On-Policy Distillation:",
+   "url": "https://arxiv.org/html/2501.05465v3",
+   "date": "2026-12-04T16:00:00+00:00",
+   "snippet": "For small agents,\n### 3.4 Data strategies to train SLMs\nIn addition to novel training techniques, we explore data creation strategy and their effective usage in training small language models.\n vocabulary, facts, and reasoning used to train small LMs(below 10 million parameters) with simple architectures and yet still produce fluent and consistent english stories. This dataset is used to train very small LMs, or models with minimal transformer layers, to attain factual knowledge and exhibit some extent of reasoning."
+  },
+  {
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent - Stage 3: Duplex LoRA.",
+   "url": "https://arxiv.org/html/2612.13684v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "#### Stage 3: Duplex LoRA.\nDuplex fine-tuning starts directly from the Stage 2 ASR checkpoint and attaches the user-channel fusion and yield decision head. In our release runs, we initialize the fusion gates (, αu\\alpha_{u}) and yield residual to zero, though non-zero initialization yielded similar results in preliminary experiments....Our training draws from our released EmiliaDuplex dataset, detailed in the next section.×\\times\n## 3 The EmiliaDuplex Dataset\n)."
+  },
+  {
+   "title": "1Spero-1 turns raw English text into 24 kHz speech via two-graph BF16 Triton decode, six-stream defect-gated synthesis, and zero-MOS prosody selection. Shown with the measured 24 kHz spectrogram of 07-numbers-dates-f1.wav (Slot-5 normalized) and the 461.8 MB FP32 weight budget (0.00 GB extra switching VRAM). - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.08475v1",
+   "date": "2026-12-04T16:00:00+00:00",
+   "snippet": "Spero-1 releases both the post-trained weights (three 153.9 MB FP32 rank-32 LoRA adapters and 16.7 KB of 2,048-dimensional speaker tags on top of Qwen/Qwen3-TTS-12Hz-1.7B-Base, Hu et al., 2026) and the complete production inference stack (spero_tts) for two US English voices,\nThird,\nScaling v0 LoRA weights by"
+  },
+  {
+   "title": "Small Language Models (SLMs) Can Still Pack a Punch: A Living SurveyThanks: Edition 2026.4 (Fall 2026) · arXiv:2501.05465v3 · supersedes v2 (2026 edition) - Model Size (B) Performance Claim Equivalent Size (B) Eval Datasets",
+   "url": "https://arxiv.org/html/2501.05465v3",
+   "date": "2026-12-04T16:00:00+00:00",
+   "snippet": "they use fewer resources for training and inference, even with comparable total size to LLMs....One popular PEFT model is Low-Rank Adaptation (LoRA) [1], where trainable rank decomposition matrices are injected into each Transformer layer, reducing active parameters and memory footprint. S-LoRA 4545 45 https://arxiv.org/abs/2311.03285 is a scalable LoRA serving system enabling thousands of LoRA adapters on single/multi-GPUs.\nFirst,"
+  },
+  {
+   "title": "From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training (Extended Version) - The overall training objective is the standard cross-entropy loss, formulated as the arithmetic mean of the rating-prediction lo...",
+   "url": "https://arxiv.org/html/2612.13159v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We apply LoRA for parameter-efficient fine-tuning, injecting trainable rank-decomposition matrices into the query, key, value, and output projection layers with rank and scaling factor r=16r=16. The model is trained for up to 3 epochs using AdamW with a learning rate of α=32\\alpha=32, and early stopping is performed on the validation loss with a patience of 5 evaluation steps,\n#### Testing and Practicing Data Curation.\n stratified equally across resistance types."
+  }
+ ]
+}
