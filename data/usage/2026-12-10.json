@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-10",
+ "model": "deepseek-flash",
+ "requests": {
+  "chat": 5,
+  "search": 6,
+  "fetch": 0
+ },
+ "successes": {
+  "chat": 1,
+  "search": 6,
+  "fetch": 0
+ },
+ "input_tokens": 11311,
+ "output_tokens": 6260,
+ "accounted_tokens": 17571,
+ "uncertain_reserved_tokens": 0,
+ "errors": [
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2026-12-10T12:29:15Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-10T12:29:15Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2026-12-10T12:30:19Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-10T12:30:19Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2026-12-10T12:31:47Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-10T12:31:47Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2026-12-10T12:32:35Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-10T12:32:35Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-10T12:33:50Z"
+  }
+ ],
+ "updated": "2026-12-10T12:33:50Z"
+}
