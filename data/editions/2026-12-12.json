@@ -1,0 +1,604 @@
+{
+ "edition": {
+  "date": "2026-12-12",
+  "number": 31,
+  "title": "2026-12-12 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neu…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Man…"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular…"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-12T13:17:09Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.16017",
+   "slug": "arxiv-2612.16017",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics"
+   ],
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
+   "title_en": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
+   "authors": [
+    "Tariq Mahmooda",
+    "Alfredo Raya",
+    "Hassab Alla M. A. Mahmoudc",
+    "Aftab Ahmad"
+   ],
+   "cats": [
+    "hep-ph",
+    "hep-ex",
+    "hep-lat",
+    "hep-th"
+   ],
+   "tags": [
+    "neural network",
+    "uncertainty",
+    "physics-informed"
+   ],
+   "one_liner": "We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differe…",
+   "one_liner_en": "We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differe…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differentiable finite-difference eigensolver whose parameter gradients follow from the Hellmann-Feynman theorem. We fit 9 spin-averaged levels jointly, determine the theory uncertainty from the condition χ^2/dof=1 and measure predictivity with leave-one-out cross-validation. A Cornell potential with flavor-dependent parameters requires a theory uncertainty of 8.4MeV; a flavor-universal potential with a one-loop running coupling frozen at α_{eff}\\simeq0.60 requires 10.1MeV with one parameter fewer, and explains why the effective Coulomb strength fitted separately to charmonium exceeds that of bottomonium. A universal Cornell potential needs 13.5MeV. The spin-dependent model describes 8 charmonium and 14 bottomonium states with residuals of 6MeV. Observables excluded from every fit discriminate between models: the ratio Γ_{ee}(2S)/Γ_{ee}(1S) of charmonium is reproduced within 1% by the running-coupling potential, bottomonium E1 widths with J=1,2 agree with experiment while the two J=0 widths become too large, and the ψ(2S)\\toγχ_{cJ} widths are overestimated by factors of 1.2 to 2.2. On the same Hamiltonians we compare, without any supervision by reference solutions, a classical physics-informed neural network with a 4-qubit parameterized quantum circuit with data re-uploading, trained by the variational principle for the 1S, 2S and 1P states with 5 random seeds each. Both reach energy errors of 10keV for the ground states; the circuit, with 20 times fewer parameters, is more robust for the 2S state and less accurate in the tail of the 1P state. Finally, we show why a potential calibrated on charmonium and bottomonium gives an unreliable description of the top-pair threshold.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.16017",
+    "pdf": "https://arxiv.org/pdf/2612.16017"
+   },
+   "retrieved_at": "2026-12-12T13:12:01Z"
+  },
+  {
+   "id": "2612.13533",
+   "slug": "arxiv-2612.13533",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "score": 47,
+   "domain_scores": {
+    "perception": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes",
+   "title_en": "AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes",
+   "authors": [
+    "Nathan Shankar",
+    "Hujun Yin",
+    "Pawel Ladosz"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "slam"
+   ],
+   "one_liner": "Active infrared (IR) stereo cameras provide intensity and depth even when lights are absent, making them an alternative for robots in low-light and unlit environments. Their proje…",
+   "one_liner_en": "Active infrared (IR) stereo cameras provide intensity and depth even when lights are absent, making them an alternative for robots in low-light and unlit environments. Their proje…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Active infrared (IR) stereo cameras provide intensity and depth even when lights are absent, making them an alternative for robots in low-light and unlit environments. Their projector, however, also projects a dense dot pattern onto every IR frame. Because a dot's image position follows the depth of the surface it lands on rather than camera motion, a feature tracker that locks onto the pattern can report almost no movement while the camera travels several metres. We present AERIS-SLAM, a sparse IR-depth SLAM system that removes projector responses with morphological opening and tracks scene boundaries instead. On six Vicon referenced indoor recordings, unmodified ORB-SLAM3 stays initialised on raw IR yet fails to detect any motion over 7.9 to 26.4m paths, while AERIS-SLAM tracks every frame with minimal absolute trajectory error. Component tests show that suppressing the pattern alone is not enough, and that the correlated residual and directional weighting are what make tracking reliable.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.13533",
+    "pdf": "https://arxiv.org/pdf/2612.13533"
+   },
+   "retrieved_at": "2026-12-12T13:12:01Z"
+  },
+  {
+   "id": "2612.14717",
+   "slug": "arxiv-2612.14717",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
+   "title_en": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
+   "authors": [
+    "Zizhe Wang",
+    "Yi Huang",
+    "Jia Deng",
+    "Jianing Li"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during d…",
+   "one_liner_en": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during d…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and global flicker flooding under illumination shocks. We present FlashVLA, an asynchronous Event-VLA that anchors a pretrained Vision-Language backbone onto a 50 Hz 5-bin event voxel stream via Event-Anchored Residual Fusion. We derive a scene-threshold-free, linear-radiance Wiener reliability estimator that self-calibrates a spatial-global RGB gate $g_{\\mathrm{rgb}} \\in [0,1]$ without privileged labels or scene-dependent thresholds, eliminate proprioceptive causal confusion in flow-matching action experts, enable 10 Hz-VLM / 50 Hz-Event asynchronous control, and introduce 3-line Action-Chunk Glide common-mode rejection (TG-CMR) against lighting strobes. Across four 500 Hz-subframe manipulation benchmarks, FlashVLA achieves 92.4 +/- 7.3% 3-seed grasp success on high-speed/dark interception (77.8 +/- 7.7% at 0.70 m/s vs. 4.4 +/- 3.8% for PUMA), 93.3% catching (100.0% semantic accuracy) on identical moving objects, 92.0% zero-shot 6.25 Hz strobe catching (100.0% dark-to-flash), and 66.7 +/- 9.9% on 3D gravity-accelerated ramps (6.4x PUMA).",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.14717",
+    "pdf": "https://arxiv.org/pdf/2612.14717"
+   },
+   "retrieved_at": "2026-12-12T13:12:01Z"
+  },
+  {
+   "id": "2612.15846",
+   "slug": "arxiv-2612.15846",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction",
+   "title_en": "A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction",
+   "authors": [
+    "Linda Ungerboeck",
+    "Arindam Chowdhury",
+    "Massimiliano Lupo Pasini",
+    "Prasanna Balaprakash"
+   ],
+   "cats": [
+    "physics.chem-ph",
+    "cs.LG"
+   ],
+   "tags": [
+    "lora",
+    "fine-tuning",
+    "evaluation"
+   ],
+   "one_liner": "We present a systematic analysis of fine-tuning strategies for selected graph foundation models (GFMs) in molecular property prediction. Using HydraGNN GFM2024 as the primary cont…",
+   "one_liner_en": "We present a systematic analysis of fine-tuning strategies for selected graph foundation models (GFMs) in molecular property prediction. Using HydraGNN GFM2024 as the primary cont…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We present a systematic analysis of fine-tuning strategies for selected graph foundation models (GFMs) in molecular property prediction. Using HydraGNN GFM2024 as the primary controlled model, we compare four adaptation strategies--full fine-tuning, training from scratch, and two frozen-parameter variants--across diverse molecular domains and data regimes. We further conduct targeted validation experiments using the PaiNN-based HydraGNN GFM2026 and MACE-MP-0, including fresh-head adaptation, pretrained-decoder reuse, full fine-tuning, and LoRA. Our experiments reveal that transfer effectiveness depends strongly on the alignment between pretraining and downstream data distributions, as well as the downstream property, model architecture, adaptation strategy, and available training data. Within GFM2024, full fine-tuning generally provides the strongest performance and data-efficiency gains in well-aligned regimes, including optimized molecular structures and molecular-dynamics configurations, while providing more limited benefits for transition-state structures. However, the cross-model results show that these trends are not universal. GFM2024 performs best on the selected QM9 properties and atomization energy, whereas GFM2026 and MACE-MP-0 perform substantially better on MD17, and MACE-MP-0 performs best on Transition1x. These findings provide task-dependent guidance for selecting pretrained models and fine-tuning strategies for molecular property prediction.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.15846",
+    "pdf": "https://arxiv.org/pdf/2612.15846"
+   },
+   "retrieved_at": "2026-12-12T13:12:01Z"
+  },
+  {
+   "id": "2612.15598",
+   "slug": "arxiv-2612.15598",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics"
+   ],
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "A-PIKS: Active Learning for Physics-Informed Kernel Methods",
+   "title_en": "A-PIKS: Active Learning for Physics-Informed Kernel Methods",
+   "authors": [
+    "Hubert Leroux",
+    "Luc Brogat-Motte",
+    "Joachim Bona-Pellissier",
+    "Lorenzo Rosasco"
+   ],
+   "cats": [
+    "stat.ML",
+    "cs.LG"
+   ],
+   "tags": [
+    "prediction",
+    "uncertainty",
+    "physics-informed"
+   ],
+   "one_liner": "We study active learning of an unknown function that satisfies a known linear differential equation. How can the equation guide where to observe function values? Can the equation…",
+   "one_liner_en": "We study active learning of an unknown function that satisfies a known linear differential equation. How can the equation guide where to observe function values? Can the equation…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We study active learning of an unknown function that satisfies a known linear differential equation. How can the equation guide where to observe function values? Can the equation reduce the number of value observations needed for a given prediction accuracy, and by how much? We consider physics-informed kernel methods (PIKS), which combine value observations with observations of a linear differential operator applied to the function. We propose A-PIKS, a two-phase greedy algorithm that selects points with the highest uncertainty. The first phase collects differential observations until differential uncertainty falls below a prescribed threshold. The second selects value observations using the differential data until value uncertainty falls below a prescribed threshold. In the noiseless setting, we prove finite termination. Under a reconstruction assumption, we derive bounds that quantify how both observation budgets reduce prediction uncertainty throughout the domain. For a fixed number of value observations, the bound eventually saturates as the number of differential observations increases. Explicit rates for periodic Sobolev kernels and numerical experiments illustrate these results. An incremental implementation reduces the computational cost of greedy sampling.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.15598",
+    "pdf": "https://arxiv.org/pdf/2612.15598"
+   },
+   "retrieved_at": "2026-12-12T13:12:01Z"
+  },
+  {
+   "id": "2612.11255",
+   "slug": "arxiv-2612.11255",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "score": 47,
+   "domain_scores": {
+    "perception": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations",
+   "title_en": "RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations",
+   "authors": [
+    "Pengchong Hu",
+    "Zhizhong Han"
+   ],
+   "cats": [
+    "cs.CV"
+   ],
+   "tags": [
+    "slam"
+   ],
+   "one_liner": "RGB SLAM aims to jointly estimate scene geometry and camera poses from an RGB image sequence. The problem becomes even more challenging with a growing demand for novel view synthe…",
+   "one_liner_en": "RGB SLAM aims to jointly estimate scene geometry and camera poses from an RGB image sequence. The problem becomes even more challenging with a growing demand for novel view synthe…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "RGB SLAM aims to jointly estimate scene geometry and camera poses from an RGB image sequence. The problem becomes even more challenging with a growing demand for novel view synthesis in VR and AR. Recent methods map scenes and estimate camera poses with 3D Gaussian functions by minimizing rendering errors through 3D Gaussian Splatting (3DGS). However, the performance in image rendering and camera pose estimation is still limited due to issues including the lack of depth information, inadequate Gaussians under limited memory, and poor robustness in indoor or outdoor environments. To resolve these issues, we propose an RGB SLAM method. Our key idea is to employ a pretrained flow prior to estimate depth maps and camera poses during tracking, and learn per-pixel planar Gaussian functions for high-fidelity rendering in mapping. We leverage depth maps estimated with the flow prior to bridge tracking and mapping, which are highly parallelized for better efficiency. We report numerical and visual comparisons on widely used benchmarks to evaluate performance and validate our design choices. Extensive evaluations show great advantages over state-of-the-art methods in accuracy and robustness. Project page: https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project .",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.11255",
+    "pdf": "https://arxiv.org/pdf/2612.11255"
+   },
+   "retrieved_at": "2026-12-12T13:12:01Z"
+  },
+  {
+   "id": "2612.14139",
+   "slug": "arxiv-2612.14139",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "uncertainty",
+    "multimodal"
+   ],
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
+   "title_en": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
+   "authors": [
+    "Xin Liu",
+    "Qichen Tan",
+    "Ziyi Liu",
+    "Pingfu Chao",
+    "Zhijun Li"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from th…",
+   "one_liner_en": "Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from th…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from those encountered during training. Existing VLAs enhance spatial perception through multi-view fusion or explicit geometric representations, yet often cannot effectively model the relative geometry between visual observations and the robot's end-effector or integrate this geometry into action generation. To address this limitation, we propose Gaia-VLA, a hierarchical VLA framework with Visual-Action Spatial Guidance. Gaia-VLA transforms spatial geometric embeddings corresponding to external-view image regions into the end-effector coordinate frame, with global task semantics extracted by a vision-language model (VLM). With a task-guided geometry-aware attention mechanism, the model jointly fuses global task semantics, explicit visual-action geometric representations, and local observations for low-level action generation. This builds an explicit spatial bridge between high-level task understanding and local action execution. We evaluate Gaia-VLA on robosuite, ManiSkill, LIBERO-Spatial, and a real robotic platform. Across three simulation benchmarks, Gaia-VLA achieves the highest average success rates among the compared baselines under all three out-of-distribution settings. Under jointly unseen object and camera poses, Gaia-VLA achieves an average success rate of 59.3%, outperforming the representative geometry-aware VLA baseline and a large-scale VLA model by 7.3% and 14.3%, respectively.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.14139",
+    "pdf": "https://arxiv.org/pdf/2612.14139"
+   },
+   "retrieved_at": "2026-12-12T13:12:01Z"
+  },
+  {
+   "id": "2612.16393",
+   "slug": "arxiv-2612.16393",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "score": 62,
+   "domain_scores": {
+    "training": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+   "title_en": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+   "authors": [
+    "Zhiqiang Tan",
+    "Sijie Wang",
+    "Wenxiang Lin",
+    "Shaohuai Shi"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.DC"
+   ],
+   "tags": [
+    "post-training",
+    "reinforcement learning"
+   ],
+   "one_liner": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchrono…",
+   "one_liner_en": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchrono…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchronous RL, new policy versions arrive while long-tailed trajectories from older versions are still decoding in shrinking batches. Because LLM serving engines bind each rollout instance to one policy version at a time, new-version requests cannot fill these idle batch slots, forcing existing systems either to interrupt unfinished trajectories and rebuild their KV caches or to isolate versions on separate instances. Yet policy consistency is required per trajectory, not per rollout instance. We present CoRoll, an asynchronous RL system that batches trajectories from multiple policy versions while keeping each on its bound policy. CoRoll builds on the observation that consecutive RL policies in our workloads differ in less than 1% of their BF16 weight bytes. Each instance stores its oldest active policy as a dense anchor and chains sparse BF16 updates across newer versions for exact reconstruction. Stage-aware kernels patch weights in place during prefill and fuse sparse reconstruction into shared-memory decode GEMMs to share anchor-tile reads across versions, while a version-aware scheduler consolidates stragglers and live-migrates KV caches. Across math and coding workloads on 2B--8B models and 8--64 GPUs, CoRoll achieves up to 2.90x and 2.53x higher throughput than Laminar and PSRL, respectively, and reaches partial rollout's peak reward in 24% less wall-clock time without mid-trajectory policy switches.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.16393",
+    "pdf": "https://arxiv.org/pdf/2612.16393"
+   },
+   "retrieved_at": "2026-12-12T13:12:01Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk - Distance 1σ1\\sigma (DRMS, m)",
+   "url": "https://arxiv.org/html/2612.12714",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Distance | 1σ1\\sigma (DRMS, m) \nCorrected | 214.6 | 0.22 | 0.23 \nRTK (re-walks) | 25.4 | 0.02 | 0.03 \nPPP, converged | 72.9 | 0.14 | 0.14 \nPPP, converging | 116.4 | 0.32 | 0.33 \nLocal Synchronization."
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - with defined symmetrically (ℒNCErtk\\mathcal{L}_{\\mathrm{NCE}}^{rtk} as queries, frtkf_{rtk} as keys):[fvis;fgnss][f_{vis};\\,f_{g...",
+   "url": "https://arxiv.org/html/2612.12930",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " it forces nirg=sim(frtki,fgnssi)n_{i}^{rg}=\\mathrm{sim}(f_{rtk}^{i},\\,f_{gnss}^{i}) to exceed both by a margin pip_{i}:\nℒalign=ℒNCE+λpushℒpush,\\mathcal{L}_{\\mathrm{align}}=\\mathcal{L}_{\\mathrm{NCE}}+\\lambda_{\\mathrm{push}}\\,\\mathcal{L}_{\\mathrm{push}}, | (4) \ny,\nFinally,"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy. Yet the infrastructure and maintenance cost of RTK-GNSS make it difficult to scale to commercial deployment,\nPure regression provides no such guarantee, so we introduce a contrastive alignment mechanism.fgnssf_{gnss}"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - Offset rr Position Recall (%) ↑\\uparrow Orientation Recall (%) ↑\\uparrow EposE_{pos} (m) ↓\\downarrow EoriE_{ori} (∘) ↓\\d...",
+   "url": "https://arxiv.org/html/2612.12930",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Eq.\n while both RTK SD map and GNSS SD map heavily entangled—regression training alone can not provide cross-modal bridge RTK SD map and visual map. In CL Pretraining + Finetune (b),\nWe build a large-scale dataset with paired RTK/GNSS-retrieved SD maps and formulate the GNSS Offset Distribution Hypothesis: real GNSS offsets are heavy-tailed and are well captured by independent Student- distributions, as validated by cross-evaluation between real and synthetic offsets."
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - We additionally report mean absolute errors per axis and jointly:",
+   "url": "https://arxiv.org/html/2612.12930",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Separating ↓\\downarrow and ExE_{x} captures direction-dependent sensitivities to road geometry and GNSS noise.EyE_{y}\n### 5.4 GNSS Offset Distribution Hypothesis\nBest in bold.\n##### Exp.\nSttS vs. R→\\toS and S→\\toR vs. R→\\toR each differ by →\\to0.01 m in ≤\\leq and EposE_{pos}0.07 pp in 5 m recall."
+  },
+  {
+   "title": "Ionospheric bow waves during Starship Flight 14: coupling through vented propellant - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2611.20379v2",
+   "date": "2026-12-08T16:00:00+00:00",
+   "snippet": "# Ionospheric bow waves during Starship Flight 14: coupling through vented propellant\n###### Abstract\nthe North American response remains substantially weaker than observed.\nInchin et al. (2025) subsequently observed Mach-cone-shaped TEC disturbances during Falcon 9 second-stage deorbit maneuvers, with amplitudes of 0.01–0.03 TECU, as well as concentric waves and plasma depletions. These observations provide a direct precedent for track-aligned ionospheric disturbances."
+  },
+  {
+   "title": "Ionospheric bow waves during Starship Flight 14: coupling through vented propellant - 4.1 Bow-shaped waves during motor-off coast",
+   "url": "https://arxiv.org/html/2611.20379v2",
+   "date": "2026-12-08T16:00:00+00:00",
+   "snippet": "Its alternating positive and negative dTEC bands spread away from the trajectory as the spacecraft moves onward. Thus sustained engine firing over South America is not required for the observed bow waves.\nMechanical sufficiency does not exclude chemistry....Testing this contribution requires reactant concentrations and collision energies, not only an energy-deposition kernel....Independent modeling, including the Global Ionosphere–Thermosphere Model (GITM), can test morphology, propagation and amplitude with different transport and plasma formulations. That comparison remains future work."
+  },
+  {
+   "title": "Tabby: An Open Pretraining Recipe for Time Series Foundation Models - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2609.13956v4",
+   "date": "2026-12-06T16:00:00+00:00",
+   "snippet": "# Tabby: An Open Pretraining Recipe for Time Series Foundation Models\n normalization,\nTabby further introduces CauKerV2 as a structurally diverse synthetic data generator, progressive convergence learning rate schedule, and deep supervision across intermediate transformer layers.\nAfter mask-aware reversible normalization (details shown in section 6.1), the normalized values are divided into non-overlapping patches and mapped to token embeddings. Learned positional embeddings are then added, and the resulting tokens are processed by a stack of bidirectional transformer blocks."
+  },
+  {
+   "title": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.04974v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "Universal zero-shot time series forecasting requires a single shared model to accommodate heterogeneous sampling frequencies, lookback lengths, and forecast horizons across diverse domains.... incurring substantial parameter and computational overhead....Given a forecasting request,\nRecent Time Series Foundation Models (TSFMs) pretrain end-to-end history-to-horizon mappings across diverse corpora,\ncan we delegate local dynamics extrapolation to on-the-fly fitting on visible history, while reserving cross-source pretraining exclusively for historical pattern and reliability matching?"
+  },
+  {
+   "title": "Tafsut: Temporal Abstractions for Forecasting through Syntheticity, Universality, and Transfer - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2611.38847v1",
+   "date": "2026-11-27T16:00:00+00:00",
+   "snippet": "We introduce Tafsut, a probabilistic time-series foundation model that combines synthetic pretraining with modular covariate adaptation. We release an open-source generator that composes white-box time-series processes and pretrain a univariate backbone exclusively on series it generates online. We freeze the backbone and train a separate adapter to refine its forecast quantiles using the target history and available covariates. The quantile interface lets the same adapter architecture work with different backbones that produce compatible forecasts.\n TiRex-2,"
+  },
+  {
+   "title": "VOLT: A Foundation Model for Universal Time-Series Forecasting of Power Systems - License: arXiv",
+   "url": "https://arxiv.org/html/2612.10678v1",
+   "date": "2026-12-06T16:00:00+00:00",
+   "snippet": " these models are usually trained and evaluated on a specific type of dataset with fixed input features,\nBy pre-training on large-scale and heterogeneous time-series datasets, these models can learn transferable temporal representations and general forecasting knowledge. It has been shown that joint training on heterogeneous, multi-domain time series improves transferability and forecasting performance compared with single-domain or task-specific training [20].\nOn the other hand, general-purpose time-series foundation models are not specifically designed for power-system forecasting.\n PV generation,...For instance,"
+  },
+  {
+   "title": "Cost-Aware Benchmarking of Local, Global, and Foundation Models for Time Series Forecasting - The rightmost column is the range over which each rule was observed and is part of the rule: a practitioner outside it is extrap...",
+   "url": "https://arxiv.org/html/2612.08361v1",
+   "date": "2026-12-03T16:00:00+00:00",
+   "snippet": "Here the standing reverses: AutoARIMA is in the leading group and TFT is not (0.617 against 0.659 median MASE at four weeks),\nSeventeen models,\nTheir compute, however, spans three orders of magnitude: Chronos-2, a pretrained Transformer, is the cheapest model in the roster, and AutoARIMA, a classical method, is the most expensive at 1,491 times its cost. Second, panel size changes cost, not ordering."
+  },
+  {
+   "title": "Spatiotemporal Synchronisation of an Onboard Multisensor System for Railway Perception and Mapping - License: arXiv",
+   "url": "https://arxiv.org/html/2612.12579",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Inertial measurement units (IMUs) support motion estimation, while global navigation satellite system (GNSS) receivers provide absolute positioning and a common time reference. Fusing these heterogeneous measurements requires consistent temporal association and representation in compatible coordinate frames. During train motion,\nA GNSS-based multisensor alignment framework. The proposed onboard framework combines GNSS-referenced PTP clock synchronisation, timestamp-based data association, and sensor-coordinate registration for railway perception and mapping.\n## III Onboard System Overview"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream planning and control.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy.\n road links,\nTo explicitly impose this structure,"
+  },
+  {
+   "title": "Spatiotemporal Synchronisation of an Onboard Multisensor System for Railway Perception and Mapping - VIII Conclusion",
+   "url": "https://arxiv.org/html/2612.12579",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "This paper presented a GNSS-referenced framework for spatiotemporal alignment and calibration of an onboard railway multisensor system. PTP clock synchronisation and timestamp-based data association support temporal alignment, while camera calibration, dual-LiDAR registration, and rail-based extrinsic initialisation establish the spatial relationships between sensors. LightCalibNet, with approximately 1.65 million parameters, refines LiDAR–camera extrinsics through multiscale cross-modal matching and confidence-weighted geometric optimisation.\n respectively,"
+  },
+  {
+   "title": "AgriLiRa4D: A Multi-Sensor UAV Dataset for Robust SLAM in Challenging Agricultural Fields - Note: https://github",
+   "url": "https://arxiv.org/html/2512.01753v3",
+   "date": "2026-11-28T16:00:00+00:00",
+   "snippet": "a multi-sensor aerial robots slam dataset for lidar-visual-inertial-gnss fusion. The International Journal of Robotics Research 43 (8), pp.\nan open-source slam system for monocular, stereo, and rgb-d cameras.\n270–280.\n- Zuo et al. (2019) X. Zuo, P. Geneva, W. Lee, Y. Liu, and G. Huang Lic-fusion: lidar-inertial-camera odometry."
+  },
+  {
+   "title": "Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data - In 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 4628–4638, 2025.",
+   "url": "https://arxiv.org/html/2612.14077",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "SuperLoc: The key to robust LiDAR-inertial localization lies in predicting alignment risks. In 2025 IEEE International Conference on Robotics and Automation (ICRA), pages 14080–14086. IEEE, 2025.\n### A.1 Sensors\n#### Lidar\nSince the turret lidars common in robotics cover only a narrow vertical band,...This coverage also constrains vertical motion, where turret lidars drift vertically in SLAM [43, 90].\n#### Targets"
+  },
+  {
+   "title": "SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions - License: arXiv",
+   "url": "https://arxiv.org/html/2612.12251",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " and the VLM together (Fig. SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functionsc).\nx˙(Tj+t)=F(x(Tj+t),aj(tk),w),t∈[tk,tk+1).\\dot{x}(T_{j}+t)=F\\big(x(T_{j}+t),a_{j}(t_{k}),w\\big),\\quad t\\in[t_{k},t_{k+1}). | (9) "
+  },
+  {
+   "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.10470v2",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model. Its success rate increases from 15.8 % to 45.4 % as the number of generated assets per task grows from 10 to 100.\nSpecifically, MimicGen [40] leverages the program-defined joints and task regions to adapt human demonstrations to generated objects for VLA fine-tuning (Sec. 3.5).\n articulation flow [6],"
+  },
+  {
+   "title": "RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models - License: CC BY-NC-SA 4.0",
+   "url": "https://arxiv.org/html/2611.30145v2",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "Joint training lets one VLA both reason and act;\nIn such long-horizon, history-dependent robotic manipulation [7, 6], the next action depends on task information that the current image does not reveal.\nthe trace records the swap and red’s new location, and once the button is pressed, the VLM reasons that the next subgoal is to lift the cup now hiding red. Each update thus reasons out what past information implies now, before the robot acts.\n and reward.\n |"
+  },
+  {
+   "title": "GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models - LIBERO.",
+   "url": "https://arxiv.org/html/2612.14078",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "The policy receives images from a fixed side camera and a wrist-mounted camera, both at, together with the seven joint positions and gripper width. It outputs seven joint-position targets and a gripper command at 15 Hz. We collect 50 teleoperated demonstrations per task at the same rate, giving 150 episodes in total and approximately two hours of data. Episodes last about 30–40 s for Sponge and about one minute for each of the other tasks.\n including both memories,"
+  },
+  {
+   "title": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations - License: arXiv",
+   "url": "https://arxiv.org/html/2612.09076",
+   "date": "2026-12-04T16:00:00+00:00",
+   "snippet": "Moreover,\nAlthough effective in structured environments,\n Vision-Language-Action (VLA) models have provided a new technical paradigm for developing general-purpose robotic policies with task generalization capabilities by jointly modeling visual observations,\nThe progress execution expert integrates the current visual-semantic information with the recent history of robot states to estimate subtask progress and completion status. Based on the estimated execution state, the execution state machine determines whether to continue execution, retry the current subtask, or switch to the next subtask.\nHH"
+  },
+  {
+   "title": "Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers - Objective metrics thus detect a real but substantially smaller effect than LLM judges report.4.84.8",
+   "url": "https://arxiv.org/html/2612.10488v1",
+   "date": "2026-12-06T16:00:00+00:00",
+   "snippet": "Exact magnitudes are setting-specific,\nRegenerating teacher outputs for student training is standard in LLM distillation pipelines, surveyed in [10]. Objective anchors for instruction following and knowledge are provided by IFEval [12] and C-Eval [3].\n## 9 Data and code availability\nLoRA adapters for all eight cells, the 249,200 main-grid judge records, 4,000 base-model anchor records, 11,972 format-normalized records,... feature table,"
+  },
+  {
+   "title": "Not All Code Is Equal: A Data-Centric Study of Code Complexity and LLM Reasoning - Natural language baseline.",
+   "url": "https://arxiv.org/html/2601.21894v2",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "All models are fine-tuned for two epochs over each dataset split using LoRA (Hu et al., 2021) with a learning rate of,... which has been shown to perform well in low-data settings and preserve base model capabilities during adaptation (Biderman et al., 2024; Zhang et al., 2024a). This makes it well-suited for our controlled data-centric comparison, as it reduces confounding factors such as catastrophic forgetting while maintaining a controlled training setup.\nMore broadly,"
+  },
+  {
+   "title": "CS-LoRA: Gradient-Guided Channel Aggregation and Sparse Output Mapping for Low-Rank Adaptation - 5 Conclusion",
+   "url": "https://arxiv.org/html/2612.16596",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "We presented CS-LoRA, a two-sided structured low-rank adaptation framework that pairs gradient-guided overlapping input-channel aggregation with importance-based selective output mapping. By explicitly exploiting task-induced input correlations and non-uniform output importance, CS-LoRA removes structural redundancy in dense adapters while preserving exact weight merging for zero-latency inference. Across language understanding, vision,... our results demonstrate that organizing how low-rank updates are structured,... provides an effective and generalizable path toward compact foundation-model adaptation.\n## Data availability"
+  },
+  {
+   "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data - License: arXiv",
+   "url": "https://arxiv.org/html/2612.17229",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "Unfortunately, paired datasets are difficult to scale. Their data pipelines require careful design, specialized heuristics, and even manual labor. In particular, it is difficult to acquire real-world image twins of the same scene under different conditions, so data collection mostly relies on synthetic data or on previous editing models, inheriting the limitations of each. Moreover, since each pipeline is tailored to its specific condition, this work must be repeated for every new modality.\nSpecifically,\nFor relighting,...However,...Beyond data curation,"
+  },
+  {
+   "title": "1WearAct edits an incoming video stream to wear a target garment and responds to the user’s actions on it. (a, b) The user mimes opening a jacket or lifting a hood that does not exist in the source, and the generated garment responds. (c) Garment appearance and identity remain stable over a stream of nearly three minutes. - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13700",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "### 3.2 Training Data\n person detection,\n##### Reverse-editing supervision.\nOur LoRA-adapted MiniMax H3 then replaces the garment in the target video to synthesize the source. Separately, visual-feature matching against the selected frontal frame retrieves a reference image of the original target garment. The synthesized source video, target garment reference, and original real video form a training triplet. VLM-based filtering followed by human review removes invalid examples.\nThe obstacle is the imbalance noted above:"
+  }
+ ]
+}

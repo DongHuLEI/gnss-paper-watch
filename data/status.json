@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-11T13:11:06Z",
- "checked_date": "2026-12-11",
+ "checked_at": "2026-12-12T13:17:09Z",
+ "checked_date": "2026-12-12",
  "retrieval_status": "ok",
- "retrieved_at": "2026-12-11T13:11:06Z",
+ "retrieved_at": "2026-12-12T13:17:09Z",
  "queries": [
   {
    "domain": "gnss",
    "status": "ok",
-   "returned": 8,
+   "returned": 6,
    "accepted": 0
   },
   {
@@ -20,57 +20,82 @@
    "domain": "ml",
    "status": "ok",
    "returned": 60,
-   "accepted": 21
+   "accepted": 19
   },
   {
    "domain": "perception",
    "status": "ok",
-   "returned": 38,
-   "accepted": 11
+   "returned": 35,
+   "accepted": 9
   },
   {
    "domain": "embodied",
    "status": "ok",
    "returned": 60,
-   "accepted": 44
+   "accepted": 42
   },
   {
    "domain": "training",
    "status": "ok",
    "returned": 60,
-   "accepted": 35
+   "accepted": 33
   }
  ],
- "candidate_count": 106,
- "issue_date": "2026-12-11",
+ "candidate_count": 98,
+ "issue_date": "2026-12-12",
  "issue_papers": 8,
  "ai_summaries": 0,
  "full_readings": 0,
  "ai": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "model": "deepseek-flash",
   "requests": {
-   "chat": 1,
+   "chat": 4,
    "search": 6,
    "fetch": 0
   },
   "successes": {
-   "chat": 1,
+   "chat": 2,
    "search": 6,
    "fetch": 0
   },
-  "input_tokens": 11311,
-  "output_tokens": 7108,
-  "accounted_tokens": 18419,
+  "input_tokens": 17750,
+  "output_tokens": 10706,
+  "accounted_tokens": 28456,
   "uncertain_reserved_tokens": 0,
   "errors": [
    {
+    "kind": "chat",
+    "code": "http_400",
+    "at": "2026-12-12T13:14:16Z"
+   },
+   {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-11T13:09:23Z"
+    "at": "2026-12-12T13:14:16Z"
+   },
+   {
+    "kind": "chat",
+    "code": "http_400",
+    "at": "2026-12-12T13:14:41Z"
+   },
+   {
+    "kind": "full_reading",
+    "code": "invalid_or_ungrounded_reading",
+    "at": "2026-12-12T13:14:41Z"
+   },
+   {
+    "kind": "full_reading",
+    "code": "invalid_or_ungrounded_reading",
+    "at": "2026-12-12T13:15:20Z"
+   },
+   {
+    "kind": "full_reading",
+    "code": "invalid_or_ungrounded_reading",
+    "at": "2026-12-12T13:16:38Z"
    }
   ],
-  "updated": "2026-12-11T13:09:23Z",
+  "updated": "2026-12-12T13:16:38Z",
   "state": "ready",
   "limits": {
    "daily_paper_limit": 10,
@@ -85,12 +110,13 @@
   "skill_sha256": "fa7c747c016058d5f0d7af532759ea948405941a99066007468520a452e6ea3f",
   "states": {
    "complete": 51,
-   "daily_token_limit": 111,
-   "source_unavailable": 26,
+   "daily_token_limit": 116,
+   "source_unavailable": 28,
+   "invalid_or_ungrounded_reading": 1,
    "full_text_exceeds_configured_limit": 1,
    "original_figures_unavailable": 1
   },
-  "pending": 139
+  "pending": 147
  },
  "result": "updated"
 }
