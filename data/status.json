@@ -1,35 +1,35 @@
 {
- "checked_at": "2026-12-13T11:27:32Z",
- "checked_date": "2026-12-13",
+ "checked_at": "2026-12-14T12:07:51Z",
+ "checked_date": "2026-12-14",
  "retrieval_status": "partial",
- "retrieved_at": "2026-12-13T11:27:32Z",
+ "retrieved_at": "2026-12-14T12:07:51Z",
  "queries": [
   {
    "domain": "gnss",
+   "status": "ok",
+   "returned": 6,
+   "accepted": 0
+  },
+  {
+   "domain": "iono",
    "status": "failed",
    "returned": 0,
    "accepted": 0,
    "error": "HTTPError: HTTP Error 429: Unknown Error"
-  },
-  {
-   "domain": "iono",
-   "status": "ok",
-   "returned": 5,
-   "accepted": 0
   },
   {
    "domain": "ml",
    "status": "failed",
    "returned": 0,
    "accepted": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
   },
   {
    "domain": "perception",
    "status": "failed",
    "returned": 0,
    "accepted": 0,
-   "error": "HTTPError: HTTP Error 429: Unknown Error"
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "domain": "embodied",
@@ -52,10 +52,10 @@
  "ai_summaries": 0,
  "full_readings": 0,
  "ai": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "model": "deepseek-flash",
   "requests": {
-   "chat": 4,
+   "chat": 3,
    "search": 6,
    "fetch": 0
   },
@@ -64,43 +64,33 @@
    "search": 6,
    "fetch": 0
   },
-  "input_tokens": 17750,
-  "output_tokens": 10595,
-  "accounted_tokens": 28345,
+  "input_tokens": 19966,
+  "output_tokens": 9957,
+  "accounted_tokens": 29923,
   "uncertain_reserved_tokens": 0,
   "errors": [
    {
     "kind": "chat",
     "code": "http_400",
-    "at": "2026-12-13T11:24:38Z"
+    "at": "2026-12-14T12:05:16Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-13T11:24:38Z"
-   },
-   {
-    "kind": "chat",
-    "code": "http_400",
-    "at": "2026-12-13T11:25:02Z"
+    "at": "2026-12-14T12:05:16Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-13T11:25:02Z"
+    "at": "2026-12-14T12:05:47Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-13T11:25:42Z"
-   },
-   {
-    "kind": "full_reading",
-    "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-13T11:26:59Z"
+    "at": "2026-12-14T12:07:13Z"
    }
   ],
-  "updated": "2026-12-13T11:26:59Z",
+  "updated": "2026-12-14T12:07:13Z",
   "state": "ready",
   "limits": {
    "daily_paper_limit": 10,
