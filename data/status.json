@@ -1,58 +1,53 @@
 {
- "checked_at": "2026-12-14T12:07:51Z",
- "checked_date": "2026-12-14",
- "retrieval_status": "partial",
- "retrieved_at": "2026-12-14T12:07:51Z",
+ "checked_at": "2026-12-15T17:52:40Z",
+ "checked_date": "2026-12-16",
+ "retrieval_status": "ok",
+ "retrieved_at": "2026-12-15T17:52:40Z",
  "queries": [
   {
    "domain": "gnss",
    "status": "ok",
-   "returned": 6,
-   "accepted": 0
+   "returned": 7,
+   "accepted": 1
   },
   {
    "domain": "iono",
-   "status": "failed",
-   "returned": 0,
-   "accepted": 0,
-   "error": "HTTPError: HTTP Error 429: Unknown Error"
+   "status": "ok",
+   "returned": 3,
+   "accepted": 0
   },
   {
    "domain": "ml",
-   "status": "failed",
-   "returned": 0,
-   "accepted": 0,
-   "error": "HTTPError: HTTP Error 429: Unknown Error"
+   "status": "ok",
+   "returned": 60,
+   "accepted": 27
   },
   {
    "domain": "perception",
-   "status": "failed",
-   "returned": 0,
-   "accepted": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "status": "ok",
+   "returned": 29,
+   "accepted": 10
   },
   {
    "domain": "embodied",
-   "status": "failed",
-   "returned": 0,
-   "accepted": 0,
-   "error": "HTTPError: HTTP Error 429: Unknown Error"
+   "status": "ok",
+   "returned": 60,
+   "accepted": 47
   },
   {
    "domain": "training",
-   "status": "failed",
-   "returned": 0,
-   "accepted": 0,
-   "error": "HTTPError: HTTP Error 429: Unknown Error"
+   "status": "ok",
+   "returned": 60,
+   "accepted": 34
   }
  ],
- "candidate_count": 0,
- "issue_date": "2026-12-12",
- "issue_papers": 0,
+ "candidate_count": 111,
+ "issue_date": "2026-12-16",
+ "issue_papers": 8,
  "ai_summaries": 0,
  "full_readings": 0,
  "ai": {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "model": "deepseek-flash",
   "requests": {
    "chat": 3,
@@ -60,37 +55,42 @@
    "fetch": 0
   },
   "successes": {
-   "chat": 2,
+   "chat": 1,
    "search": 6,
    "fetch": 0
   },
-  "input_tokens": 19966,
-  "output_tokens": 9957,
-  "accounted_tokens": 29923,
+  "input_tokens": 11893,
+  "output_tokens": 11310,
+  "accounted_tokens": 23203,
   "uncertain_reserved_tokens": 0,
   "errors": [
    {
     "kind": "chat",
     "code": "http_400",
-    "at": "2026-12-14T12:05:16Z"
+    "at": "2026-12-15T17:49:13Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-14T12:05:16Z"
+    "at": "2026-12-15T17:49:13Z"
+   },
+   {
+    "kind": "chat",
+    "code": "http_400",
+    "at": "2026-12-15T17:49:27Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-14T12:05:47Z"
+    "at": "2026-12-15T17:49:27Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2026-12-14T12:07:13Z"
+    "at": "2026-12-15T17:50:50Z"
    }
   ],
-  "updated": "2026-12-14T12:07:13Z",
+  "updated": "2026-12-15T17:50:50Z",
   "state": "ready",
   "limits": {
    "daily_paper_limit": 10,
@@ -99,19 +99,19 @@
    "daily_fetch_limit": 6
   }
  },
- "supplement_status": "metadata_verification_failed_HTTPError",
+ "supplement_status": "ok",
  "full_reading": {
   "skill": "paper-deep-reading",
   "skill_sha256": "fa7c747c016058d5f0d7af532759ea948405941a99066007468520a452e6ea3f",
   "states": {
    "complete": 51,
-   "daily_token_limit": 116,
-   "source_unavailable": 28,
-   "invalid_or_ungrounded_reading": 1,
+   "daily_token_limit": 123,
+   "source_unavailable": 29,
    "full_text_exceeds_configured_limit": 1,
-   "original_figures_unavailable": 1
+   "original_figures_unavailable": 1,
+   "invalid_or_ungrounded_reading": 1
   },
-  "pending": 147
+  "pending": 155
  },
- "result": "no_new_papers"
+ "result": "updated"
 }

@@ -1,0 +1,640 @@
+{
+ "edition": {
+  "date": "2026-12-16",
+  "number": 32,
+  "title": "2026-12-16 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability t…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "Lightweight Receiver Screening for Power-Based GNSS RFI Localization With Low-Cost Receiver Networks"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Agentic Continual Pre-training for Data Science Agents"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-15T17:52:40Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.21183",
+   "slug": "arxiv-2612.21183",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics",
+    "edge"
+   ],
+   "date": "2026-12-13",
+   "updated": "2026-12-13",
+   "score": 97,
+   "domain_scores": {
+    "ml": 97
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints",
+   "title_en": "Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints",
+   "authors": [
+    "Mohammad Abdul Baseer",
+    "James Mandy",
+    "Prashant Kumar",
+    "Erick Giovani Sperandio Nascimento"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "tags": [
+    "deep learning",
+    "neural network",
+    "transformer",
+    "forecasting",
+    "prediction"
+   ],
+   "one_liner": "Accurately forecasting wind power remains challenging, particularly for models that do not incorporate physical constraints. This study introduces a Physics-Informed Transformer N…",
+   "one_liner_en": "Accurately forecasting wind power remains challenging, particularly for models that do not incorporate physical constraints. This study introduces a Physics-Informed Transformer N…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurately forecasting wind power remains challenging, particularly for models that do not incorporate physical constraints. This study introduces a Physics-Informed Transformer Neural Network for Wind (PIT-Wind) that embeds the fundamental wind power equation into a Deep Learning (DL) framework through a data-driven power coefficient (Cp) in the loss function. Physical consistency is evaluated using the ideal gas relationship between pressure and temperature to assess whether predicted power, wind speed and air density align with expected physical behaviour. To assess generalisability, the model is trained on one turbine and tested on an independent turbine. PIT-Wind outperforms a standard Transformer, achieving an average Mean Absolute Error (MAE) of 283.396, Mean Square Error (MSE) of 159435, Root Mean Square Error (RMSE) of 395.482, Pearson R of 0.718, Fac2 of 0.530 and R-squared (R2) of 0.472 across a 6-hour prediction horizon. Statistical tests (Kruskal-Wallis, p = 7.182e-17; Wilcoxon, p-value below 0.001) confirm significant performance differences. Interpretability analysis using SHapley Additive exPlanations (SHAP) identifies wind speed, rotor speed and ambient temperature as the dominant predictors, consistent with physical principles. The Shapiro-Wilk test indicates non-normal residual distributions for both models, highlighting the complexity of multi-step forecasting. Computational efficiency and uncertainty quantification using 95% confidence and prediction intervals (CIs and PIs) further support model trustworthiness and robustness. The proposed PIT-Wind delivers more accurate, interpretable and physically consistent wind power forecasts for reliable grid integration.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.21183",
+    "pdf": "https://arxiv.org/pdf/2612.21183"
+   },
+   "retrieved_at": "2026-12-15T17:48:11Z"
+  },
+  {
+   "id": "2612.19534",
+   "slug": "arxiv-2612.19534",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-12",
+   "updated": "2026-12-12",
+   "score": 68,
+   "domain_scores": {
+    "perception": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Lightweight Receiver Screening for Power-Based GNSS RFI Localization With Low-Cost Receiver Networks",
+   "title_en": "Lightweight Receiver Screening for Power-Based GNSS RFI Localization With Low-Cost Receiver Networks",
+   "authors": [
+    "Halim Lee",
+    "Argyris Kriezis",
+    "Yu-Hsuan Chen",
+    "Dongchan Min",
+    "Juan Blanch",
+    "Sherman Lo",
+    "Todd Walter"
+   ],
+   "cats": [
+    "eess.SP"
+   ],
+   "tags": [
+    "interference",
+    "jamming",
+    "spoofing",
+    "localization"
+   ],
+   "one_liner": "Global navigation satellite system (GNSS) radio-frequency interference (RFI), including jamming and spoofing, has become an increasing threat, creating a need for reliable situati…",
+   "one_liner_en": "Global navigation satellite system (GNSS) radio-frequency interference (RFI), including jamming and spoofing, has become an increasing threat, creating a need for reliable situati…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Global navigation satellite system (GNSS) radio-frequency interference (RFI), including jamming and spoofing, has become an increasing threat, creating a need for reliable situational awareness. Power-based localization with low-cost GNSS receivers offers a scalable monitoring approach, but receiver-dependent power biases can significantly degrade localization accuracy. This letter proposes a lightweight pre-localization receiver screening method for power-based GNSS RFI localization in standoff monitoring scenarios where a conservative lower bound on the RFI source-to-network distance is available. Using this distance bound, we derive geometry-induced differential received signal strength bounds and propagate them to receiver-level thresholds through a sparse receiver graph. Receivers whose relative power deviations exceed these thresholds are excluded before localization. Experiments with real Jammertest 2025 GNSS RFI measurements demonstrate improved 3-D localization accuracy over the considered baselines in the evaluated scenarios. The screening step incurs negligible computational overhead, providing a pre-localization front end for GNSS RFI monitoring deployments with a known standoff-distance constraint.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.19534",
+    "pdf": "https://arxiv.org/pdf/2612.19534"
+   },
+   "retrieved_at": "2026-12-15T17:48:11Z"
+  },
+  {
+   "id": "2612.22290",
+   "slug": "arxiv-2612.22290",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-14",
+   "updated": "2026-12-14",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation",
+   "title_en": "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation",
+   "authors": [
+    "Wentao Huang",
+    "Jie Liu",
+    "Joaquin Vanschoren"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "manipulation"
+   ],
+   "one_liner": "Vision-language-action (VLA) models have shown great promise for embodied AI, yet repeatedly processing hundreds of visual tokens during robot execution incurs substantial computa…",
+   "one_liner_en": "Vision-language-action (VLA) models have shown great promise for embodied AI, yet repeatedly processing hundreds of visual tokens during robot execution incurs substantial computa…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action (VLA) models have shown great promise for embodied AI, yet repeatedly processing hundreds of visual tokens during robot execution incurs substantial computational overhead. Existing pruning methods reduce this cost by retaining task-relevant visual tokens and discarding irrelevant ones. However, the retention priority of task-relevant evidence changes with execution progress, particularly in long-horizon manipulation involving multiple subtasks. To address this issue, we introduce ProgPrune, a training-free method that adapts visual-token pruning to execution progress. Specifically, ProgPrune first parses instructions into ordered subtasks and uses execution feedback to track the active subtask and its execution phase. Guided by this progress, ProgPrune dynamically prioritizes visual tokens relevant to the active subtask over those associated with completed or future subtasks. This allows task-relevant but currently unnecessary tokens to be pruned, while full-instruction guidance preserves global context. As decoder representations evolve, we introduce Fresh-QK to recompute progress-aware token relevance at successive pruning layers. This keeps later pruning decisions from relying on outdated relevance estimates, without additional forward passes. Experiments on LIBERO, SimplerEnv, and CALVIN across multiple VLA architectures show consistent 1.20--1.44$\\times$ speedups improvement with competitive task success rate. Notably, ProgPrune achieves particularly strong efficiency on long-horizon tasks (e.g., LIBERO-Long and CALVIN), demonstrating its effectiveness of progress modeling in visual token pruning.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.22290",
+    "pdf": "https://arxiv.org/pdf/2612.22290"
+   },
+   "retrieved_at": "2026-12-15T17:48:11Z"
+  },
+  {
+   "id": "2612.20062",
+   "slug": "arxiv-2612.20062",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-12",
+   "updated": "2026-12-12",
+   "score": 90,
+   "domain_scores": {
+    "training": 90
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Agentic Continual Pre-training for Data Science Agents",
+   "title_en": "Agentic Continual Pre-training for Data Science Agents",
+   "authors": [
+    "Bingnan Xiao",
+    "Shupeng Kang",
+    "Mingjun Ma",
+    "Keke Han",
+    "Jun Xu",
+    "Huan Rao",
+    "Dong Peng",
+    "Liang Chen"
+   ],
+   "cats": [
+    "cs.AI",
+    "cs.CL"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "pre-training",
+    "reinforcement learning"
+   ],
+   "one_liner": "Large language models (LLMs) are increasingly used as data-science agents that perform tasks by analyzing complex datasets. Data-science agents connect analysis procedures to the…",
+   "one_liner_en": "Large language models (LLMs) are increasingly used as data-science agents that perform tasks by analyzing complex datasets. Data-science agents connect analysis procedures to the…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Large language models (LLMs) are increasingly used as data-science agents that perform tasks by analyzing complex datasets. Data-science agents connect analysis procedures to the meaning and structure of the data and revise their analyses in response to execution feedback, and are typically developed through supervised fine-tuning (SFT) and reinforcement learning (RL). In this paper, we introduce Agentic Continual Pre-training (Agentic CPT) to train models on data analysis tasks before post-training. We first generate capability cards from analysis code and its input data, and run selected questions from the cards on the same data to collect tool-interaction trajectories. We apply Agentic CPT to Qwen3.5-4B and Qwen3.5-9B. Evaluation on DABStep and CoDA-Bench shows effective improvements over the corresponding models trained without CPT, indicating that data-science agents significantly benefit from learning analysis knowledge and tool interaction through Agentic CPT.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.20062",
+    "pdf": "https://arxiv.org/pdf/2612.20062"
+   },
+   "retrieved_at": "2026-12-15T17:48:11Z"
+  },
+  {
+   "id": "2612.17647",
+   "slug": "arxiv-2612.17647",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "score": 76,
+   "domain_scores": {
+    "ml": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation",
+   "title_en": "SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation",
+   "authors": [
+    "Zhiqi Qi",
+    "Xuan Di"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "graph neural",
+    "prediction",
+    "physics-informed",
+    "spatiotemporal"
+   ],
+   "one_liner": "Understanding how traffic congestion propagates across road networks is crucial for urban traffic operation and management. This paper proposes SIS-NODE, a physics-informed graph…",
+   "one_liner_en": "Understanding how traffic congestion propagates across road networks is crucial for urban traffic operation and management. This paper proposes SIS-NODE, a physics-informed graph…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Understanding how traffic congestion propagates across road networks is crucial for urban traffic operation and management. This paper proposes SIS-NODE, a physics-informed graph neural ordinary differential equation (ODE) framework for spatiotemporal traffic propagation guided by SISneT. First, we adapt the networked Susceptible-Infected-Susceptible (SIS) model to traffic (SISneT), a road-segment level ordinary differential equation (ODE) system. Next, a graph neural ODE learns the macroscopic density dynamics from observed trajectories under the guidance of SISneT through physics-informed losses from link-level flow conservation. Experiments using real world data from a highway stretch (NGSIM US-101) and an urban street grid (pNEUMA, Athens) demonstrate that SIS-NODE outperforms physical traffic models and physics-informed neural ODE baselines across short- and long-term traffic prediction tasks.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.17647",
+    "pdf": "https://arxiv.org/pdf/2612.17647"
+   },
+   "retrieved_at": "2026-12-15T17:48:11Z"
+  },
+  {
+   "id": "2612.20116",
+   "slug": "arxiv-2612.20116",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-12",
+   "updated": "2026-12-12",
+   "score": 62,
+   "domain_scores": {
+    "perception": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments",
+   "title_en": "Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments",
+   "authors": [
+    "Yunfei Wan",
+    "Jianheng Liu",
+    "Chunran Zheng",
+    "Jiarong Lin",
+    "Fu Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "lidar",
+    "real-time"
+   ],
+   "one_liner": "In this paper, we propose Cone-LIO, a LiDAR-Inertial Odometry (LIO) that is robust in dynamic urban environments, where conventional systems based on the static-environment assump…",
+   "one_liner_en": "In this paper, we propose Cone-LIO, a LiDAR-Inertial Odometry (LIO) that is robust in dynamic urban environments, where conventional systems based on the static-environment assump…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "In this paper, we propose Cone-LIO, a LiDAR-Inertial Odometry (LIO) that is robust in dynamic urban environments, where conventional systems based on the static-environment assumption often fail. We detect and remove dynamic points before pose estimation to stabilize the system. A point is dynamic if it lies in a voxel previously observed as free, and a voxel's \"free\" status is determined by emitted LiDAR beams: if a LiDAR beam penetrates a voxel, we regard the voxel as free. We exploit the physical properties of LiDAR beams (e.g., divergence angle), casting LiDAR beam cones (i.e., Cone Casting) to identify more free voxels than Ray Casting, thus detecting and deleting more dynamic points, enabling more robust pose estimation. To run Cone Casting in real-time, we propose a novel Splatting-Casting-Splatting method. It first splats LiDAR elliptical hits to a virtual image plane to obtain cone footprints, then casts rays into the map, marks traversed coarse voxels and finally splats fine voxels in the coarse voxels to the same virtual image plane. Voxels that project inside the cone footprints and lie in front of the hit are regarded as free in the current LiDAR scan. We further propose Cone Inflation (i.e., inflating the LiDAR hit region) to protect static points from being falsely removed as dynamic, by exploiting information from the cone's geometry and the Voxel Map. Extensive experiments on three urban datasets with four LiDAR types show that Cone-LIO is among the most accurate of the compared LIO methods while running in real time. The code will be open-sourced at https://github.com/hku-mars/Cone-LIO.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.20116",
+    "pdf": "https://arxiv.org/pdf/2612.20116"
+   },
+   "retrieved_at": "2026-12-15T17:48:11Z"
+  },
+  {
+   "id": "2612.21930",
+   "slug": "arxiv-2612.21930",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "sim2real",
+    "multimodal"
+   ],
+   "date": "2026-12-14",
+   "updated": "2026-12-14",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
+   "title_en": "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
+   "authors": [
+    "InSpatio Team",
+    "Bo Xu",
+    "Buqing Nie",
+    "Chupeng Liu",
+    "Guofeng Zhang",
+    "Haomin Liu",
+    "Haoyang Li",
+    "Haoyu Ji",
+    "Heng Zhang",
+    "Jialin Liu",
+    "Miaoyue Wang",
+    "Nan Wang",
+    "Qianfan Shen",
+    "Shuang Chen",
+    "Weijian Xie",
+    "Yantong Hao",
+    "Yicheng Zhu",
+    "Yifu Wang",
+    "Yinchen Tian",
+    "Yuhang Chen",
+    "Zihao Yuan"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "embodied",
+    "sim-to-real",
+    "manipulation"
+   ],
+   "one_liner": "Simulation scales robot manipulation data with compute rather than human labor. Given a task scene and a privileged-state planning expert, demonstrations can be generated in paral…",
+   "one_liner_en": "Simulation scales robot manipulation data with compute rather than human labor. Given a task scene and a privileged-state planning expert, demonstrations can be generated in paral…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Simulation scales robot manipulation data with compute rather than human labor. Given a task scene and a privileged-state planning expert, demonstrations can be generated in parallel without per-trajectory teleoperation. We introduce InSpatio-R2S2R, an open-source real-to-sim-to-real system for developing manipulation policies in simulation and deploying them zero-shot on physical robots. The system automatically estimates arm base poses and camera extrinsics to build calibrated workcell twins, and converts real objects into physics-checked simulation assets from a few photos. It also offers a photo-based alternative for workcell reconstruction. Simulated demonstrations are used to train vision-language-action and world action models, while coding agents write and verify training-free control policies in simulation. We evaluate all three policy paradigms on a real dual-arm robot in tabletop pick-and-place tasks across a range of objects, placements, and lighting conditions. All three paradigms are deployed on the real robot without any real-world demonstrations and generalize to objects excluded from training, highlighting the potential of real-to-sim-to-real as a scalable path to robot manipulation. To support the embodied AI community, we release the system codebase, a simulation evaluation suite, and a library of over 1,000 simulation assets for supermarket products. We generated the entire library with Topos, our proprietary engine, and validated each asset for collision fidelity, drop stability, and grasp hold. A separate coding-agent pipeline enables users to create new assets from photographs. Together, these open tools and assets advance simulation as a scalable paradigm for training the next generation of embodied AI systems.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.21930",
+    "pdf": "https://arxiv.org/pdf/2612.21930"
+   },
+   "retrieved_at": "2026-12-15T17:48:11Z"
+  },
+  {
+   "id": "2612.22025",
+   "slug": "arxiv-2612.22025",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-14",
+   "updated": "2026-12-14",
+   "score": 82,
+   "domain_scores": {
+    "training": 82
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+   "title_en": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+   "authors": [
+    "Nanbeige Lab",
+    ":",
+    "Chen Yang",
+    "Chengrui Huang",
+    "Fufeng Lan",
+    "Hanhui Chen",
+    "Hao Zhou",
+    "Haojia Lin",
+    "Jianyong Xia",
+    "Jiaying Zhu",
+    "Jinlin Niu",
+    "Kai Wang",
+    "Li Wang",
+    "Muxuan Li",
+    "Qibin Jin",
+    "Qiliang Liang",
+    "Ran Le",
+    "Tao Gu",
+    "Tao Zhang",
+    "Tianyu Luo",
+    "Weizheng Gu",
+    "Yang Song",
+    "Yun Xing",
+    "Yuntao Wen",
+    "Zetian Zhang",
+    "Ziyao Xu",
+    "Zongchao Chen",
+    "Zongqiang Li"
+   ],
+   "cats": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "reinforcement learning",
+    "distillation",
+    "data curation"
+   ],
+   "one_liner": "We present Nanbeige4.3-3B, a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters that delivers strong agentic and reasoning capabilities…",
+   "one_liner_en": "We present Nanbeige4.3-3B, a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters that delivers strong agentic and reasoning capabilities…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We present Nanbeige4.3-3B, a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters that delivers strong agentic and reasoning capabilities. Building on Nanbeige4.2-3B, we use Nanbeige4.3-33B as the teacher to strengthen the compact model's ability to handle long-horizon interactions. To bridge the teacher--student capability gap, we introduce On-Policy Distillation (OPD) between supervised fine-tuning (SFT) and reinforcement learning (RL). The objective combines dense token-level supervision on student-generated turns with response-level reward weighting, concentrating distillation on responses where the student has more to learn from the teacher. Our data curation pipeline preserves task diversity while upsampling critical decisions, challenging turns, and student errors, and filtering out turns with unreliable teacher supervision or limited room for improvement. Experiments show that our OPD method delivers substantial standalone gains and supports further improvements through subsequent RL. Across 41 benchmarks spanning coding, tool use, professional office work, deep search, and complex reasoning, Nanbeige4.3-3B outperforms all $\\le$4B baselines by a wide margin and takes the overall lead over larger 9B and 15B models. Its agentic performance is robust across diverse harnesses, leading the compared models in all nine tested benchmark--harness combinations. Even in fast, non-thinking mode, it outperforms similarly sized models with thinking enabled on the evaluated agentic tasks. These results demonstrate strong agentic capabilities at a compact parameter scale, supporting both reasoning-intensive and fast interactive workflows.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.22025",
+    "pdf": "https://arxiv.org/pdf/2612.22025"
+   },
+   "retrieved_at": "2026-12-15T17:48:11Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk - Distance 1σ1\\sigma (DRMS, m)",
+   "url": "https://arxiv.org/html/2612.12714v2",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "Distance | 1σ1\\sigma (DRMS, m) \nRTK (re-walks) | 25.4 | 0.02 | 0.03 \nPPP, converged | 72.9 | 0.14 | 0.14 \nPPP, converging | 116.4 | 0.32 | 0.33 \nUncorrected (standalone) | 211.7 | 1.80 | 1.89 "
+  },
+  {
+   "title": "When Does a Learned Residual Help a Physics-Based EKF? A Leak-Free Study on NCLT - gk⋆=v⋆k−venc,k−(v⋆k−1−venc,k)e−Δt/ττ(1−e−Δt/τ),g^{\\star}_{k}=\\frac{v^{\\star}_{k}-v_{\\mathrm{enc},k}-(v^{\\star}_{k-1}-v_{\\mathrm{...",
+   "url": "https://arxiv.org/html/2612.18814",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "The GPS measurements are NCLT’s RTK GPS stream....we keep the fixes of fix mode 3 or better that fall inside a bounding box around the campus, and the filter applies a correction whenever a fix arrives. Errors are measured against NCLT’s ground-truth poses, a SLAM solution over all sessions built with lidar scan matching and the RTK GPS, with odometry interpolating between graph nodes [6];\n#### Headroom\nTrue speed | True heading "
+  },
+  {
+   "title": "Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback - Both follow from an exact invariance of an ideal block, and both can be predicted for a real block from the trajectory and the h...",
+   "url": "https://arxiv.org/html/2612.17566",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "Injected errors confirmed the prediction on real data and independent software: 0.33 cm/ms of map translation in east (93% of the predicted vector with the navigation attitude, 86% with the image orientations) and 0.32 px/ms of principal-point change (96%) over to −50-50ms,... the principal point absorbs the airframe-fixed part even over terrain heights with a standard deviation of 42 m (60 m on F1),\n numerical tests,"
+  },
+  {
+   "title": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.04974v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "Universal zero-shot time series forecasting requires a single shared model to accommodate heterogeneous sampling frequencies, lookback lengths, and forecast horizons across diverse domains.... incurring substantial parameter and computational overhead....Given a forecasting request,\nRecent Time Series Foundation Models (TSFMs) pretrain end-to-end history-to-horizon mappings across diverse corpora,\ncan we delegate local dynamics extrapolation to on-the-fly fitting on visible history, while reserving cross-source pretraining exclusively for historical pattern and reliability matching?"
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - The generator follows three principles:",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "It substantially improves over TS-ICL v1, reducing the aggregate SQL by 9.5%, and remains competitive with recent forecasting foundation models (Figure 6; MASE results in Table 5).\n as illustrated by electricity prices conditioned on load and generation forecasts (Figure 7) and retail sales conditioned on promotions (Figure 8).\nChronos-2 | 0.467 | 0.395 | 0.348 | 0.290 | 0.054 "
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " a time-indexed In-Context Learning encoder–regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression,\nforecasting.\nTo address these limitations, TS-ICL v1 (Le Naour et al., 2026a) proposed an alternative to patch-based TSFMs.\nRather than rotating queries and keys according to integer token indices, rotation angles are computed directly from the timestamps, rescaled to the length of the time grid."
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13597",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Time Series Forecasting\nWe present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another.\nUnder the log-likelihood loss,\nIn a decoder-only forecasting model, causal attention restricts the information available at each position to its own patch and those before it."
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - Forecast horizons span 480 or 600 time steps in the medium-horizon configurations and 720 or 900 in the long-horizon configurati...",
+   "url": "https://arxiv.org/html/2612.13597",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We compare the zero-shot forecasting accuracy of TimeH2O-v1 and its smaller univariate variant, TimeH2O-v1-tiny, on both benchmarks (Table 1). The 5.8-million-parameter model reaches 45.5% skill on fev-bench, compared with 50.8% for the full model with 108.8 million parameters. On GIFT-Eval,\nLoss falls on 24 of those 28 tasks.\n## 7 Conclusion"
+  },
+  {
+   "title": "Drift-Aware Cooperative Localization on SE(3) for MAV Swarms - License: arXiv",
+   "url": "https://arxiv.org/html/2612.21203v1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": " formation keeping, and collision avoidance,\n relative localization for MAV teams spans communication-based ranging [11],... collaborative SLAM [16], and decentralized LiDAR-inertial swarm odometry [17]. These systems estimate time-varying relative poses or entire maps from rich sensing, so system-level comparisons would measure sensing payloads rather than estimation structure. This paper addresses the complementary estimator-level problem of recovering a constant transform between private odometry frames while explicitly estimating the drift that corrupts the exchanged positions,\n\\sim\\!"
+  },
+  {
+   "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing - arXiv:2410.17725 (2024)",
+   "url": "https://arxiv.org/html/2612.19001",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "- Liu et al. (2018) Liu, H., Chen, M., Zhang, G., Bao, H., Bao, Y.: Ice-ba: Incremental, consistent and efficient bundle adjustment for visual-inertial slam.\nRobust tightly-coupled filter-based monocular visual-inertial state estimation and graph-based evaluation for autonomous drone racing. In: 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp.\nAccessed 4 December 2026"
+  },
+  {
+   "title": "PokeVIO: 1-bit Deep Patch-based Fully Differentiable Visual-Inertial Odometry - License: arXiv",
+   "url": "https://arxiv.org/html/2612.12970v2",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "Visual-Inertial Odometry\nBy leveraging complementary visual and inertial sensor information, it provides more accurate and robust trajectory estimates than either visual or inertial odometry alone. Traditional VIO methods [6, 7, 8, 9, 10, 11, 12, 13] are built from hand-crafted modules,...When visual constraints are weak, and the estimate is dominated by inertial measurements, errors that accumulate from integrating biased IMU measurements can contribute to scale drift."
+  },
+  {
+   "title": "PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual–Inertial Odometry - Note: doi: 10.1109/tro.2016.2623335 External Links: Document Cited by: §I, §II-C",
+   "url": "https://arxiv.org/html/2612.20706v1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "In Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), pp.\nNote: doi: 10.48550/arXiv.2409.08769 External Links:\n- [19] R. Buchanan, V. Agrawal, M. Camurri, F. Dellaert, and M. Fallon (2023) Deep IMU bias inference for robust visual–inertial odometry with factor graphs. IEEE Robot.\nRobot."
+  },
+  {
+   "title": "PokeVIO: 1-bit Deep Patch-based Fully Differentiable Visual-Inertial Odometry - {\\top}\\operatorname{diag}(\\mathbf{w}_{e})\\,\\mathbf{r}_{e}(\\mathbf{x}) (12)",
+   "url": "https://arxiv.org/html/2612.12970v2",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "Let ℓ\\ell denote the input images,\nThis equation describes what training with σ\\sigma asks of the representation, and Section IV-C extends it into our training objective. Aggressive binarization can discard correspondence-relevant information along with input redundancy,\nDuring each BA update, the predicted match locations, their confidences, and the preintegrated inertial measurements are held fixed, so and 𝛀vis\\boldsymbol{\\Omega}_{\\mathrm{vis}} in (12) are constant.\n the flow revision,"
+  },
+  {
+   "title": "LAXE: Learning a Unified Latent Action Space across Embodiments - License: arXiv",
+   "url": "https://arxiv.org/html/2612.17745",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "# LAXE: Learning a Unified Latent Action Space across Embodiments\nThe VLM encodes a clip of video frames into a latent action token, and the WAM decodes it into video and actions. Because the decoder already sees the current frame and state, the latent only has to encode what changes: the intended motion.\n#### Robot policy models.\n the actions 𝐬0\\mathbf{s}_{0} in its native action space; human video carries no robot actions.\n| (1) "
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - RoboFlamingo [85] showed that an open VLM with a light policy head could compete on CALVIN [86]",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "Others use far less: SmolVLA trains on 22,900 community episodes [47], and TinyVLA, VLA-Adapter and VLA-0 skip robot pretraining entirely [84, 50, 39].\n | Freeze committed actions, inpaint the rest; no retraining. \n | Nov 2025 | OXE pretraining; LIBERO, Bridge, Fractal FT | Asynchronous flow matching with confidence-based self-correction. "
+  },
+  {
+   "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.22941",
+   "date": "2026-12-13T16:00:00+00:00",
+   "snippet": "much like computer-use agents (CUAs),\nFirst,...While fast at execution, modifying the output head or vocabulary severs multi-turn language interaction and prevents direct LLM-style reinforcement learning.\n fully native paradigm has recently emerged around Robot-Use Agents (RUAs) (Isola, 2026; Tang et al., 2026),\nParadigm / Representative System | Open | Unmodified | Zero Tool | Embodied | Multi-Turn Dial. | 0-CoT Fast | Step "
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - Models in this line output waypoints, train mostly on real robot data and target edge deployment",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "Manipulation VLAs usually output end-effector poses, and navigation VLAs output velocities or waypoints; in both cases a separate controller executes them....Two designs have emerged (Table 7).\nThis mirrors the hierarchical VLAs of Section 3, and NaVILA’s language commands over an RL locomotion policy are a navigation precursor [22]....SONIC [112] scales the controller itself: a motion-tracking foundation model of up to 42M parameters,\n#### Patterns."
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - License: arXiv",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "# Vision-Language-Action Models:\nThe term was introduced with RT-2 [1], which expressed robot actions as text tokens, co-fine-tuned a VLM on robot trajectories and web data, and showed emergent semantic generalisation....In training,... supplemented by human video,\n– Action output: how it turns vision-language features into motor commands, from discrete tokens to diffusion, flow matching and regression, usually as a chunk of future actions. – Intermediate predictions: what it predicts besides actions,"
+  },
+  {
+   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications - We compare it with a CoT-prompted GPT-4o-mini baseline",
+   "url": "https://arxiv.org/html/2612.18082",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "We fine-tune the student using LoRA (rank 64,1% of parameters) implemented with Unsloth [130] in BF16 precision....[131], which aggregates problems from NuminaMATH [132], MATH [129], and DeepScaleR [133]. To reduce data leakage, we remove any training question whose text shares a repeated 10-gram with our test sets, following Shao et al. [134], yielding 25k unique problems.\nHowever,"
+  },
+  {
+   "title": "MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis - Thus, 𝒗¯i\\bar{\\bm{v}}_{i} represents the AdamW-conditioned one-step update direction that would be induced if Ψ(𝒛,𝜽i)\\Psi(\\bm{z}...",
+   "url": "https://arxiv.org/html/2510.00040v3",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "\\frac{\\Psi(\\bm{z};\\bm{\\theta}_{i})}{\\|\\Psi(\\bm{z};\\bm{\\theta}_{i})\\|...\\Psi(\\bm{z}^{\\prime};\\bm{\\theta}_{i})\\|\n\\tilde{\\Psi}(\\bm{z};\\bm{\\theta}_{i})\\|\\|\nInput: Training dataset\nPhase 1: Capability Discovery \nAllocate budget:\n\\ldots,\nAppend the sole remaining capability\nciKc_{i_{K}}."
+  },
+  {
+   "title": "MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis - Target datasets.",
+   "url": "https://arxiv.org/html/2510.00040v3",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "##### Target datasets.\nMMT-Bench is used as a practical general-purpose target set rather than an exhaustive inventory of all possible model capabilities....𝒟target\\mathcal{D}_{\\text{target}} is used only to derive target-side signals, while the curated subset is always sampled from the instruction-tuning pool and contains no target-set examples. We further evaluate on multiple non-target benchmarks to assess cross-benchmark transfer.𝒟target\\mathcal{D}_{\\mathrm{target}}\n##### Dataset roles and separation."
+  },
+  {
+   "title": "Pin Once, Swap Light: Subspace-Aligned Centroid-Residual Training for Efficient Ultra-LoRA Serving - Using these pre-calibrated statistics, the system applies a two-stage filter:μ,σ\\mu,\\sigma",
+   "url": "https://arxiv.org/html/2608.03579v2",
+   "date": "2026-12-13T16:00:00+00:00",
+   "snippet": "If the minimum deviation across all centroids exceeds a predefined threshold (ZN,k=|Nk−μN,k|σN,kZ_{N,k}=\\frac{|N_{k}-\\mu_{N,k}|}{\\sigma_{N,k}}, e.g., minkZN,k>τN\\min_{k}Z_{N,k}>\\tau_{N}, corresponding to approximately 95% coverage under a normal distribution), the dataset is flagged as OOD,\nStage 2: Expert Routing."
+  },
+  {
+   "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo - Considering all 118 comparisons, the average held-out gain is 1.00 percentage point",
+   "url": "https://arxiv.org/html/2612.22933v1",
+   "date": "2026-12-13T16:00:00+00:00",
+   "snippet": "#### 6.4.2 Training Data Selection and Construction\n##### Data selection and supervision construction.\n answer choices,\nZevo explores different combinations of data coverage, supervision construction, sampling composition, and training intensity according to the development objective and previous evaluation results.\nFor supervised fine-tuning, we distinguish rejection-sampling fine-tuning (RFT) using verified responses from the target model and knowledge distillation (KD) using responses from an external teacher. The remaining supervised fine-tuning iterations appear in the SFT column."
+  }
+ ]
+}

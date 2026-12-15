@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-16",
+ "model": "deepseek-flash",
+ "requests": {
+  "chat": 3,
+  "search": 6,
+  "fetch": 0
+ },
+ "successes": {
+  "chat": 1,
+  "search": 6,
+  "fetch": 0
+ },
+ "input_tokens": 11893,
+ "output_tokens": 11310,
+ "accounted_tokens": 23203,
+ "uncertain_reserved_tokens": 0,
+ "errors": [
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2026-12-15T17:49:13Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-15T17:49:13Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2026-12-15T17:49:27Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-15T17:49:27Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-15T17:50:50Z"
+  }
+ ],
+ "updated": "2026-12-15T17:50:50Z"
+}
