@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T17:52:40Z",
+ "checked_at": "2026-12-16T10:42:06Z",
  "checked_date": "2026-12-16",
  "retrieval_status": "ok",
  "retrieved_at": "2026-12-15T17:52:40Z",
@@ -99,19 +99,18 @@
    "daily_fetch_limit": 6
   }
  },
- "supplement_status": "ok",
+ "supplement_status": "not_requested",
  "full_reading": {
   "skill": "paper-deep-reading",
   "skill_sha256": "fa7c747c016058d5f0d7af532759ea948405941a99066007468520a452e6ea3f",
   "states": {
    "complete": 51,
-   "daily_token_limit": 123,
+   "daily_token_limit": 124,
    "source_unavailable": 29,
    "full_text_exceeds_configured_limit": 1,
-   "original_figures_unavailable": 1,
-   "invalid_or_ungrounded_reading": 1
+   "original_figures_unavailable": 1
   },
   "pending": 155
  },
- "result": "updated"
+ "result": "already_checked"
 }
