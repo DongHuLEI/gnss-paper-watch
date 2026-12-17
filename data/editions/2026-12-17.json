@@ -1,0 +1,499 @@
+{
+ "edition": {
+  "date": "2026-12-17",
+  "number": 33,
+  "title": "2026-12-17 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 6 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 6 篇，覆盖 工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing"
+   }
+  ],
+  "stats": [
+   {
+    "value": "6",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "3",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-17T04:11:05Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.26110",
+   "slug": "arxiv-2612.26110",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 62,
+   "domain_scores": {
+    "perception": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
+   "title_en": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
+   "authors": [
+    "Danshu Yan",
+    "Zhiguo Zhao"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "factor graph",
+    "lidar"
+   ],
+   "one_liner": "In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic,…",
+   "one_liner_en": "In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic,…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause significant drift and altitude divergence in existing methods. To address these challenges, we propose AA-LIO, an axis-aware LIO system for dynamic and geometrically degenerate road tunnels. Built upon a bump-image-enhanced voxel map and its intensity extension, AA-LIO employs a lightweight online tunnel detector to activate an axis-aware branch upon entering a tunnel. Specifically, we first estimate a local circular-arc tunnel axis from a single scan using a trajectory-derived slope plane. Each scan is then projected along this curved axis onto a tunnel cross-section to filter dynamic traffic within a single frame. On the resulting static point cloud, geometric residuals are grouped into axial and non-axial subsets relative to the local axis and normalized under total-weight conservation, strengthening sparse static axial constraints. Finally, a 4-DoF gravity-preserving projection is integrated into a tightly-coupled factor graph to prevent degenerate LiDAR observations from perturbing roll and pitch, suppressing long-range altitude drift. We evaluate AA-LIO against nine state-of-the-art methods on 17 real-world road tunnel sequences from GEODE (3 sequences) and HK-MEMS (14 sequences). AA-LIO achieves the highest accuracy on all sequences, with 20.27-70.70 m 3D APE RMSE on GEODE, and 24.28 m mean 2D APE RMSE with 4.35-21.98 m altitude RMSE on HK-MEMS. Ablation and cross-tunnel experiments further validate the effectiveness and generalization of each module, while the full pipeline runs in real time on a CPU alone at 9.25 ms (GEODE) and 17.62 ms (HK-MEMS) per frame. The code is publicly available at https://github.com/yandanshu/AA-LIO.git.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.26110",
+    "pdf": "https://arxiv.org/pdf/2612.26110"
+   },
+   "retrieved_at": "2026-12-17T04:06:57Z"
+  },
+  {
+   "id": "2612.26675",
+   "slug": "arxiv-2612.26675",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 83,
+   "domain_scores": {
+    "embodied": 83,
+    "training": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+   "title_en": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+   "authors": [
+    "Zhonghao Yan",
+    "Hao Chen",
+    "Nuowei Han",
+    "Di Wu",
+    "Xuheng Zhang",
+    "Odin Zhang",
+    "Peng Jia",
+    "Pheng-Ann Heng"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "robot learning",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early conver…",
+   "one_liner_en": "In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early conver…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence. On-policy distillation (OPD) provides dense teacher guidance but does not directly optimize task success and can constrain later improvements. We propose Reinforced On-Policy Distillation (ReOPD), which dynamically shifts priority from teacher guidance to environmental feedback and retains secondary credits only when they favor the same policy update direction as the leading signal. This supports rapid initial learning by the student policy and continued exploration to surpass the teacher. ReOPD supports both parallel discrete and flow-matching continuous action generation, instantiated as ReOPD-OFT and ReOPD-Flow. We further introduce HIL-ReOPD, which incorporates human-corrected trajectory segments alongside autonomous rollouts for efficient real-world robot learning. On LIBERO and RoboTwin 2.0 benchmarks, both instantiations converge rapidly and outperform RL-only training, with the resulting 1B student policies ultimately surpassing their corresponding 4B teachers in task performance. Across four real-world tasks on two robot embodiments, HIL-ReOPD improves task success and generalization over supervised fine-tuning and RL baselines, while the trained student policies achieve a 2.1x inference speedup over their teachers. Project page: https://zzzyzh.github.io/reopd.github.io/",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.26675",
+    "pdf": "https://arxiv.org/pdf/2612.26675"
+   },
+   "retrieved_at": "2026-12-17T04:06:57Z"
+  },
+  {
+   "id": "2612.25016",
+   "slug": "arxiv-2612.25016",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+   "title_en": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+   "authors": [
+    "Yidong Huang",
+    "Subhojyoti Mukherjee",
+    "Krishna Kumar Singh",
+    "Trung Bui",
+    "Branislav Kveton",
+    "Yong Jae Lee",
+    "Mohit Bansal"
+   ],
+   "cats": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "tags": [
+    "fine-tuning",
+    "post-training",
+    "data curation",
+    "evaluation"
+   ],
+   "one_liner": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing…",
+   "one_liner_en": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations. To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal structural consistency. By leveraging spatial masking, monocular depth estimation, and optical flow, IDEdit provides preservation signals that remain reliable under substantial appearance transformations. Moreover, beyond evaluation, we leverage these signals to improve video editing through preservation-guided data curation and reinforcement fine-tuning (RFT), where our 4D preservation score serves as a reward alongside instruction-following feedback. Across roughly 2,000 edited videos, IDEdit achieves the highest preservation failure detection AUROC among automatic metrics (0.835 overall), while showing stronger alignment with human preservation judgments across local and global edits. At the same training budget of 200K video pairs, filtering with IDEdit raises Kiwi-Edit's FiVE-Bench editing accuracy from 42.4% to 58.2% and reduces perceptual error in unedited regions. As an RFT reward, IDEdit nearly halves structure distance relative to base Kiwi-Edit (85.48 to 43.57). Human evaluators also favor the resulting edits for preservation, with a net preference margin of 35.8 percentage points over the base model.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.25016",
+    "pdf": "https://arxiv.org/pdf/2612.25016"
+   },
+   "retrieved_at": "2026-12-17T04:06:57Z"
+  },
+  {
+   "id": "2612.26667",
+   "slug": "arxiv-2612.26667",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 55,
+   "domain_scores": {
+    "perception": 55
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar",
+   "title_en": "SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar",
+   "authors": [
+    "Jan Steckel"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam"
+   ],
+   "one_liner": "Marine X-band radar is installed on virtually every commercial vessel, and it keeps working in fog, rain and at night, which makes it an attractive sensor for navigation when sate…",
+   "one_liner_en": "Marine X-band radar is installed on virtually every commercial vessel, and it keeps working in fog, rain and at night, which makes it an attractive sensor for navigation when sate…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Marine X-band radar is installed on virtually every commercial vessel, and it keeps working in fog, rain and at night, which makes it an attractive sensor for navigation when satellite positioning is jammed, spoofed or simply unavailable. However, existing radar odometry and SLAM methods for ships work on Cartesian radar images at a fixed range setting, and they struggle with the low update rate and the coarse resolution of these radars. In this paper, we introduce SpokeSLAM, a GNSS-denied SLAM system that works directly on the raw polar spokes of a marine X-band radar. It combines a fixed-lag factor-graph smoother with per-spoke motion compensation, dense warping of the raw polar images, yaw estimation from circular correlation of azimuth profiles, and the ship compass with an online estimate of its bias, with circular place recognition and loop closures managed in groups that can be withdrawn. We evaluate the system on nine runs of the REFRACT dataset, covering 241 km and 17.6 hours of coastal and estuary navigation with range settings from 400 m to 27.5 km. With the radar alone, our odometry has a lower drift than the state of the art in marine X-band radar odometry, also in two range-adaptive variants, on seven of the nine runs, and with the ship compass it has a lower drift and ATE than all baselines on all nine runs, as the only method that keeps track on all of them. In addition, the system relocalizes the vessel in the map of another run without any prior position. Half of the start points relocalize within 6.6 km, and no first relocalization is at a wrong place.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.26667",
+    "pdf": "https://arxiv.org/pdf/2612.26667"
+   },
+   "retrieved_at": "2026-12-17T04:06:57Z"
+  },
+  {
+   "id": "2612.25728",
+   "slug": "arxiv-2612.25728",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76,
+    "training": 45
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
+   "title_en": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
+   "authors": [
+    "Litao Liu",
+    "Qi Zhang",
+    "Sixu Lin",
+    "Yunpeng Qing",
+    "Haoran Zhang",
+    "Yifan Han",
+    "Pengfei Yi",
+    "Shaopeng Zhai",
+    "Jingjin Yu"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Conditional variational autoencoder (CVAE) action heads enable single-pass continuous action generation, but have largely been replaced in recent vision-language-action (VLA) syst…",
+   "one_liner_en": "Conditional variational autoencoder (CVAE) action heads enable single-pass continuous action generation, but have largely been replaced in recent vision-language-action (VLA) syst…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Conditional variational autoencoder (CVAE) action heads enable single-pass continuous action generation, but have largely been replaced in recent vision-language-action (VLA) systems by diffusion, flow-matching, or discrete-token heads. ACT-style CVAE heads deploy a fixed, observation-independent latent prior, creating a train-inference mismatch. We propose ADAPT-M, a CVAE action head with an adaptive prior that predicts latent statistics from deployable observations. For a fixed posterior and decoder, the expected posterior-prior Kullback-Leibler (KL) divergence splits into an irreducible conditional-information term and a reducible prior-approximation term, and any adaptive prior family containing the fixed prior attains a KL no larger than it. Changing only the prior, ADAPT-M improves average supervised fine-tuning (SFT) success from 94.8% to 97.5% on LIBERO and from 58.3% to 65.8% on RoboTwin2.0 before any reinforcement learning. Residual refinement over the frozen adaptive-prior policy reaches 98.6% and 79.5% while cutting steps to success by 16.2%, and transfers to a physical dual-arm platform without real-robot fine-tuning. Under a matched budget, the adaptive-prior head also outperforms diffusion, flow-matching, and normalizing-flow heads, positioning adaptive-prior CVAEs as competitive and extensible VLA action heads.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.25728",
+    "pdf": "https://arxiv.org/pdf/2612.25728"
+   },
+   "retrieved_at": "2026-12-17T04:06:57Z"
+  },
+  {
+   "id": "2612.26203",
+   "slug": "arxiv-2612.26203",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
+   "title_en": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
+   "authors": [
+    "Yiming Ren",
+    "Yiran Xu",
+    "Chufan Shi",
+    "Yu Qiao",
+    "Junjie Wang",
+    "Yujiu Yang"
+   ],
+   "cats": [
+    "cs.CV",
+    "cs.CL"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training"
+   ],
+   "one_liner": "The prevailing route to stronger visual reasoning in vision-language models (VLMs) builds costly Chain-of-Thought corpora or curated step-by-step rationales, concentrating progres…",
+   "one_liner_en": "The prevailing route to stronger visual reasoning in vision-language models (VLMs) builds costly Chain-of-Thought corpora or curated step-by-step rationales, concentrating progres…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "The prevailing route to stronger visual reasoning in vision-language models (VLMs) builds costly Chain-of-Thought corpora or curated step-by-step rationales, concentrating progress in well-resourced industry labs. We ask whether the reasoning signal already present in generic visual instruction data can instead be unlocked through a structural change to the post-training interface itself. At fixed data and capacity, standard supervised fine-tuning (SFT) on a generic instruction mixture partially improves reasoning but homogenizes the modality-depth pathways through which reasoning and perception inputs flow. We isolate two coupled patterns. First, visual and textual representations couple at the deepest layer: cross-modal Centered Kernel Alignment (CKA) rises by roughly 12% over the frozen baseline. Second, perception and reasoning inputs are routed through similar late-depth profiles, leaving no mechanism for per-input depth allocation. We propose Modality-Depth Attention (MDA), a lightweight side pathway that adds modality-specific query projections and a sigmoid-gated learnable depth residual. Under a matched protocol on Qwen3-VL-2B, MDA improves the reasoning average over SFT by +3.9 and keeps perception almost intact, at 0.05% extra parameters. Multiple mechanistic probes converge on the same routing account. The gains extend to Qwen3-VL-8B and transfer to LLaVA-OneVision-7B, suggesting that modality-depth routing may be a general lever for unlocking reasoning from generic instruction data without compromising perception.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.26203",
+    "pdf": "https://arxiv.org/pdf/2612.26203"
+   },
+   "retrieved_at": "2026-12-17T04:06:57Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk - Distance 1σ1\\sigma (DRMS, m)",
+   "url": "https://arxiv.org/html/2612.12714v2",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "Distance | 1σ1\\sigma (DRMS, m) \nRTK (re-walks) | 25.4 | 0.02 | 0.03 \nPPP, converged | 72.9 | 0.14 | 0.14 \nPPP, converging | 116.4 | 0.32 | 0.33 \nUncorrected (standalone) | 211.7 | 1.80 | 1.89 "
+  },
+  {
+   "title": "When Does a Learned Residual Help a Physics-Based EKF? A Leak-Free Study on NCLT - gk⋆=v⋆k−venc,k−(v⋆k−1−venc,k)e−Δt/ττ(1−e−Δt/τ),g^{\\star}_{k}=\\frac{v^{\\star}_{k}-v_{\\mathrm{enc},k}-(v^{\\star}_{k-1}-v_{\\mathrm{...",
+   "url": "https://arxiv.org/html/2612.18814",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "The GPS measurements are NCLT’s RTK GPS stream....we keep the fixes of fix mode 3 or better that fall inside a bounding box around the campus, and the filter applies a correction whenever a fix arrives. Errors are measured against NCLT’s ground-truth poses, a SLAM solution over all sessions built with lidar scan matching and the RTK GPS, with odometry interpolating between graph nodes [6];\n#### Headroom\nTrue speed | True heading "
+  },
+  {
+   "title": "Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback - Both follow from an exact invariance of an ideal block, and both can be predicted for a real block from the trajectory and the h...",
+   "url": "https://arxiv.org/html/2612.17566",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "a control with shifted positions and unshifted attitudes reproduced the injection;...adjusting a synthetic block built from the trajectory, the image orientations and the terrain reproduced the pattern of the checkpoint shifts in all four blocks, including the deformation. The root-mean-square differences are 0.4 to 1.1 cm horizontally;... the principal point absorbs the airframe-fixed part even over terrain heights with a standard deviation of 42 m (60 m on F1),\n the checkpoint shifts,"
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13597",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Time Series Forecasting\nWe present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another.\nCan a model learn enough about prediction across tasks to forecast a new series directly from its history, without estimating a new set of parameters?\n up to an additive constant,"
+  },
+  {
+   "title": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.04974v1",
+   "date": "2026-12-02T16:00:00+00:00",
+   "snippet": "Given a forecasting request,\nRecent Time Series Foundation Models (TSFMs) pretrain end-to-end history-to-horizon mappings across diverse corpora,\ncan we delegate local dynamics extrapolation to on-the-fly fitting on visible history, while reserving cross-source pretraining exclusively for historical pattern and reliability matching?\n Fit2Mix runs multi-origin rolling backtesting (Tashman, 2000; Hyndman and Athanasopoulos, 2021) inside the visible window,"
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - The generator follows three principles:",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "It substantially improves over TS-ICL v1, reducing the aggregate SQL by 9.5%, and remains competitive with recent forecasting foundation models (Figure 6; MASE results in Table 5).\n as illustrated by electricity prices conditioned on load and generation forecasts (Figure 7) and retail sales conditioned on promotions (Figure 8).\nChronos-2 | 0.467 | 0.395 | 0.348 | 0.290 | 0.054 "
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " a time-indexed In-Context Learning encoder–regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression,\nThis patch-based formulation is efficient, but each token summarizes several timestamps, and the model is typically trained for a single task: forecasting.\nTo address these limitations, TS-ICL v1 (Le Naour et al., 2026a) proposed an alternative to patch-based TSFMs....2. It operates continuously in time,"
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - Forecast horizons span 480 or 600 time steps in the medium-horizon configurations and 720 or 900 in the long-horizon configurati...",
+   "url": "https://arxiv.org/html/2612.13597",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We compare the zero-shot forecasting accuracy of TimeH2O-v1 and its smaller univariate variant, TimeH2O-v1-tiny, on both benchmarks (Table 1). The 5.8-million-parameter model reaches 45.5% skill on fev-bench, compared with 50.8% for the full model with 108.8 million parameters. On GIFT-Eval,\nLoss falls on 24 of those 28 tasks.\n## 7 Conclusion"
+  },
+  {
+   "title": "Aided InertialNavigation Systems\\stitleA Tutorial Using Modern Lie Group Methods - For a fixed landmark HrH^{r}, the corresponding row of the observability matrix readspℓp_{\\ell}",
+   "url": "https://arxiv.org/html/2603.07143v4",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "###### Example 4.2 (GPS position, temporal diversity).\n\\;\nwhere denotes the GPS position, considered noise-free for this analysis (see Table 2). Applying the rank condition, an unobservable initial perturbation must satisfypkp_{k}\nOther sensors—such as altimeters,...for example, when GPS position aiding already ensures full observability, GPS velocity can still improve numerical conditioning and estimation accuracy.\n###### Example 4.5 (GPS-aided inertial navigation).\n respectively.\nNevertheless,"
+  },
+  {
+   "title": "Drift-Aware Cooperative Localization on SE(3) for MAV Swarms - License: arXiv",
+   "url": "https://arxiv.org/html/2612.21203v1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": " formation keeping,\n collaborative SLAM [16], and decentralized LiDAR-inertial swarm odometry [17]. These systems estimate time-varying relative poses or entire maps from rich sensing, so system-level comparisons would measure sensing payloads rather than estimation structure. This paper addresses the complementary estimator-level problem of recovering a constant transform between private odometry frames while explicitly estimating the drift that corrupts the exchanged positions,\n=\\;\n## III Drift-Augmented EKFSE(3)\\mathrm{SE}(3)"
+  },
+  {
+   "title": "Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.18840",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "It pairs RTK/INS ground truth for 1,000 diverse, curated fleet scenes with 1,000 online dashcam videos, scored by the label-free Track Reprojection Error (TRE) as a proxy metric. We release Dash3R-Bench with the clips, ground-truth trajectories, precomputed tracks, and evaluation code.\non 1,000 instrumented-fleet scenes with RTK/INS ground truth;\n on part of the fleet, lidar,\nSec."
+  },
+  {
+   "title": "PokeVIO: 1-bit Deep Patch-based Fully Differentiable Visual-Inertial Odometry - {\\top}\\operatorname{diag}(\\mathbf{w}_{e})\\,\\mathbf{r}_{e}(\\mathbf{x}) (12)",
+   "url": "https://arxiv.org/html/2612.12970v2",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": " |\nIt keeps the pipeline of the real-valued VIO in Section IV-A, including the IMU front-end and the visual-inertial BA, and differs in two respects. The visual front-end is 1-bit, i.e., the encoders of the Patchifier, which builds the factor graph (Section III-B), and the update operator are binarized.\n the weight of the visual constraints relative to the inertial constraints depends on the confidence predicted by the 1-bit visual front-end,"
+  },
+  {
+   "title": "PokeVIO: 1-bit Deep Patch-based Fully Differentiable Visual-Inertial Odometry - License: arXiv",
+   "url": "https://arxiv.org/html/2612.12970v2",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "Visual-Inertial Odometry\nLearning-based visual-inertial odometry (VIO) achieves high accuracy, but its neural visual front-end is costly for resource-constrained platforms. Binary neural networks can reduce this cost with 1-bit weights, activations, and bitwise operations.\nWhen visual constraints are weak, and the estimate is dominated by inertial measurements, errors that accumulate from integrating biased IMU measurements can contribute to scale drift.\nIn particular, accurate pose estimation remains challenging under complex motion."
+  },
+  {
+   "title": "LAXE: Learning a Unified Latent Action Space across Embodiments - License: arXiv",
+   "url": "https://arxiv.org/html/2612.17745",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": " so their output space stays fragmented and human video enters only through retargeted hand poses or separately learned pseudo-actions.\nThe VLM encodes a clip of video frames into a latent action token, and the WAM decodes it into video and actions. Because the decoder already sees the current frame and state, the latent only has to encode what changes: the intended motion.\n the actions 𝐬0\\mathbf{s}_{0} in its native action space; human video carries no robot actions.... state,"
+  },
+  {
+   "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.10470v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": " handle,\nSuch failures can remain undetected in static renderings and geometric checks, becoming apparent only when an end-effector physically interacts with the asset. We refer to this discrepancy between visual plausibility and physical operability as the operability gap (Sec. 3.3).\nSpecifically, MimicGen [40] leverages the program-defined joints and task regions to adapt human demonstrations to generated objects for VLA fine-tuning (Sec. 3.5).\n#### Data scaling for robot learning."
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - RoboFlamingo [85] showed that an open VLM with a light policy head could compete on CALVIN [86]",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "Others use far less: SmolVLA trains on 22,900 community episodes [47], and TinyVLA, VLA-Adapter and VLA-0 skip robot pretraining entirely [84, 50, 39].\n | Freeze committed actions, inpaint the rest; no retraining. \n | Nov 2025 | OXE pretraining; LIBERO, Bridge, Fractal FT | Asynchronous flow matching with confidence-based self-correction. "
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - License: arXiv",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "# Vision-Language-Action Models:\nThe term was introduced with RT-2 [1], which expressed robot actions as text tokens, co-fine-tuned a VLM on robot trajectories and web data, and showed emergent semantic generalisation....In training,... supplemented by human video,\n– Action output: how it turns vision-language features into motor commands, from discrete tokens to diffusion, flow matching and regression, usually as a chunk of future actions. – Intermediate predictions: what it predicts besides actions,"
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - Models in this line output waypoints, train mostly on real robot data and target edge deployment",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "NaVILA [22] | Dec 2024 | R2R-CE, RxR-CE, touring videos, VQA | Mid-level language commands executed by RL locomotion. \nManipulation VLAs usually output end-effector poses, and navigation VLAs output velocities or waypoints; in both cases a separate controller executes them.\nSONIC [112] scales the controller itself: a motion-tracking foundation model of up to 42M parameters,\n#### Patterns."
+  },
+  {
+   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications - We compare it with a CoT-prompted GPT-4o-mini baseline",
+   "url": "https://arxiv.org/html/2612.18082",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "##### Experiment Setting\nWe fine-tune the student using LoRA (rank 64,1% of parameters) implemented with Unsloth [130] in BF16 precision. Training is run for 3 epochs with batch size 1, gradient accumulation 4, learning rate ≈\\approx, and AdamW with weight decay 0.01....[134], yielding 25k unique problems.\n### 6.5 Autonomous Data Curation\n##### Method.\n##### Experiment Settings.\nHowever,"
+  },
+  {
+   "title": "MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis - Thus, 𝒗¯i\\bar{\\bm{v}}_{i} represents the AdamW-conditioned one-step update direction that would be induced if Ψ(𝒛,𝜽i)\\Psi(\\bm{z}...",
+   "url": "https://arxiv.org/html/2510.00040v3",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "\\frac{\\Psi(\\bm{z};\\bm{\\theta}_{i})}{\\|\\Psi(\\bm{z};\\bm{\\theta}_{i})\\|...\\Psi(\\bm{z}^{\\prime};\\bm{\\theta}_{i})\\|\nThus, trajectory influence in MONA denotes optimizer-space directional alignment, not a raw first-order approximation of validation-loss change.ii\n\\|\nInput: Training dataset\n,...rk,...\\ldots,\nAppend the sole remaining capability\nciKc_{i_{K}}."
+  },
+  {
+   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing - \\downarrow SSIM↑\\uparrow",
+   "url": "https://arxiv.org/html/2612.25016",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "### C.3 Additional Data Curation Analysis\nTo disentangle the effect of preservation filtering from instruction-following and visual-quality filtering, we conduct an additional controlled experiment using 200K Goku training pairs. We compare three data curation strategies:\nAll three configurations use the same Kiwi-Edit initialization, training hyperparameters, data budget of 200K pairs, and 3,125 optimization steps. The comparison therefore isolates the contribution of data selection under a fixed SFT budget."
+  },
+  {
+   "title": "MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis - Target datasets.",
+   "url": "https://arxiv.org/html/2510.00040v3",
+   "date": "2026-12-09T16:00:00+00:00",
+   "snippet": "##### Target datasets.\nUnlike previous approaches that draw target data from multiple evaluation benchmarks (Xia et al. 2024; Wu et al. 2025),...𝒟target\\mathcal{D}_{\\text{target}} is used only to derive target-side signals, while the curated subset is always sampled from the instruction-tuning pool and contains no target-set examples.\n##### Models for data selection and training.\n##### Dataset roles and separation.\nData source | Role | Use in MONA | Separation rule "
+  },
+  {
+   "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+   "url": "https://arxiv.org/abs/2612.25566",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "A LoRA-adapted 7B LLM-ASR teacher (yachachiq), trained on gold transcripts, labels extra audio and distils token-level knowledge into a 300M-encoder LLM-ASR student (yachakuq). We submit three systems defined by inference memory and speed,...On held-out data, distillation improves the student by 2.3 WER points on unseen scripted speech over same-data cross-entropy models,"
+  }
+ ]
+}
