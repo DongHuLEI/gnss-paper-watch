@@ -1,0 +1,638 @@
+{
+ "edition": {
+  "date": "2026-12-18",
+  "number": 34,
+  "title": "2026-12-18 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Phy…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-18T03:31:19Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.28301",
+   "slug": "arxiv-2612.28301",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 69,
+   "domain_scores": {
+    "ml": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network",
+   "title_en": "An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network",
+   "authors": [
+    "Chenglin Li",
+    "Yecheng Jiao",
+    "Kai Ren",
+    "Ning Liu",
+    "Yunfeng Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "neural network",
+    "prediction",
+    "physics-informed"
+   ],
+   "one_liner": "Robot-assisted additive manufacturing (AM) has been widely adopted in industrial applications, particularly for fabricating large-scale parts. This requires long-duration robotic…",
+   "one_liner_en": "Robot-assisted additive manufacturing (AM) has been widely adopted in industrial applications, particularly for fabricating large-scale parts. This requires long-duration robotic…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robot-assisted additive manufacturing (AM) has been widely adopted in industrial applications, particularly for fabricating large-scale parts. This requires long-duration robotic operation and irregular motor motion, making energy consumption (EC) modeling particularly challenging. Existing robotic dynamics analysis and pure data-driven approaches fail to capture the nonlinear EC patterns under complex constraints, restricting further application in energy-efficient AM planning. This paper presents a novel hybrid robot EC modeling framework that combines robot physics model with long short-term memory(LSTM) networks. It enables accurate EC prediction for unseen deposition patterns in robot-assisted AM. The framework firstly computes joint-level motor currents from the robot physics model and then applies joint-specific current LSTM (C-LSTM) networks to compensate for residual errors. A separate EC LSTM model further maps the compensated currents to instantaneous power and total EC. Experimental validation on six representative deposition patterns showed that the proposed method reduces EC prediction error from 9.78% to 1.01% on fully unseen trajectories. More importantly, the framework supports pre-execution EC estimation for arbitrary deposition paths, enabling energy-efficient motion planning prior to actual printing. To the best of authors' knowledge, this is the first trajectory-dependent EC modeling framework for robot-assisted AM, offering a physically interpretable yet generalizable solution for next-generation intelligent and sustainable manufacturing systems.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.28301",
+    "pdf": "https://arxiv.org/pdf/2612.28301"
+   },
+   "retrieved_at": "2026-12-18T03:27:34Z"
+  },
+  {
+   "id": "2612.25705",
+   "slug": "arxiv-2612.25705",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 54,
+   "domain_scores": {
+    "perception": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
+   "title_en": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
+   "authors": [
+    "Justin Yue",
+    "Anatulya Nandi",
+    "Neda Farahmandi",
+    "Stanley Lew",
+    "Xiang Chen",
+    "Jiasi Chen",
+    "Srikanth V. Krishnamurthy",
+    "Hang Qiu"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "slam",
+    "localization"
+   ],
+   "one_liner": "Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborative AR/VR and multi-agent robotics. While decentralized C-…",
+   "one_liner_en": "Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborative AR/VR and multi-agent robotics. While decentralized C-…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborative AR/VR and multi-agent robotics. While decentralized C-SLAM removes the reliance on central infrastructure, existing systems typically exchange sparse visual features over peer-to-peer links and rely on coupled joint pose graph optimization (PGO), where noisy inter-agent constraints can compound errors and deform locally consistent maps. In this paper, we present Coop3rSLAM, a decentralized, infrastructure-less monocular cooperative SLAM framework powered by dense 3D reconstruction priors from vision foundation models. Rather than coupling peer trajectories all together in a joint PGO, Coop3rSLAM decouples local trajectory optimization from inter-agent alignment: first, incoming peer keyframes are relocalized directly into each receiver's local map, turning the subsequent multi-agent merging and alignment step into a lightweight direct correspondence problem. To remain practical over peer-to-peer links, Coop3rSLAM further combines selective sharing with compression to minimize transmitted feature payloads. Evaluation on a public benchmark demonstrates that Coop3rSLAM achieves the lowest overall error (5.80 cm ATE RMSE), improving global map accuracy by 32.3%-65.7% over decentralized baselines while matching or surpassing centralized systems with 2.7x-43.2x lower data transmission. On real-world benchmarks, Coop3rSLAM further reduces error by 85.9% over a commercial method, while our four-agent prototype incurs minimal overhead of 0.7 GB more GPU memory at 8.6 FPS.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.25705",
+    "pdf": "https://arxiv.org/pdf/2612.25705"
+   },
+   "retrieved_at": "2026-12-18T03:27:34Z"
+  },
+  {
+   "id": "2612.24579",
+   "slug": "arxiv-2612.24579",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
+   "title_en": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
+   "authors": [
+    "Zhiwei Yang",
+    "Qingda Hu",
+    "Wanruo Zhang",
+    "Bingqian Wu",
+    "Shanshuai Yuan",
+    "Hanwen Huang",
+    "Bobin Niu",
+    "Zihan Li",
+    "Moyang Liu",
+    "Ziwei He",
+    "Jieru Zhao",
+    "Wenchao Ding"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "visuomotor",
+    "manipulation"
+   ],
+   "one_liner": "In memory-dependent manipulation, the same view can arise at different stages of a task and call for different actions, which vision-language-action (VLA) policies acting on the p…",
+   "one_liner_en": "In memory-dependent manipulation, the same view can arise at different stages of a task and call for different actions, which vision-language-action (VLA) policies acting on the p…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "In memory-dependent manipulation, the same view can arise at different stages of a task and call for different actions, which vision-language-action (VLA) policies acting on the present observation cannot tell apart. Inspired by one-shot perceptual learning in humans, where a single glimpse of a clear image reshapes how visual cortex represents an ambiguous one, we present PHASE (Perception with History-Aware State Encoding), which treats memory as a context of perception rather than as extra content for a planner or action model. A frozen auxiliary encoder writes the past once into a compact cache, and the current frame reads this history to modulate the policy's own visual tokens, leaving the host architecture intact. The native encoder can thus be fine-tuned or frozen independently of the memory, and training is a single stage with the host's own objective, without annotations or auxiliary losses. PHASE improves all five hosts we test, spanning visuomotor policies, VLAs and a WAM: PHASE-QwenOFT reaches 77.1% average success on RMBench, the state of the art among annotation-free VLA policies, and PHASE raises X-VLA from 12.8% to 58.2% with 0.3% added trainable parameters and OpenWAM from 26.0% to 61.6%. On a real xArm7, PHASE raises X-VLA from 20.0% to 72.5% over four memory-dependent tasks. It also raises X-VLA from 68.0% to 82.8% on the 50 standard RoboTwin 2.0 tasks in clean scenes. The same interface also reads demonstrations: given one RGB-only demonstration, a VLA's success on unseen tasks rises from 15.3% to 66.9%, showing the potential of PHASE for in-context imitation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.24579",
+    "pdf": "https://arxiv.org/pdf/2612.24579"
+   },
+   "retrieved_at": "2026-12-18T03:27:34Z"
+  },
+  {
+   "id": "2612.26436",
+   "slug": "arxiv-2612.26436",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+   "title_en": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+   "authors": [
+    "Jiahao Pi",
+    "Yijun Li",
+    "Shiqian Tan",
+    "Caiyuan Ye",
+    "Canhui Li",
+    "Hanyu Gao",
+    "Quansheng Wu",
+    "Chenlin Chai"
+   ],
+   "cats": [
+    "cond-mat.mtrl-sci",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "reinforcement learning"
+   ],
+   "one_liner": "Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a f…",
+   "one_liner_en": "Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a f…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training structures. RL uses a GRPO-inspired critic-free policy update to refine the same velocity field using stability, novelty, and diversity rewards, with stability estimates provided by an interatomic potential. On the MP-20 track of LeMat-GenBench, the pretrained FieldForge model achieves state-of-the-art stable-unique-novel (SUN) and metastable-unique-novel (MSUN) rates, combining thermodynamic quality with uniqueness and novelty. SFT followed by RL further improves generation performance on both MP-20 and Alex-MP-20, demonstrating the effectiveness of the complete training framework. Generated crystals match 55 ICSD-linked Materials Project entries absent from MP-20. Property calculations identify three candidates with promising mechanical, dielectric, or electronic transport properties.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.26436",
+    "pdf": "https://arxiv.org/pdf/2612.26436"
+   },
+   "retrieved_at": "2026-12-18T03:27:34Z"
+  },
+  {
+   "id": "2612.18045",
+   "slug": "arxiv-2612.18045",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics"
+   ],
+   "date": "2026-12-11",
+   "updated": "2026-12-11",
+   "score": 69,
+   "domain_scores": {
+    "ml": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Trajectory-Level Physics-Informed Uncertainty Quantification",
+   "title_en": "Trajectory-Level Physics-Informed Uncertainty Quantification",
+   "authors": [
+    "Yu Zhang",
+    "Liuhua Peng",
+    "Changliang Zou"
+   ],
+   "cats": [
+    "stat.ML",
+    "cs.LG"
+   ],
+   "tags": [
+    "prediction",
+    "uncertainty",
+    "physics-informed"
+   ],
+   "one_liner": "Neural operators predict solution fields for new physical inputs but do not by themselves quantify predictive uncertainty. We consider settings in which each input is observed at…",
+   "one_liner_en": "Neural operators predict solution fields for new physical inputs but do not by themselves quantify predictive uncertainty. We consider settings in which each input is observed at…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Neural operators predict solution fields for new physical inputs but do not by themselves quantify predictive uncertainty. We consider settings in which each input is observed at a finite, input-dependent set of queried locations, with possibly dependent responses. Our goal is to construct prediction intervals that control the expected trajectory-level average miscoverage rate over the queried locations of a new trajectory. We learn a positive error scale from training trajectories using queried locations and physics residuals, and calibrate either a shared or input-dependent threshold to formulate the prediction intervals. The physics-informed residuals provide input-specific information beyond location and help capture local coverage variation. Under trajectory exchangeability, we establish finite-sample control of expected trajectory-level miscoverage for a shared threshold and weighted risk bounds for input-dependent thresholds. We also characterize when physics-informed scaling reduces variation in local coverage. Experiments on two simulated PDEs, composite thermography, and electromagnetic scattering show that physics residuals can improve coverage stability while maintaining target mean coverage.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.18045",
+    "pdf": "https://arxiv.org/pdf/2612.18045"
+   },
+   "retrieved_at": "2026-12-18T03:27:34Z"
+  },
+  {
+   "id": "2612.26277",
+   "slug": "arxiv-2612.26277",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 53,
+   "domain_scores": {
+    "perception": 53
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration",
+   "title_en": "ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration",
+   "authors": [
+    "Zuoya Liu",
+    "Harri Kaartinen",
+    "Antero Kukko",
+    "Juha Hyyppä",
+    "Ruizhi chen"
+   ],
+   "cats": [
+    "eess.SP"
+   ],
+   "tags": [
+    "slam",
+    "lidar",
+    "localization"
+   ],
+   "one_liner": "Accurate anchor positions are critical for ultra-wideband (UWB) localization, yet measuring them is time-consuming and becomes impractical in the real world once the network range…",
+   "one_liner_en": "Accurate anchor positions are critical for ultra-wideband (UWB) localization, yet measuring them is time-consuming and becomes impractical in the real world once the network range…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurate anchor positions are critical for ultra-wideband (UWB) localization, yet measuring them is time-consuming and becomes impractical in the real world once the network range exceeds the coverage of surveying tools such as a total station. In this work, we present ScaleUWB, a scalable UWB localization framework that autonomously expands and calibrates its anchor network through incremental anchor discovery and online calibration without requiring surveyed anchor coordinates or auxiliary sensors. ScaleUWB consists of three parts: (1) an efficient time-division signal schedule that discovers anchors and localizes the tag within a bounded, low-power communication budget; (2) a self-expanding anchor self-calibration that incrementally grows the network from inter-device distance measurements and reliably integrates newly discovered anchors using cross-validation gating and Huber-robust filtering while suppressing error propagation; and (3) a staged self-calibration that jointly removes the per-anchor range bias and residual coordinate errors of the anchor network. To verify the performance of the presented ScaleUWB, we conducted experiments in a real-world forest, using backpack LiDAR-SLAM trajectories as a high-precision reference. Experimental results show that the ScaleUWB can achieve a median localization accuracy and a root-mean-square error (RMSE) of approximately 15.4 cm and 19.3 cm, respectively, demonstrating accurate, infrastructure-free UWB localization at scale.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.26277",
+    "pdf": "https://arxiv.org/pdf/2612.26277"
+   },
+   "retrieved_at": "2026-12-18T03:27:34Z"
+  },
+  {
+   "id": "2612.24999",
+   "slug": "arxiv-2612.24999",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-17",
+   "score": 75,
+   "domain_scores": {
+    "embodied": 75,
+    "training": 38
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+   "title_en": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+   "authors": [
+    "Yunsong Zhou",
+    "Kailin Li",
+    "Xiaosong Jia",
+    "Xuekun Jiang",
+    "Hangxu Liu",
+    "Chaojian Shi",
+    "Kaipeng Fang",
+    "Jinchuan Shi",
+    "Kaifeng Zhang",
+    "Yunzhe Pan",
+    "Guanqi He",
+    "Letian Wang",
+    "Jianyu Chen",
+    "Lixin Xu",
+    "Hongyang Li",
+    "Dong Wang",
+    "Lue Fan",
+    "Lixin Yang",
+    "Hongzi Zhu",
+    "Minyi Guo",
+    "Cewu Lu",
+    "Junchi Yan",
+    "Yugang Jiang",
+    "Zhaoxiang Zhang",
+    "Bin Zhao",
+    "Weinan Zhang"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key…",
+   "one_liner_en": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
+   "version": "v2",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.24999",
+    "pdf": "https://arxiv.org/pdf/2612.24999"
+   },
+   "retrieved_at": "2026-12-18T03:27:34Z"
+  },
+  {
+   "id": "2612.23741",
+   "slug": "arxiv-2612.23741",
+   "domain": "training",
+   "domains": [
+    "training",
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-16",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 45,
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+   "title_en": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+   "authors": [
+    "Yongxin Zhang",
+    "Xiaodong Ma",
+    "Shuai Song",
+    "Yipeng Liu",
+    "Zihao Zhan",
+    "Songyan Guo",
+    "Yongji Fu",
+    "Yuhao Wang",
+    "Cai Liang",
+    "Peng Sun"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training"
+   ],
+   "one_liner": "We present Lumo-2-PT (PT stands for post-training), a vision-language-action (VLA) policy that follows fine-grained manipulation instructions one movement at a time. A human can s…",
+   "one_liner_en": "We present Lumo-2-PT (PT stands for post-training), a vision-language-action (VLA) policy that follows fine-grained manipulation instructions one movement at a time. A human can s…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We present Lumo-2-PT (PT stands for post-training), a vision-language-action (VLA) policy that follows fine-grained manipulation instructions one movement at a time. A human can specify the gripper, object and destination for the next movement in fine-grained natural language, e.g., \"Use the left gripper to place the held black can on the right side of the middle layer of the black storage rack.\" Moreover, a large language model (LLM) planner can use the same interface to direct the robot over a longer task. Post-training a VLA to follow such instructions reliably is challenging. Fine-tuning on pooled demonstrations can improve one skill while a previously learned grasp gets forgotten. To address these difficulties, we use verbs and verb phrases as action-type labels for individual movements in 356 hours of teleoperated demonstrations on the Astribot S1. A bandit adjusts the sampling probability of each of 15 action-types based on its validation loss. Compared with fixed sampling, the bandit lowers validation loss both on average and for most individual action-types. We apply this post-training recipe to Lumo-2 and $π_{0.5}$ on the same dataset to obtain Lumo-2-PT and $π_{0.5}$-SFT, respectively. Both on the physical Astribot S1 and in simulation, Lumo-2-PT achieves a higher overall success rate than pretrained Lumo-2 in following fine-grained instructions. On the physical robot, Lumo-2-PT also outperforms $π_{0.5}$-SFT on both individual commands and human-written command sequences. We further demonstrate that Lumo-2-PT can serve as the execution policy for an LLM planner on a long-horizon shelving task. Given a high-level goal, GPT-6.1 Sol plans a sequence of object transfers, and Lumo-2-PT executes the fine-grained instructions for each transfer.",
+   "version": "v2",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.23741",
+    "pdf": "https://arxiv.org/pdf/2612.23741"
+   },
+   "retrieved_at": "2026-12-18T03:27:34Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk - Distance 1σ1\\sigma (DRMS, m)",
+   "url": "https://arxiv.org/html/2612.12714v2",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "Distance | 1σ1\\sigma (DRMS, m) \nRTK (re-walks) | 25.4 | 0.02 | 0.03 \nPPP, converged | 72.9 | 0.14 | 0.14 \nPPP, converging | 116.4 | 0.32 | 0.33 \nUncorrected (standalone) | 211.7 | 1.80 | 1.89 "
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy. Yet the infrastructure and maintenance cost of RTK-GNSS make it difficult to scale to commercial deployment,\n and to warp the GNSS-retrieved map to RTK-level alignment accuracy.\nTo explicitly impose this structure,"
+  },
+  {
+   "title": "SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception - 3.1 Hardware setup",
+   "url": "https://arxiv.org/html/2612.26043",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Positioning comes from an iXblue Atlans A7 INS,... updates at 200 Hz and uses NTRIP RTK corrections, for a horizontal accuracy of 0.6 cm + 0.5 ppm (Table 2). All sensors sit on one roof bar and face forward.\nNTRIP RTK corrections \nAccuracy: manufacturer specification with a fixed RTK solution. ∗1 ppm corresponds to 1 cm per 10 km distance from the GNSS base station."
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Time Series Forecasting\nWe present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another.\nCan a model learn enough about prediction across tasks to forecast a new series directly from its history, without estimating a new set of parameters?\n up to an additive constant,"
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - The generator follows three principles:",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "It substantially improves over TS-ICL v1, reducing the aggregate SQL by 9.5%, and remains competitive with recent forecasting foundation models (Figure 6; MASE results in Table 5).\n as illustrated by electricity prices conditioned on load and generation forecasts (Figure 7) and retail sales conditioned on promotions (Figure 8).\nChronos-2 | 0.467 | 0.395 | 0.348 | 0.290 | 0.054 "
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " a time-indexed In-Context Learning encoder–regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression,\nThis patch-based formulation is efficient, but each token summarizes several timestamps, and the model is typically trained for a single task: forecasting.\nTo address these limitations, TS-ICL v1 (Le Naour et al., 2026a) proposed an alternative to patch-based TSFMs....2. It operates continuously in time,"
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - Forecast horizons span 480 or 600 time steps in the medium-horizon configurations and 720 or 900 in the long-horizon configurati...",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We compare the zero-shot forecasting accuracy of TimeH2O-v1 and its smaller univariate variant, TimeH2O-v1-tiny, on both benchmarks (Table 1). The 5.8-million-parameter model reaches 45.5% skill on fev-bench, compared with 50.8% for the full model with 108.8 million parameters. On GIFT-Eval,\nLoss falls on 24 of those 28 tasks.\n## 7 Conclusion"
+  },
+  {
+   "title": "RECAST: Context-Aware Forecast Revision via Large Language Models - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.09949",
+   "date": "2026-12-05T16:00:00+00:00",
+   "snippet": "Existing time series foundation models (TSFMs) provide numerical precision but ignore text, while large language models (LLMs) understand context but struggle with numerical accuracy. We conduct a systematic analysis of how LLMs should augment TSFMs, by comparing direct LLM and TSFM forecasting against three augmentation paradigms:\nDespite its simplicity,\nOn context-rich benchmarks (CiK and WhatIfTSF), Direct LLM forecasting does surpass Chronos-2, but Direct Revision ranks highest on both."
+  },
+  {
+   "title": "SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.26043",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "We present SPECTRA, a stereo event camera driving dataset recorded with two event cameras, a stereo RGB pair, a 32-beam LiDAR and an RTK-aided GNSS/INS. A GPS-aligned 20 Hz trigger exposes the RGB cameras and is recorded by the event streams.\nDataset | Platform | Ev. | Frames | LiDAR | GNSS/INS | Depth | Mov. | Calib. | Duration | Size \n### 2.4 Limitations of existing datasets"
+  },
+  {
+   "title": "Aided InertialNavigation Systems\\stitleA Tutorial Using Modern Lie Group Methods - For a fixed landmark HrH^{r}, the corresponding row of the observability matrix readspℓp_{\\ell}",
+   "url": "https://arxiv.org/html/2603.07143v4",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "###### Example 4.2 (GPS position, temporal diversity).\n\\;\nwhere denotes the GPS position, considered noise-free for this analysis (see Table 2). Applying the rank condition, an unobservable initial perturbation must satisfypkp_{k}\nOther sensors—such as altimeters,...for example, when GPS position aiding already ensures full observability, GPS velocity can still improve numerical conditioning and estimation accuracy.\n###### Example 4.5 (GPS-aided inertial navigation).\n respectively.\nNevertheless,"
+  },
+  {
+   "title": "An Infrastructure Independent Autonomous Software Stack for Resilient Navigation in Connectivity-Denied Environments: AutoNav in B-L-U-E - License: arXiv",
+   "url": "https://arxiv.org/html/2612.09286v2",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": " GPS-based systems are vulnerable to signal disruptions leading to degraded performance,\nLocalization requirements | Sparse topometric map (OpenStreetMap), GPS used for initialization only; Wheel encoder and IMU odometry | Fully offline waypoint following with a roughly estimated start (heading tolerance <1 degree, radius tolerance <1.5 meters), LiDAR odometry | Fully offline waypoint following with a roughly estimated start (heading tolerance <4 degrees, radius tolerance <5 meters); LiDAR odometry "
+  },
+  {
+   "title": "Drift-Aware Cooperative Localization on SE(3) for MAV Swarms - License: arXiv",
+   "url": "https://arxiv.org/html/2612.21203v1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": " formation keeping,\n collaborative SLAM [16], and decentralized LiDAR-inertial swarm odometry [17]. These systems estimate time-varying relative poses or entire maps from rich sensing, so system-level comparisons would measure sensing payloads rather than estimation structure. This paper addresses the complementary estimator-level problem of recovering a constant transform between private odometry frames while explicitly estimating the drift that corrupts the exchanged positions,\n=\\;\n## III Drift-Augmented EKFSE(3)\\mathrm{SE}(3)"
+  },
+  {
+   "title": "ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration - VII Conclusion",
+   "url": "https://arxiv.org/html/2612.26277v1",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": " a pure-UWB framework that jointly self-calibrates an anchor network and localizes a tag in a GNSS-denied forest environment,\nIn future work, we plan to model the NLoS errors more carefully and to combine UWB measurements with other sensors, e.g., an IMU, to achieve high-precision tag localization through sensor fusion. This would especially help reduce the large errors at the edge of the network, where poor geometry dominates, and recover the map scale without an external baseline."
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - RoboFlamingo [85] showed that an open VLM with a light policy head could compete on CALVIN [86]",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "Others use far less: SmolVLA trains on 22,900 community episodes [47], and TinyVLA, VLA-Adapter and VLA-0 skip robot pretraining entirely [84, 50, 39].\n | Freeze committed actions, inpaint the rest; no retraining. \n | Nov 2025 | OXE pretraining; LIBERO, Bridge, Fractal FT | Asynchronous flow matching with confidence-based self-correction. "
+  },
+  {
+   "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.22941",
+   "date": "2026-12-13T16:00:00+00:00",
+   "snippet": "much like computer-use agents (CUAs),\nFirst,...While fast at execution, modifying the output head or vocabulary severs multi-turn language interaction and prevents direct LLM-style reinforcement learning.\n fully native paradigm has recently emerged around Robot-Use Agents (RUAs) (Isola, 2026; Tang et al., 2026),\nParadigm / Representative System | Open | Unmodified | Zero Tool | Embodied | Multi-Turn Dial. | 0-CoT Fast | Step "
+  },
+  {
+   "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.10470v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": " handle,\nSuch failures can remain undetected in static renderings and geometric checks, becoming apparent only when an end-effector physically interacts with the asset. We refer to this discrepancy between visual plausibility and physical operability as the operability gap (Sec. 3.3).\nSpecifically, MimicGen [40] leverages the program-defined joints and task regions to adapt human demonstrations to generated objects for VLA fine-tuning (Sec. 3.5).\n#### Data scaling for robot learning."
+  },
+  {
+   "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment - Full-lifecycle native control surpasses specialized action heads at 9B scale",
+   "url": "https://arxiv.org/html/2612.22941",
+   "date": "2026-12-13T16:00:00+00:00",
+   "snippet": "Despite using fewer parameters,\nPEAR-27B reports its LIBERO checkpoint (69.82% VLM); its separate Final/RoboDojo checkpoint scores 70.57% (Tables 6 and 7).π0.5\\pi_{0.5}\n online multi-turn RL improves closed-loop accuracy monotonically from Co-SFT ( Fast; 90.75%→99.55%90.75\\%\\rightarrow 99.55\\% Think),...Beyond higher completion,"
+  },
+  {
+   "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors - (a) Next, no residual (a) Next + residual (ExTra) (b) Cmd + residual",
+   "url": "https://arxiv.org/html/2612.24864",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "On the UR5e,... the strongest command-trained baseline on this robot.π0.5\\pi_{0.5}\nAcross the twelve policy–task cells of Tab.\nTo measure how much demonstrated contact force a policy reproduces, we use the contact-force recovery (CFR): the fraction of the contact offset recorded in the demonstrations,\nThe shared residual reads the task as a one-hot input, so it is limited to its training tasks; we have not tested it on unseen ones.\n## References"
+  },
+  {
+   "title": "Panova 1.0: A Foundation Model for Panoramic Image Generation - License: arXiv",
+   "url": "https://arxiv.org/html/2612.26631",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Panobench scores eight objectives: global image-text alignment,\nMeanwhile,\nSpecifically,\nERP-aware and Detail-preserving Post-training....We then introduce two complementary post-training methods: Sphere-aware Detail LoRA enhances local detail representation, while Step- and Region-aware On-Policy Distillation (SR-OPD) enables the selective transfer of pretrained visual knowledge. Ablation studies validate the effectiveness of both methods, providing a post-training approach for better coordinating pretrained visual priors with spherical geometric constraints."
+  },
+  {
+   "title": "Panova 1.0: A Foundation Model for Panoramic Image Generation",
+   "url": "https://arxiv.org/abs/2612.26631",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "We present Panova 1.0, a foundation model for panoramic image generation, together with a framework for scalable data curation, ERP-aware post-training, and multidimensional evaluation. From 12,201,444 multi-source candidates, an ERP-aware pipeline selects approximately one million captioned training panoramas.... then add Sphere-aware Detail LoRA and Step- and Region-aware On-Policy Distillation (SR-OPD) so that pretrained visual detail can be transferred while better preserving spherical consistency."
+  },
+  {
+   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing - \\downarrow SSIM↑\\uparrow",
+   "url": "https://arxiv.org/html/2612.25016",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "### C.3 Additional Data Curation Analysis\nTo disentangle the effect of preservation filtering from instruction-following and visual-quality filtering, we conduct an additional controlled experiment using 200K Goku training pairs. We compare three data curation strategies:\nAll three configurations use the same Kiwi-Edit initialization, training hyperparameters, data budget of 200K pairs, and 3,125 optimization steps. The comparison therefore isolates the contribution of data selection under a fixed SFT budget."
+  },
+  {
+   "title": "G$^3$-LoRA: Organizing Reward-Weighted Video Data with Gradient-Guided Grouped LoRA",
+   "url": "https://arxiv.org/abs/2609.35189v2",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We study this problem in text-to-video post-training, where VBench2.0 dimensions define data buckets and an external multimodal reward pipeline assigns sample weights. We propose G^3\n and consolidates them into one adapter by weight merging followed by on-policy distillation.... the merged grouped adapter raises the mean score over 17 VBench2.0 dimensions from 46.99 under joint reward-weighted LoRA training to 48.18,... and raw-gradient partitions trained with the same pipeline,"
+  },
+  {
+   "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo - Considering all 118 comparisons, the average held-out gain is 1.00 percentage point",
+   "url": "https://arxiv.org/html/2612.22933v1",
+   "date": "2026-12-13T16:00:00+00:00",
+   "snippet": "#### 6.4.2 Training Data Selection and Construction\n acquire additional datasets, or construct new supervision using model-generated content.\n##### Data selection and supervision construction.\nFigure 15 summarizes the existing datasets and synthetic supervision used across the evaluated runs. In 32B instruction tuning,\n answer choices,\nZevo explores different combinations of data coverage, supervision construction, sampling composition, and training intensity according to the development objective and previous evaluation results.\nThe remaining supervised fine-tuning iterations appear in the SFT column."
+  }
+ ]
+}
