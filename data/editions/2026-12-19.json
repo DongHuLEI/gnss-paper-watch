@@ -1,0 +1,621 @@
+{
+ "edition": {
+  "date": "2026-12-19",
+  "number": 35,
+  "title": "2026-12-19 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "Stereo Visual Navigation for Global Displacement Prediction of Autonomous Vehicles in GNSS-Compromi…"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-19T03:30:16Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.24319",
+   "slug": "arxiv-2612.24319",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [],
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "score": 67,
+   "domain_scores": {
+    "ml": 67
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+   "title_en": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+   "authors": [
+    "Kexuan Zhang",
+    "Feini Huang",
+    "Paolo Frazzetto",
+    "Gustau Camps-Valls",
+    "Yang Tang",
+    "Juergen Kurths"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.CE"
+   ],
+   "tags": [
+    "deep learning",
+    "transformer",
+    "forecasting",
+    "prediction",
+    "spatiotemporal"
+   ],
+   "one_liner": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant reg…",
+   "one_liner_en": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant reg…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.24319",
+    "pdf": "https://arxiv.org/pdf/2612.24319"
+   },
+   "retrieved_at": "2026-12-19T03:26:08Z"
+  },
+  {
+   "id": "2612.25559",
+   "slug": "arxiv-2612.25559",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "score": 53,
+   "domain_scores": {
+    "perception": 53
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Stereo Visual Navigation for Global Displacement Prediction of Autonomous Vehicles in GNSS-Compromised Environments",
+   "title_en": "Stereo Visual Navigation for Global Displacement Prediction of Autonomous Vehicles in GNSS-Compromised Environments",
+   "authors": [
+    "Ahmad Mohammadi",
+    "Vahid Hemmati",
+    "Parham Kebria",
+    "Frederick Owusu-Ambrose",
+    "Ali Karimoddini",
+    "Abdollah Homaifar",
+    "Edward Tunstel"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "interference",
+    "spoofing",
+    "localization"
+   ],
+   "one_liner": "Reliable vehicle localization remains challenging in Global Navigation Satellite System (GNSS)-compromised and GNSS-denied environments where satellite positioning may become unav…",
+   "one_liner_en": "Reliable vehicle localization remains challenging in Global Navigation Satellite System (GNSS)-compromised and GNSS-denied environments where satellite positioning may become unav…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Reliable vehicle localization remains challenging in Global Navigation Satellite System (GNSS)-compromised and GNSS-denied environments where satellite positioning may become unavailable, degraded, or vulnerable to interference and spoofing. This paper presents a stereo visual navigation framework for short-horizon planar global displacement prediction of autonomous vehicles. Stereo point correspondences are established using the Scale Invariant Feature Transform (SIFT), and temporal correspondences are tracked using a chained Kanade--Lucas--Tomasi (KLT) tracker. The resulting correspondences form a compact 101 geometric feature representation. A conditional framework classifies displacement direction independently for the global longitudinal and lateral displacement components ($dx_g$ and $dy_g$, respectively) using XGBoost classifiers, followed by specialized XGBoost prediction models. Evaluation uses a custom differential-drive vehicle equipped with a synchronized 60 mm baseline global-shutter stereo camera system in an indoor miniature city environment with VICON motion capturing ground truth. The proposed classifiers achieved test accuracies of 88.5\\% and 88.0\\% for $dx_g$ and $dy_g$, respectively. The displacement prediction framework achieved three-standard-deviation displacement error of 19.54 mm and 19.86 mm for $dx_g$ and $dy_g$. At the trajectory level, the reconstructed visual trajectory achieved an ATE RMSE of 210.92 mm and a translational RPE RMSE of 7.12 mm. The complete framework required approximately 216.8 ms per displacement estimate, corresponding to 4.6 updates per second. These results demonstrate the effectiveness of compact geometric features for short-horizon planar displacement prediction in GNSS-compromised and GNSS-denied environments.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.25559",
+    "pdf": "https://arxiv.org/pdf/2612.25559"
+   },
+   "retrieved_at": "2026-12-19T03:26:08Z"
+  },
+  {
+   "id": "2612.28983",
+   "slug": "arxiv-2612.28983",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+   "title_en": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+   "authors": [
+    "Shilong Zou",
+    "Qinghua Xing",
+    "Guoze Sun",
+    "Shilin Zhang",
+    "Zeyuan Ding",
+    "Yi Zhang",
+    "Yuhang Huang",
+    "Lingfeng Tan",
+    "Junwei Liao",
+    "Zebin Huang",
+    "Wei Li",
+    "Ke Cheng",
+    "Han Dong",
+    "Yijie Tang",
+    "Yong Dai",
+    "Jian Tang",
+    "Xiaozhu Ju"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "embodied",
+    "world model",
+    "navigation",
+    "manipulation"
+   ],
+   "one_liner": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environ…",
+   "one_liner_en": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environ…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction, but extending them from localized manipulation to open-world settings requires composable control, learning from heterogeneous supervision, and persistent scene context. We introduce Pelican-Sim 2.0, a unified world model simulator that predicts the visual consequences of specified actions or instructions across navigation, autonomous driving, robotic manipulation, and mobile manipulation. We represent global movement and local manipulation as composable visual action videos and model their coupled consequences with a three-stream diffusion transformer. A three-stage training strategy progressively adapts visual dynamics to general and embodied videos, learns factorized controls through cross-domain multi-task supervision, and models their coupled effects using jointly annotated mobile-manipulation trajectories. Our Agentic Keyframe Memory (AKM) module retrieves earlier views of relevant scenes and objects to guide generation beyond the recent observation window. Benefiting from these designs, Pelican-Sim 2.0 ranks first among the compared models on WorldOracle (SV Score on Core, Policy, and Long), WorldSimProbe (RMFA on RoboTwin T2 and T3), and HTEWorld (EWMScore), and leads the official TriWorldBench rankings for tri-view consistency (87.68) and task alignment (87.65). Its SV Score exceeds that of the best listed baseline by 5.53 to 10.53 points across the five WorldOracle settings. Its EWMScore of 64.50 surpasses WEM (Wan2.2) by 3.02 points. We will release our training code and model weights.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.28983",
+    "pdf": "https://arxiv.org/pdf/2612.28983"
+   },
+   "retrieved_at": "2026-12-19T03:26:08Z"
+  },
+  {
+   "id": "2612.29249",
+   "slug": "arxiv-2612.29249",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+   "title_en": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+   "authors": [
+    "Yuxiao Chen",
+    "Maximilian Igl",
+    "Peter Karkus",
+    "Alexander Naumann",
+    "Jef Packer",
+    "Bertrand Douillard",
+    "Michael Watson",
+    "Lan Feng",
+    "Boris Ivanovic",
+    "Marco Pavone"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "sft",
+    "post-training",
+    "distillation"
+   ],
+   "one_liner": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstra…",
+   "one_liner_en": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstra…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-loop training addresses this mismatch but remains rare for two reasons: scalable infrastructure is lacking, and the training recipe is tricky, especially for flow-matching (FM) action heads widely used by the strongest driving policies. We address both. First, we build a scalable, model-agnostic closed-loop training infrastructure, supporting the high throughput needed for post-training large end-to-end AV policies such as VLAs. Second, we show that strong FM policies can be post-trained effectively in closed loop, both with the policy-gradient method Flow-GRPO and with closed-loop supervised finetuning (CL-SFT). We then introduce Corrected Self-Distillation (CSD), a new CL-SFT recipe that constructs target for self-distillation. In particular, one variant derives the target from expert demonstration, and we name it Expert CSD (E-CSD). Another variant derives the target from customized rewards, and is named Reward CSD (R-CSD). R-CSD checks the policy's own plans against scene geometry and recorded actor futures, repairs or retargets failed plans, and distills the policy with them. In the AlpaSim simulator, R-CSD raises the average distance traveled per incident of Alpamayo 2 Edge, a strong base VLA policy, by 2.6$\\times$ and improves the success rate in stop sign scenarios by 6$\\times$ with less than 3% of the BC compute budget. The result shows that closed-loop training can unlock significant improvement even over strong base AV policies after BC plateaus.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.29249",
+    "pdf": "https://arxiv.org/pdf/2612.29249"
+   },
+   "retrieved_at": "2026-12-19T03:26:08Z"
+  },
+  {
+   "id": "2612.28415",
+   "slug": "arxiv-2612.28415",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics",
+    "edge"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
+   "title_en": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
+   "authors": [
+    "Fraser Eadie",
+    "Lewis D. Walker",
+    "Dylan Fowler",
+    "Matthew P. Gibbins",
+    "Carsten Schulte",
+    "Gail McConnell",
+    "Giuseppe Di Caprio",
+    "Akhil Kallepalli"
+   ],
+   "cats": [
+    "physics.optics",
+    "physics.bio-ph",
+    "physics.comp-ph",
+    "q-bio.QM"
+   ],
+   "tags": [
+    "deep learning",
+    "physics-informed"
+   ],
+   "one_liner": "Fourier ptychography microscopy (FPM) enables high-resolution imaging across large fields of view by adapting a conventional microscope's illumination hardware to provide multi-an…",
+   "one_liner_en": "Fourier ptychography microscopy (FPM) enables high-resolution imaging across large fields of view by adapting a conventional microscope's illumination hardware to provide multi-an…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Fourier ptychography microscopy (FPM) enables high-resolution imaging across large fields of view by adapting a conventional microscope's illumination hardware to provide multi-angle illumination. Using PyTorch, we simulate both conventional FPM and polarisation-sensitive FPM (PS-FPM) to image isotropic and anisotropic biological specimens. We enhance the investigation of specimens exhibiting anisotropic properties, such as birefringence, retardance and slow-axis orientation. We additionally improve PS-FPM using open-source simulations and reconstruction algorithms. Subsequently, we present and experimentally validate open-source (Python) software for both FPM (isotropic) and PS-FPM. We combine embedded pupil function recovery with data-driven calibration of illumination geometry and lens aberrations, vectorial reconstruction of the two orthogonal field components, and an untrained, physics-informed convolutional network that refines the low-frequency phase against measured data. We successfully measure the retardance and slow axis orientation of gelatin fibres and detect hemozoin in P. falciparum-infected red blood cells by measuring the effective linear anisotropy.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.28415",
+    "pdf": "https://arxiv.org/pdf/2612.28415"
+   },
+   "retrieved_at": "2026-12-19T03:26:08Z"
+  },
+  {
+   "id": "2612.20823",
+   "slug": "arxiv-2612.20823",
+   "domain": "perception",
+   "domains": [
+    "perception",
+    "gnss"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-13",
+   "updated": "2026-12-13",
+   "score": 53,
+   "domain_scores": {
+    "gnss": 31,
+    "perception": 53
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SPL: Secure Passive Localization from Timed Ranging Exchanges",
+   "title_en": "SPL: Secure Passive Localization from Timed Ranging Exchanges",
+   "authors": [
+    "Jason Veara",
+    "Maryam Motallebighomi",
+    "Aanjhan Ranganathan"
+   ],
+   "cats": [
+    "cs.CR"
+   ],
+   "tags": [
+    "spoofing",
+    "integrity",
+    "localization"
+   ],
+   "one_liner": "Broadcast positioning like Global Navigation Satellite Systems (GNSS) lets an unbounded number of receivers localize passively, but its signals are unauthenticated and trivially s…",
+   "one_liner_en": "Broadcast positioning like Global Navigation Satellite Systems (GNSS) lets an unbounded number of receivers localize passively, but its signals are unauthenticated and trivially s…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Broadcast positioning like Global Navigation Satellite Systems (GNSS) lets an unbounded number of receivers localize passively, but its signals are unauthenticated and trivially spoofed. Secure time-of-flight-based two-way ranging restores integrity at the cost of forcing every user to transmit, breaking both scalability and covertness, and no existing approach resolves this tension without fixed infrastructure. In this paper, we show that this tension is an artifact of who participates, not of ranging itself, and present SPL (Secure Passive Localization), a protocol in which security comes from authenticated two-way ranging yet the receivers never transmit, recovering GNSS-style passivity without giving up the spoofing and relay resistance of the underlying ranging. Concretely, a small set of authenticated active anchors run a Mutual Multi-Party Group Distance Bounding (MMP-GDB) exchange, and an unbounded population of passive observers recover their own position via time-difference-of-arrival on the overheard messages of that exchange. Cryptographic assurance and hardware trust are concentrated in the anchors; observers localize themselves passively and require no system-wide time synchronization. We analyze the protocol against spoofing, replay, and relay adversaries, as well as an anchor that has been fully compromised. Furthermore, we evaluate in simulation how well the observer's consistency check detects attacker-induced delays: under 1.2 ns timing noise, a 10 ns delay on a single message is detected with probability 0.99 at a false-alarm rate below 1%. We implement SPL end-to-end on Qorvo DWM3000 UWB hardware and show that, in benign line-of-sight operation, passive observers self-localize to a mean error of 0.070-0.826 m within the anchor formation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.20823",
+    "pdf": "https://arxiv.org/pdf/2612.20823"
+   },
+   "retrieved_at": "2026-12-19T03:26:08Z"
+  },
+  {
+   "id": "2612.28667",
+   "slug": "arxiv-2612.28667",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal",
+    "edge"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+   "title_en": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+   "authors": [
+    "Nilay Kushawaha",
+    "Carlo Alessi",
+    "Satvik Sharma",
+    "Lorenzo Natale",
+    "Egidio Falotico",
+    "Fares Abu Dakka"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "diffusion policy",
+    "manipulation"
+   ],
+   "one_liner": "Control and manipulation with soft robots remain challenging because their complex deformations are difficult to model, and mechanically transparent proprioceptive sensors are dif…",
+   "one_liner_en": "Control and manipulation with soft robots remain challenging because their complex deformations are difficult to model, and mechanically transparent proprioceptive sensors are dif…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Control and manipulation with soft robots remain challenging because their complex deformations are difficult to model, and mechanically transparent proprioceptive sensors are difficult to integrate. To address these challenges, we intro- duce SOFT-VLA, a compact multimodal policy that predicts sequences of pneumatic pressure changes from visual obser- vations, task-specific goals, and previous pressure commands. The framework requires no proprioceptive feedback, physical markers, embedded sensors, or explicit robot model. We train and evaluate SOFT-VLA in MuJoCo using a two-module AM I- Support soft robotic arm with a gripper on two tasks: (i) visual trajectory tracking conditioned on future goal images, and (ii) continual pick-and-place conditioned on natural-language instructions. SOFT-VLA tracks six held-out shapes with a mean error of 1.60 mm and achieves 83.3% accuracy across the three-object pick-and-place task, retaining previously learned skills through demonstration replay. Across both tasks, SOFT- VLA outperforms Diffusion Policy and Robotics Diffusion Transformer, achieving lower tracking error and higher pick- and-place success with substantially less training time.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.28667",
+    "pdf": "https://arxiv.org/pdf/2612.28667"
+   },
+   "retrieved_at": "2026-12-19T03:26:08Z"
+  },
+  {
+   "id": "2612.25563",
+   "slug": "arxiv-2612.25563",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+   "title_en": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+   "authors": [
+    "Markus Hisch",
+    "Yi Ren",
+    "Yarin Gal",
+    "Lin Li"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "tags": [
+    "lora",
+    "fine-tuning",
+    "post-training"
+   ],
+   "one_liner": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs n…",
+   "one_liner_en": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs n…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to understand this phenomenon and derive a mitigation for the special case of LoRA fine-tuning. In a first-order approximation of fine-tuning dynamics, gradient steps on potentially harmful training examples change the probability of obtaining an aligned response to any other prompt. This change is mediated by the empirical neural tangent kernel (eNTK), which couples each training example to each observed prompt. We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients, and every update during training is projected back into these null spaces. Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful training examples.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.25563",
+    "pdf": "https://arxiv.org/pdf/2612.25563"
+   },
+   "retrieved_at": "2026-12-19T03:26:08Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy. Yet the infrastructure and maintenance cost of RTK-GNSS make it difficult to scale to commercial deployment,\n and to warp the GNSS-retrieved map to RTK-level alignment accuracy.\nTo explicitly impose this structure,"
+  },
+  {
+   "title": "MoM: Metric World Mapping on Maps - While crowd-sourced platforms such as Mapillary [47] provide abundant real-world videos with SfM reconstructions at scale, their...",
+   "url": "https://arxiv.org/html/2612.28885",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": " their geo-registration relies on consumer-grade GPS tags that are severely corrupted by multipath errors and systematic offsets [71], which would inject offsets into the learned model.\nWe validate our pseudo ground truth on the survey-grade MPMP benchmark [47] with centimeter-level RTK ground truth. As shown in Fig. 3(a), fusing multiple frames rapidly reduces the median position error to sub-meter level, with multi-crop approaches converging substantially faster than front-facing alone.\nMap Tile Sampling.\n heading,"
+  },
+  {
+   "title": "SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception - 3.1 Hardware setup",
+   "url": "https://arxiv.org/html/2612.26043",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Positioning comes from an iXblue Atlans A7 INS,... updates at 200 Hz and uses NTRIP RTK corrections, for a horizontal accuracy of 0.6 cm + 0.5 ppm (Table 2). All sensors sit on one roof bar and face forward.\nNTRIP RTK corrections \nAccuracy: manufacturer specification with a fixed RTK solution. ∗1 ppm corresponds to 1 cm per 10 km distance from the GNSS base station."
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Time Series Forecasting\nWe present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another.\nCan a model learn enough about prediction across tasks to forecast a new series directly from its history, without estimating a new set of parameters?\n up to an additive constant,"
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - The generator follows three principles:",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "It substantially improves over TS-ICL v1, reducing the aggregate SQL by 9.5%, and remains competitive with recent forecasting foundation models (Figure 6; MASE results in Table 5).\n as illustrated by electricity prices conditioned on load and generation forecasts (Figure 7) and retail sales conditioned on promotions (Figure 8).\nChronos-2 | 0.467 | 0.395 | 0.348 | 0.290 | 0.054 "
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " a time-indexed In-Context Learning encoder–regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression,\nThis patch-based formulation is efficient, but each token summarizes several timestamps, and the model is typically trained for a single task: forecasting.\nTo address these limitations, TS-ICL v1 (Le Naour et al., 2026a) proposed an alternative to patch-based TSFMs....2. It operates continuously in time,"
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - Forecast horizons span 480 or 600 time steps in the medium-horizon configurations and 720 or 900 in the long-horizon configurati...",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We compare the zero-shot forecasting accuracy of TimeH2O-v1 and its smaller univariate variant, TimeH2O-v1-tiny, on both benchmarks (Table 1). The 5.8-million-parameter model reaches 45.5% skill on fev-bench, compared with 50.8% for the full model with 108.8 million parameters. On GIFT-Eval,\nLoss falls on 24 of those 28 tasks.\n## 7 Conclusion"
+  },
+  {
+   "title": "RECAST: Context-Aware Forecast Revision via Large Language Models - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.09949",
+   "date": "2026-12-05T16:00:00+00:00",
+   "snippet": "Existing time series foundation models (TSFMs) provide numerical precision but ignore text, while large language models (LLMs) understand context but struggle with numerical accuracy. We conduct a systematic analysis of how LLMs should augment TSFMs, by comparing direct LLM and TSFM forecasting against three augmentation paradigms:\nDespite its simplicity,\nOn context-rich benchmarks (CiK and WhatIfTSF), Direct LLM forecasting does surpass Chronos-2, but Direct Revision ranks highest on both."
+  },
+  {
+   "title": "SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.26043",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "We present SPECTRA, a stereo event camera driving dataset recorded with two event cameras, a stereo RGB pair, a 32-beam LiDAR and an RTK-aided GNSS/INS. A GPS-aligned 20 Hz trigger exposes the RGB cameras and is recorded by the event streams.\nDataset | Platform | Ev. | Frames | LiDAR | GNSS/INS | Depth | Mov. | Calib. | Duration | Size \n### 2.4 Limitations of existing datasets"
+  },
+  {
+   "title": "Aided InertialNavigation Systems\\stitleA Tutorial Using Modern Lie Group Methods - For a fixed landmark HrH^{r}, the corresponding row of the observability matrix readspℓp_{\\ell}",
+   "url": "https://arxiv.org/html/2603.07143v4",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "###### Example 4.2 (GPS position, temporal diversity).\n\\;\nwhere denotes the GPS position, considered noise-free for this analysis (see Table 2). Applying the rank condition, an unobservable initial perturbation must satisfypkp_{k}\nOther sensors—such as altimeters,...for example, when GPS position aiding already ensures full observability, GPS velocity can still improve numerical conditioning and estimation accuracy.\n###### Example 4.5 (GPS-aided inertial navigation).\n respectively.\nNevertheless,"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream planning and control.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy.\n road links,\nTo explicitly impose this structure,"
+  },
+  {
+   "title": "An Infrastructure Independent Autonomous Software Stack for Resilient Navigation in Connectivity-Denied Environments: AutoNav in B-L-U-E - License: arXiv",
+   "url": "https://arxiv.org/html/2612.09286v2",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": " GPS-based systems are vulnerable to signal disruptions leading to degraded performance,\nLocalization requirements | Sparse topometric map (OpenStreetMap), GPS used for initialization only; Wheel encoder and IMU odometry | Fully offline waypoint following with a roughly estimated start (heading tolerance <1 degree, radius tolerance <1.5 meters), LiDAR odometry | Fully offline waypoint following with a roughly estimated start (heading tolerance <4 degrees, radius tolerance <5 meters); LiDAR odometry "
+  },
+  {
+   "title": "AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System - 3 51.6",
+   "url": "https://arxiv.org/html/2611.32523v2",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "In this paper, we presented AirLeg, a VIL SLAM system for legged robots whose leg odometry is adapted to the real robot without ground truth or additional sensors. The leg odometry network is pre-trained in simulation,... in which the leg odometry helps refine the visual map through multi-sensor BA and the refined map in turn supervises the network,... a dual-window estimator fuses the adapted leg odometry with vision and the IMU,... legs, and IMU,"
+  },
+  {
+   "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors - (a) Next, no residual (a) Next + residual (ExTra) (b) Cmd + residual",
+   "url": "https://arxiv.org/html/2612.24864",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "On the UR5e,... the strongest command-trained baseline on this robot.π0.5\\pi_{0.5}\nAcross the twelve policy–task cells of Tab.\nTo measure how much demonstrated contact force a policy reproduces, we use the contact-force recovery (CFR): the fraction of the contact offset recorded in the demonstrations,\nThe shared residual reads the task as a one-hot input, so it is limited to its training tasks; we have not tested it on unseen ones.\n## References"
+  },
+  {
+   "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors - License: arXiv",
+   "url": "https://arxiv.org/html/2612.24864",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": " align parts,\nOur key observation is that these demonstrations already encode the force....This gap, a small contact offset between where the arm was commanded and where it actually got, is known in prior work as the command–reach disparity [44, 27]; it closely follows the external joint torque (Sec. 3.1).\nΔt+1≃−K−1τext,\\Delta_{t+1}\\simeq-K^{-1}\\tau^{ext}, | (4) \n,"
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - License: arXiv",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "# Vision-Language-Action Models:\nThe term was introduced with RT-2 [1], which expressed robot actions as text tokens, co-fine-tuned a VLM on robot trajectories and web data, and showed emergent semantic generalisation.\n– Action output: how it turns vision-language features into motor commands, from discrete tokens to diffusion, flow matching and regression, usually as a chunk of future actions. – Intermediate predictions: what it predicts besides actions,...• Deployment: how it runs."
+  },
+  {
+   "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling - License: arXiv",
+   "url": "https://arxiv.org/html/2612.24933",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "###### Abstract\nHowever, collecting robot demonstrations is slow and costly, and their limited diversity constrains the scaling of robot learning.\n##### Understanding branch.\nThe video branch uses a diffusion transformer (DiT) (dit) to predict future observations in the latent space of the causal video VAE from Wan 2.2 TI2V-5B (wan22ti2v). The DiT processes the observation context and noisy future latents as spatiotemporal tokens with rotary position embeddings (RoPE)."
+  },
+  {
+   "title": "Σ0\\Sigma_{0}: From Human Interaction and Motion to Humanoid Loco-Manipulation - License: arXiv",
+   "url": "https://arxiv.org/html/2612.23701",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "fine-grained wrist and fingertip trajectories capture object interaction, whereas sparse skeletal motion describes whole-body coordination....During robot-supervised post-training,\nThis creates a supervision–execution asymmetry:\nA robot-supervised Action Expert uses shared action tokens to alternately attend to both representations, conditioned on current proprioception, and directly predicts robot-native whole-body actions. Thus, rather than switching between locomotion and manipulation policies, the controller learns how the two priors should jointly shape each action from the robot’s current configuration."
+  },
+  {
+   "title": "Panova 1.0: A Foundation Model for Panoramic Image Generation - License: arXiv",
+   "url": "https://arxiv.org/html/2612.26631",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Panobench scores eight objectives: global image-text alignment,\nMeanwhile,\nSpecifically,\nERP-aware and Detail-preserving Post-training....We then introduce two complementary post-training methods: Sphere-aware Detail LoRA enhances local detail representation, while Step- and Region-aware On-Policy Distillation (SR-OPD) enables the selective transfer of pretrained visual knowledge. Ablation studies validate the effectiveness of both methods, providing a post-training approach for better coordinating pretrained visual priors with spherical geometric constraints."
+  },
+  {
+   "title": "Panova 1.0: A Foundation Model for Panoramic Image Generation",
+   "url": "https://arxiv.org/abs/2612.26631",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "We present Panova 1.0, a foundation model for panoramic image generation, together with a framework for scalable data curation, ERP-aware post-training, and multidimensional evaluation. From 12,201,444 multi-source candidates, an ERP-aware pipeline selects approximately one million captioned training panoramas.... then add Sphere-aware Detail LoRA and Step- and Region-aware On-Policy Distillation (SR-OPD) so that pretrained visual detail can be transferred while better preserving spherical consistency."
+  },
+  {
+   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing - \\downarrow SSIM↑\\uparrow",
+   "url": "https://arxiv.org/html/2612.25016",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": "### C.3 Additional Data Curation Analysis\nTo disentangle the effect of preservation filtering from instruction-following and visual-quality filtering, we conduct an additional controlled experiment using 200K Goku training pairs. We compare three data curation strategies:\nAll three configurations use the same Kiwi-Edit initialization, training hyperparameters, data budget of 200K pairs, and 3,125 optimization steps. The comparison therefore isolates the contribution of data selection under a fixed SFT budget."
+  },
+  {
+   "title": "1 Introduction - Full training and data-processing configurations are provided in the Supplementary Material",
+   "url": "https://arxiv.org/html/2612.26075",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Full training and data-processing configurations are provided in the Supplementary Material.\nModels and comparisons....The training-free variant relies entirely on frozen pretrained weights, whereas the fully distilled StreamDuo undergoes optimization on StreamDuo 56K via LoRA updates to the language model. During inference, both 4B and 8B variants of StreamDuo process four recent frames alongside compact historical captions generated from up to 16 historical frames.\nWhen this distilled backbone is deployed with caption memory at inference,"
+  },
+  {
+   "title": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors - (8)",
+   "url": "https://arxiv.org/html/2612.28992v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Table 6 compares the documented task-specific resources.\nSelVA | SelFoley (CSIO) \nCached encoder features | not applicable | 3,274 clips / 5,191 stems \nThe reported CSIO checkpoint uses cached encoder features after omitting 35 stems from 13 clips that lack one or more required embeddings. †Measured for 300 updates from cached features;\nSplit | Clips | Stems | Parent videos | Single/Multi clips \n#### Recorded cost."
+  }
+ ]
+}
