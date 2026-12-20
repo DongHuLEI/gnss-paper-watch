@@ -1,0 +1,600 @@
+{
+ "edition": {
+  "date": "2026-12-20",
+  "number": 36,
+  "title": "2026-12-20 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "A Unified Physics-Informed Kolmogorov-Arnold Neural Operator for Multi-Regime Boltzmann-BGK Simulat…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Ret…"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-20T03:03:24Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.20100",
+   "slug": "arxiv-2612.20100",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-12",
+   "updated": "2026-12-12",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "A Unified Physics-Informed Kolmogorov-Arnold Neural Operator for Multi-Regime Boltzmann-BGK Simulation Using Chebyshev and B-Spline Bases",
+   "title_en": "A Unified Physics-Informed Kolmogorov-Arnold Neural Operator for Multi-Regime Boltzmann-BGK Simulation Using Chebyshev and B-Spline Bases",
+   "authors": [
+    "Mohammad E. Heravifard",
+    "Kazem Hejranfar"
+   ],
+   "cats": [
+    "physics.comp-ph",
+    "math-ph"
+   ],
+   "tags": [
+    "physics-informed",
+    "neural operator"
+   ],
+   "one_liner": "Accurate simulation of gas flows spanning continuum, slip-flow, transitional, and rarefied regimes remains challenging due to the multiscale nature of the Boltzmann equation and t…",
+   "one_liner_en": "Accurate simulation of gas flows spanning continuum, slip-flow, transitional, and rarefied regimes remains challenging due to the multiscale nature of the Boltzmann equation and t…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurate simulation of gas flows spanning continuum, slip-flow, transitional, and rarefied regimes remains challenging due to the multiscale nature of the Boltzmann equation and the computational cost of kinetic solvers. We develop a Physics-Informed Kolmogorov-Arnold Neural Operator (PIKANO) for the spatially one-dimensional Boltzmann equation, explicitly incorporating the Knudsen number as a conditioning parameter. Two Kolmogorov-Arnold Network (KAN) edge-basis variants, based on Chebyshev polynomials and B-splines, are implemented within a unified architecture and trained using an automatically differentiated Bhatnagar-Gross-Krook (BGK) residual, sparse supervision from a discrete-velocity BGK solver, and prescribed initial and boundary conditions. The resulting operator generalizes to previously unseen Knudsen numbers without retraining. Performance is assessed for the Sod shock tube, steady normal shock, and shock-density-wave interaction, demonstrating accurate reproduction of macroscopic and kinetic trends across multiple flow regimes. Predictions are further validated against independent published discrete-velocity solutions and argon shock-tube experiments. Held-out Knudsen-number tests, ablation studies, baseline comparisons, and matched-hardware benchmarking against the discrete-velocity BGK solver evaluate generalization, robustness, and computational efficiency. The B-spline KAN achieves lower errors across all reported fields, whereas the Chebyshev KAN provides substantially faster training and inference, revealing an accuracy-efficiency trade-off between the two bases. These findings demonstrate the potential of KAN-based neural operators for multi-regime kinetic simulation and highlight the importance of edge-basis selection in balancing predictive accuracy and computational efficiency.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.20100",
+    "pdf": "https://arxiv.org/pdf/2612.20100"
+   },
+   "retrieved_at": "2026-12-20T02:59:22Z"
+  },
+  {
+   "id": "2612.20363",
+   "slug": "arxiv-2612.20363",
+   "domain": "perception",
+   "domains": [
+    "perception",
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-13",
+   "updated": "2026-12-13",
+   "score": 47,
+   "domain_scores": {
+    "perception": 47,
+    "embodied": 46
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning",
+   "title_en": "REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning",
+   "authors": [
+    "Prajwal Koirala",
+    "Mark Campbell"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.LG"
+   ],
+   "tags": [
+    "sensor fusion"
+   ],
+   "one_liner": "Learning robot policies from offline datasets increasingly relies on multimodal observations such as multiple RGB cameras and depth sensors. While multimodal sensing has the poten…",
+   "one_liner_en": "Learning robot policies from offline datasets increasingly relies on multimodal observations such as multiple RGB cameras and depth sensors. While multimodal sensing has the poten…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Learning robot policies from offline datasets increasingly relies on multimodal observations such as multiple RGB cameras and depth sensors. While multimodal sensing has the potential to improve robustness, existing fusion mechanisms often become overly dependent on particular modalities or structurally privileged components, leading to brittle behavior when sensors become unavailable or corrupted at deployment. We present \\emph{REACH}, a representation-learning framework for multimodal offline robot learning that estimates sensor trust through goal-conditioned reachability. REACH learns modality-specific latent representations using reachability and dynamics objectives, and performs deployment-time fusion by weighting each candidate latent according to its estimated dynamic consistency with previously observed trajectories. Experiments on multimodal robotic manipulation tasks demonstrate that REACH matches or exceeds baselines under nominal sensing conditions while providing substantially improved robustness to missing and corrupted sensor observations. To facilitate future research, we also release a benchmark and baseline implementations for evaluating multimodal sensor fusion in offline robot learning.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.20363",
+    "pdf": "https://arxiv.org/pdf/2612.20363"
+   },
+   "retrieved_at": "2026-12-20T02:59:22Z"
+  },
+  {
+   "id": "2612.23756",
+   "slug": "arxiv-2612.23756",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "sim2real"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "score": 75,
+   "domain_scores": {
+    "embodied": 75
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning",
+   "title_en": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning",
+   "authors": [
+    "Yunxi Tang",
+    "Shutao Zhang",
+    "Zixing Jiang",
+    "Yiguo Fan",
+    "Patrick Chau",
+    "Lin Zhang",
+    "Kwok Wai Samuel Au",
+    "Xiangyu Chu"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "robot learning",
+    "imitation learning",
+    "reinforcement learning",
+    "sim-to-real",
+    "visuomotor"
+   ],
+   "one_liner": "Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot s…",
+   "one_liner_en": "Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot s…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce. Simulation is therefore essential for scalable data generation, policy development, and systematic evaluation. Yet, existing platforms are often tied to specific physics solvers or ren- derings, limiting their extensibility across robotic systems and learning workflows. To address these challenges, we present SurgForge, a GPU-accelerated simulation platform for surgical robot learning that integrates simulation and synthetic-data generation within an extensible infrastructure built on the Newton physics engine. Unlike task-specific surgical simulators, SurgForge provides a unified platform that integrates multiple physics solvers to support diverse surgical robotic systems and deformable tissue models. SurgForge supports both interactive simulation and large-scale parallel rollouts, while decoupling visual rendering from physics to enable diverse, annotated datasets to be generated from reusable interaction trajectories. SurgForge currently provides over 20 tasks, primarily developed for the commercial Sentire Surgical System (C1000) developed by Cornerstone Robotics (CSR), with additional support for the open-source da Vinci Research Kit (dVRK). Together, these capabilities provide a common foundation for simulation, data generation, and policy development. Experiments demon- strate support for reinforcement learning, imitation learning, and agentic research like code-as-polices, alongside sim-to-real transfer of visuomotor policies.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.23756",
+    "pdf": "https://arxiv.org/pdf/2612.23756"
+   },
+   "retrieved_at": "2026-12-20T02:59:22Z"
+  },
+  {
+   "id": "2612.28037",
+   "slug": "arxiv-2612.28037",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient",
+    "edge"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 68,
+   "domain_scores": {
+    "training": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+   "title_en": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+   "authors": [
+    "Sirisilp Kongsilp"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "tags": [
+    "lora",
+    "fine-tuning",
+    "evaluation",
+    "benchmark"
+   ],
+   "one_liner": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied…",
+   "one_liner_en": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning potential of six small models (0.8B-1.7B nominal parameters): the most each gains when feedback is perfect. Each practises 1,200 multi-turn tool-use tasks built on the Berkeley Function Calling Leaderboard's (BFCL) tools but not its questions, learning by self-written notes, retrieved examples or fine-tuning (LoRA), while a perfect judge shows the answer or says only whether it succeeded. We test on unseen tasks and BFCL with paired tests, and release tasks, code and results. First, learning depends on whether a model can already solve a multi-turn task: three that could not learned almost nothing from notes or examples, but fine-tuning taught them; of the rest, LFM2.5-1.2B learned most reliably and Qwen3.5-0.8B the most. Second, only fine-tuning taught much, and its gains, up to 56 points on unseen practice-like tasks, shrank sharply on the benchmark. Fine-tuning on expert answers also taught every model to call tools when none fits and cost a reasoning model other skills. Third, models that cannot yet succeed must be shown the answer; those that can gained no less on BFCL's multi-turn questions from their own successes, which also spared the reasoning model. Learning on the job is real but mostly local, and should be judged per category on held-out tasks.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.28037",
+    "pdf": "https://arxiv.org/pdf/2612.28037"
+   },
+   "retrieved_at": "2026-12-20T02:59:22Z"
+  },
+  {
+   "id": "2612.18853",
+   "slug": "arxiv-2612.18853",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-11",
+   "updated": "2026-12-11",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding",
+   "title_en": "Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding",
+   "authors": [
+    "Rodolphe Barlogis",
+    "Ferhat Tamssaouet",
+    "Quentin Falcoz",
+    "Stéphane Grieu"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "physics-informed",
+    "neural operator"
+   ],
+   "one_liner": "This work relies solely on the physics-informed learning paradigm to train a surrogate model for a classical 2D wave scattering problem and then use this differentiable model to s…",
+   "one_liner_en": "This work relies solely on the physics-informed learning paradigm to train a surrogate model for a classical 2D wave scattering problem and then use this differentiable model to s…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "This work relies solely on the physics-informed learning paradigm to train a surrogate model for a classical 2D wave scattering problem and then use this differentiable model to solve the corresponding inverse problem. The test case proposed is a Helmholtz equation defined on a 2D square domain with two scatterers with given geometry. A method developed in previous works is used to encode the geometry and smoothly enforce the homogeneous Neumann boundary condition along their contours. A neural operator is trained to learn the mapping from scatterer configurations to the scattered wavefield over a continuous space of admissible geometries. The differentiability of the learned operator is exploited to solve the inverse problem with gradient descent optimization of the geometry encodings. It is evaluated on different geometries of scatterer that can have any positions on the domain, geometries seen during training or unseen geometries: scatterer of circular shape and arbitrary radius and scatterer with random contours but that remain smooth for different noise levels. The proposed method is purely physics-informed and requires no training data; data generated by the finite element method serves solely as a reference baseline.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.18853",
+    "pdf": "https://arxiv.org/pdf/2612.18853"
+   },
+   "retrieved_at": "2026-12-20T02:59:22Z"
+  },
+  {
+   "id": "2612.09923",
+   "slug": "arxiv-2612.09923",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "multimodal",
+    "edge"
+   ],
+   "date": "2026-12-06",
+   "updated": "2026-12-06",
+   "score": 45,
+   "domain_scores": {
+    "perception": 45
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Towards Zero-Trust Security in the Network Slicing for 6G Autonomous Vehicular Systems",
+   "title_en": "Towards Zero-Trust Security in the Network Slicing for 6G Autonomous Vehicular Systems",
+   "authors": [
+    "Hisham Kholidy",
+    "Yusuf Elazzazi",
+    "Sherif Abdelwahed",
+    "Andrew Karam",
+    "YouJun Choi"
+   ],
+   "cats": [
+    "cs.CR"
+   ],
+   "tags": [
+    "sensor fusion",
+    "real-time",
+    "localization"
+   ],
+   "one_liner": "The 6G networks will enable fully autonomous vehicles (AVs) by providing hyperconnectivity. ultra-low-latency communication, and massive data processing, allowing for enhanced sen…",
+   "one_liner_en": "The 6G networks will enable fully autonomous vehicles (AVs) by providing hyperconnectivity. ultra-low-latency communication, and massive data processing, allowing for enhanced sen…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "The 6G networks will enable fully autonomous vehicles (AVs) by providing hyperconnectivity. ultra-low-latency communication, and massive data processing, allowing for enhanced sensor fusion, real-time V2X (vehicle-to-everything) communication, and improved safety and efficiency. This work introduces a novel zero-trust framework that aims to safeguard 6G autonomous vehicles from malicious actors through continuous authentication and authorization, supplemented by localization, positioning, and planning information from the vehicle. The main contributions of this paper include (1) introducing a proof-of-concept of an innovative ZT model tailored to protect 6G autonomous vehicles from intentionally misleading information, thereby enhancing security and reliability. (2) Introducing our recently developed hardware-in-the-loop 5G vehicle testbed.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.09923",
+    "pdf": "https://arxiv.org/pdf/2612.09923"
+   },
+   "retrieved_at": "2026-12-20T02:59:22Z"
+  },
+  {
+   "id": "2612.28606",
+   "slug": "arxiv-2612.28606",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+   "title_en": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+   "authors": [
+    "Shuai Shao",
+    "Yao Li",
+    "Chenxi Li",
+    "Yuxuan Xiao",
+    "WeiKai Shi",
+    "Wuyang Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation. However, existing representa…",
+   "one_liner_en": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation. However, existing representa…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation. However, existing representations face a fundamental trade-off: semantic subtasks provide concise task descriptions but lack explicit object-state and spatial constraints at the subgoal stage, whereas subgoal images capture complete target object configurations but introduce task-irrelevant background information. To address these limitations, we propose Graph2Act-VLA, a VLA model that learns object-centric stage goals to guide coarse-to-fine action generation. Specifically, we represent each stage goal as a Subgoal Object-State Graph, where nodes encode target object positions and edges capture pairwise spatial relations, providing a compact representation of desired object configurations without reconstructing entire target scenes. An Object-Slot Goal Prediction (OSGP) module encodes these structured goals into intermediate tokens for VLA policy conditioning. To translate object-level goals into actionable motion guidance, a Coarse Motion Guidance (CMG) module in the action expert predicts coarse 3D waypoints towards the stage goal, which guide fine-grained action chunk generation. Extensive experiments across seven simulation tasks and four long-horizon real-world tasks demonstrate that Graph2Act-VLA achieves mean manipulation success rates of 62.4% and 73.5%, respectively, outperforming the strongest baselines by 9.7 and 22.5 percentage points. Ablation studies further validate the benefits of structured subgoal representations and coarse-to-fine action generation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.28606",
+    "pdf": "https://arxiv.org/pdf/2612.28606"
+   },
+   "retrieved_at": "2026-12-20T02:59:22Z"
+  },
+  {
+   "id": "2612.26631",
+   "slug": "arxiv-2612.26631",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 66,
+   "domain_scores": {
+    "training": 66
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Panova 1.0: A Foundation Model for Panoramic Image Generation",
+   "title_en": "Panova 1.0: A Foundation Model for Panoramic Image Generation",
+   "authors": [
+    "Xinliang Wang",
+    "Yifeng Shi",
+    "Mingwei Xing",
+    "Weiwei Tan",
+    "Zhenjia Li",
+    "Jinrang Jia"
+   ],
+   "cats": [
+    "cs.CV"
+   ],
+   "tags": [
+    "lora",
+    "post-training",
+    "distillation",
+    "data curation",
+    "evaluation"
+   ],
+   "one_liner": "A full-sphere panorama captures the complete 360° horizontal and 180° vertical field of view from a single viewpoint and is typically stored as an equirectangular projection (ERP)…",
+   "one_liner_en": "A full-sphere panorama captures the complete 360° horizontal and 180° vertical field of view from a single viewpoint and is typically stored as an equirectangular projection (ERP)…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "A full-sphere panorama captures the complete 360° horizontal and 180° vertical field of view from a single viewpoint and is typically stored as an equirectangular projection (ERP). ERP images must keep the left and right boundaries periodic, absorb latitude-dependent scale distortion, and stay coherent across viewing directions. We present Panova 1.0, a foundation model for panoramic image generation, together with a framework for scalable data curation, ERP-aware post-training, and multidimensional evaluation. From 12,201,444 multi-source candidates, an ERP-aware pipeline selects approximately one million captioned training panoramas. Building on FLUX.2-klein-base-9B, we combine circular positional encoding, circular latent encoding and decoding, and projection-aware flow matching into a strong baseline, then add Sphere-aware Detail LoRA and Step- and Region-aware On-Policy Distillation (SR-OPD) so that pretrained visual detail can be transferred while better preserving spherical consistency. Panobench scores eight objectives: global image-text alignment, fine-grained question answering, target-style adherence, visual quality, aesthetics, seam continuity, cross-seed diversity, and agreement with a real-world panorama distribution, and it checks those metrics with controlled diagnostics. On this benchmark Panova 1.0 leads the compared panoramic generators in text alignment, fine-grained instruction following, visual quality, aesthetic performance, and style control, while remaining competitive in seam continuity. The Panova framework further supports 8-step sampling for faster generation, panorama inpainting and outpainting, and high-resolution detail enhancement. The project page is available at https://fyting.github.io/Panova-1.0.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.26631",
+    "pdf": "https://arxiv.org/pdf/2612.26631"
+   },
+   "retrieved_at": "2026-12-20T02:59:22Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy. Yet the infrastructure and maintenance cost of RTK-GNSS make it difficult to scale to commercial deployment,\n and to warp the GNSS-retrieved map to RTK-level alignment accuracy.\nTo explicitly impose this structure,"
+  },
+  {
+   "title": "MoM: Metric World Mapping on Maps - While crowd-sourced platforms such as Mapillary [47] provide abundant real-world videos with SfM reconstructions at scale, their...",
+   "url": "https://arxiv.org/html/2612.28885",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": " their geo-registration relies on consumer-grade GPS tags that are severely corrupted by multipath errors and systematic offsets [71], which would inject offsets into the learned model.\nWe validate our pseudo ground truth on the survey-grade MPMP benchmark [47] with centimeter-level RTK ground truth. As shown in Fig. 3(a), fusing multiple frames rapidly reduces the median position error to sub-meter level, with multi-crop approaches converging substantially faster than front-facing alone.\nMap Tile Sampling.\n heading,"
+  },
+  {
+   "title": "SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception",
+   "url": "https://arxiv.org/abs/2612.26043v1",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "We present SPECTRA, a stereo event camera driving dataset recorded with two 1280x720 event cameras, a stereo RGB pair, a 32-beam LiDAR and an RTK-aided GNSS/INS. A GPS-aligned 20 Hz trigger exposes the RGB cameras and is recorded by the event streams....Each sequence has its own calibration and a trajectory anchored to the GNSS/INS. We validate the dataset with established methods for three tasks:"
+  },
+  {
+   "title": "SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception - 3.1 Hardware setup",
+   "url": "https://arxiv.org/html/2612.26043",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Positioning comes from an iXblue Atlans A7 INS,... updates at 200 Hz and uses NTRIP RTK corrections, for a horizontal accuracy of 0.6 cm + 0.5 ppm (Table 2). All sensors sit on one roof bar and face forward.\nNTRIP RTK corrections \nAccuracy: manufacturer specification with a fixed RTK solution. ∗1 ppm corresponds to 1 cm per 10 km distance from the GNSS base station."
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Time Series Forecasting\nWe present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another.\nCan a model learn enough about prediction across tasks to forecast a new series directly from its history, without estimating a new set of parameters?\n up to an additive constant,"
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - The generator follows three principles:",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "It substantially improves over TS-ICL v1, reducing the aggregate SQL by 9.5%, and remains competitive with recent forecasting foundation models (Figure 6; MASE results in Table 5).\n as illustrated by electricity prices conditioned on load and generation forecasts (Figure 7) and retail sales conditioned on promotions (Figure 8).\nChronos-2 | 0.467 | 0.395 | 0.348 | 0.290 | 0.054 "
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - Forecast horizons span 480 or 600 time steps in the medium-horizon configurations and 720 or 900 in the long-horizon configurati...",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We compare the zero-shot forecasting accuracy of TimeH2O-v1 and its smaller univariate variant, TimeH2O-v1-tiny, on both benchmarks (Table 1). The 5.8-million-parameter model reaches 45.5% skill on fev-bench, compared with 50.8% for the full model with 108.8 million parameters. On GIFT-Eval,\nLoss falls on 24 of those 28 tasks.\n## 7 Conclusion"
+  },
+  {
+   "title": "RECAST: Context-Aware Forecast Revision via Large Language Models - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.09949",
+   "date": "2026-12-05T16:00:00+00:00",
+   "snippet": "Existing time series foundation models (TSFMs) provide numerical precision but ignore text, while large language models (LLMs) understand context but struggle with numerical accuracy. We conduct a systematic analysis of how LLMs should augment TSFMs, by comparing direct LLM and TSFM forecasting against three augmentation paradigms:\nDespite its simplicity,\nOn context-rich benchmarks (CiK and WhatIfTSF), Direct LLM forecasting does surpass Chronos-2, but Direct Revision ranks highest on both."
+  },
+  {
+   "title": "Saturn: the frontier time-series foundation model for physical systems - License: CC BY-NC-SA 4.0",
+   "url": "https://arxiv.org/html/2612.23735v2",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": " from which lightweight heads answer C,... and FE directly.\nEvaluated across 13 frontier public time-series foundation models (TSFMs), CAFE reveals that existing models do not gain better representations with scale. Models trained on hundreds of billions of real observations lose to others a fraction of their size (Section 6.1).\nRather than reconstructing raw values, Saturn is a joint-embedding predictive architecture (JEPA) (LeCun, 2022) operating in latent space.\ntt"
+  },
+  {
+   "title": "SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.26043",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "We present SPECTRA, a stereo event camera driving dataset recorded with two event cameras, a stereo RGB pair, a 32-beam LiDAR and an RTK-aided GNSS/INS. A GPS-aligned 20 Hz trigger exposes the RGB cameras and is recorded by the event streams.\nDataset | Platform | Ev. | Frames | LiDAR | GNSS/INS | Depth | Mov. | Calib. | Duration | Size \n### 2.4 Limitations of existing datasets"
+  },
+  {
+   "title": "An Infrastructure Independent Autonomous Software Stack for Resilient Navigation in Connectivity-Denied Environments: AutoNav in B-L-U-E - License: arXiv",
+   "url": "https://arxiv.org/html/2612.09286v2",
+   "date": "2026-12-14T16:00:00+00:00",
+   "snippet": " GPS-based systems are vulnerable to signal disruptions leading to degraded performance,\nLocalization requirements | Sparse topometric map (OpenStreetMap), GPS used for initialization only; Wheel encoder and IMU odometry | Fully offline waypoint following with a roughly estimated start (heading tolerance <1 degree, radius tolerance <1.5 meters), LiDAR odometry | Fully offline waypoint following with a roughly estimated start (heading tolerance <4 degrees, radius tolerance <5 meters); LiDAR odometry "
+  },
+  {
+   "title": "AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System - 3 51.6",
+   "url": "https://arxiv.org/html/2611.32523v2",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "In this paper, we presented AirLeg, a VIL SLAM system for legged robots whose leg odometry is adapted to the real robot without ground truth or additional sensors. The leg odometry network is pre-trained in simulation,... in which the leg odometry helps refine the visual map through multi-sensor BA and the refined map in turn supervises the network,... a dual-window estimator fuses the adapted leg odometry with vision and the IMU,... legs, and IMU,"
+  },
+  {
+   "title": "AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System - II-C Imperative Learning",
+   "url": "https://arxiv.org/html/2611.32523v2",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "## IV Sim-to-Real Adaptation\nThese discrepancies can introduce systematic velocity errors that bias the leg odometry factors used in multi-sensor fusion and accumulate into odometry drift. We therefore adapt the simulation-pretrained network using real-world data to close this gap.\nA straightforward approach is to obtain camera poses or velocities from SLAM or structure from motion (SFM) and use these estimates as fixed pseudo labels. However, their accuracy depends on the quality of the visual observations.\nIntuitively,"
+  },
+  {
+   "title": "Learned VIO Needs an Anchor: Dual-Branch Visual-Inertial Odometry with Gated Physical Priors - 6 Discussion",
+   "url": "https://arxiv.org/html/2607.22123v2",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "DB-VIO anchors the slow errors of a learned network to physical estimates and lets learned gates weigh them per platform, giving the lowest errors among learned methods on a car, a micro aerial vehicle, and a handheld rig while running well above camera rate. Most work on learned VIO has improved how the network fuses its inputs, through attention, modality selection, or new temporal models....What the network lacks is information rather than capacity, and we see the scarcity of training data as the main factor."
+  },
+  {
+   "title": "HoloBrain-0.5 Technical Report - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2611.34449v3",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Our goal is to plan motion in a shared action space across embodiments, using the robot state, kinematic structure, and calibrated camera observations as inputs. Building on HoloBrain-0, we introduce three improvements....Second,...Third,\nVision-language-action (VLA) models ground visual observations and language instructions in executable robot actions, providing a scalable route toward general-purpose manipulation. Early large-scale systems established the value of vision-language pretraining and heterogeneous robot data Brohan et al. (2022);"
+  },
+  {
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.18627v2",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Specialist vision-language-action (VLA) models run fast on physical hardware [1, 2], but often break down when layouts, objects, or instructions shift [3]. By contrast,...Compact open-weight VLMs such as Qwen [10, 11] offer much lower serving cost, but still struggle on physical manipulation.\n.\nBecause ARI design spans discrete choices of primitive granularity and feedback schemas, this minimal-complete sweet spot forms an operating regime rather than a unique point."
+  },
+  {
+   "title": "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL - License: arXiv",
+   "url": "https://arxiv.org/html/2612.28005",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "In particular, vision-language-action (VLA) models [3, 4, 5, 6, 7, 8] are pretrained on large-scale data and provide a strong prior over a broad range of robot behaviors. The standard way to adapt such a model to a specific task is supervised fine-tuning based on expert demonstrations, which are usually collected by human operators.\nHowever,\n### III-B Vision-Language-Action Models\n the proprioceptive state of the robot,\n |"
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - License: arXiv",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "# Vision-Language-Action Models:\nThe term was introduced with RT-2 [1], which expressed robot actions as text tokens, co-fine-tuned a VLM on robot trajectories and web data, and showed emergent semantic generalisation.\n– Action output: how it turns vision-language features into motor commands, from discrete tokens to diffusion, flow matching and regression, usually as a chunk of future actions. – Intermediate predictions: what it predicts besides actions,...• Deployment: how it runs."
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Beyond Action Policies\nHowever, bridging both capabilities has remained elusive [69, 76]:...Vision-language-action (VLA) models [7, 47, 75, 5, 102] map visual observations and instructions directly to short-horizon action chunks.\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47]). Subsequent methods improved dexterity and inference efficiency through continuous diffusion,"
+  },
+  {
+   "title": "Panova 1.0: A Foundation Model for Panoramic Image Generation - License: arXiv",
+   "url": "https://arxiv.org/html/2612.26631",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Panobench scores eight objectives: global image-text alignment,\nMeanwhile,\nSpecifically,\nERP-aware and Detail-preserving Post-training....We then introduce two complementary post-training methods: Sphere-aware Detail LoRA enhances local detail representation, while Step- and Region-aware On-Policy Distillation (SR-OPD) enables the selective transfer of pretrained visual knowledge. Ablation studies validate the effectiveness of both methods, providing a post-training approach for better coordinating pretrained visual priors with spherical geometric constraints."
+  },
+  {
+   "title": "Panova 1.0: A Foundation Model for Panoramic Image Generation",
+   "url": "https://arxiv.org/abs/2612.26631",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "We present Panova 1.0, a foundation model for panoramic image generation, together with a framework for scalable data curation, ERP-aware post-training, and multidimensional evaluation. From 12,201,444 multi-source candidates, an ERP-aware pipeline selects approximately one million captioned training panoramas.... then add Sphere-aware Detail LoRA and Step- and Region-aware On-Policy Distillation (SR-OPD) so that pretrained visual detail can be transferred while better preserving spherical consistency."
+  },
+  {
+   "title": "1 Introduction - Full training and data-processing configurations are provided in the Supplementary Material",
+   "url": "https://arxiv.org/html/2612.26075",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "Full training and data-processing configurations are provided in the Supplementary Material.\nModels and comparisons....The training-free variant relies entirely on frozen pretrained weights, whereas the fully distilled StreamDuo undergoes optimization on StreamDuo 56K via LoRA updates to the language model. During inference, both 4B and 8B variants of StreamDuo process four recent frames alongside compact historical captions generated from up to 16 historical frames.\nWhen this distilled backbone is deployed with caption memory at inference,"
+  },
+  {
+   "title": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors - (8)",
+   "url": "https://arxiv.org/html/2612.28992v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Table 6 compares the documented task-specific resources. SelVA reports 179k videos drawn from a roughly 500-hour corpus, 41M task-trained parameters, and two stages totaling 75k updates (Lee et al., 2026).\nSelVA | SelFoley (CSIO) \nThe reported CSIO checkpoint uses cached encoder features after omitting 35 stems from 13 clips that lack one or more required embeddings. †Measured for 300 updates from cached features;"
+  },
+  {
+   "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation - History can also reveal motion cues that a single frame cannot capture",
+   "url": "https://arxiv.org/html/2612.29411",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Q2: Does observability-based data curation improve downstream imitation learning?\n##### Policy Training.\nWe fine-tune OpenPI policies (Intelligence et al., 2025) with LoRA adapters in the PaliGemma backbone and action expert. Within each task, we keep initialization and the number of policy updates fixed across subsets....Both variants use their auxiliary observations only for scoring. Detailed training settings are provided in Appendix A.1.π0.5\\pi_{0.5}"
+  }
+ ]
+}

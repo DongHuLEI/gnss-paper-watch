@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-20",
+ "model": "deepseek-flash",
+ "requests": {
+  "chat": 1,
+  "search": 6,
+  "fetch": 0
+ },
+ "successes": {
+  "chat": 1,
+  "search": 6,
+  "fetch": 0
+ },
+ "input_tokens": 10288,
+ "output_tokens": 5374,
+ "accounted_tokens": 15662,
+ "uncertain_reserved_tokens": 0,
+ "errors": [
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-20T02:59:52Z"
+  }
+ ],
+ "updated": "2026-12-20T02:59:52Z"
+}
