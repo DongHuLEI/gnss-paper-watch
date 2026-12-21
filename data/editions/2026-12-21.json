@@ -1,0 +1,521 @@
+{
+ "edition": {
+  "date": "2026-12-21",
+  "number": 37,
+  "title": "2026-12-21 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 6 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 6 篇，覆盖 时空预测与科学 AI、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Bayesian Physics-Informed Neural Networks in Fire Front Prediction"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Hyper-Dynamic Robot Manipulation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs"
+   }
+  ],
+  "stats": [
+   {
+    "value": "6",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "3",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-21T03:33:04Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.30068",
+   "slug": "arxiv-2612.30068",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics",
+    "edge"
+   ],
+   "date": "2026-12-18",
+   "updated": "2026-12-18",
+   "score": 76,
+   "domain_scores": {
+    "ml": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Bayesian Physics-Informed Neural Networks in Fire Front Prediction",
+   "title_en": "Bayesian Physics-Informed Neural Networks in Fire Front Prediction",
+   "authors": [
+    "Joel Janek Dabrowski",
+    "Dan Pagendam"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "neural network",
+    "prediction",
+    "uncertainty",
+    "physics-informed"
+   ],
+   "one_liner": "Physics-Informed Neural Networks (PINNs) are powerful black-box models that can be used to learn the dynamics of complex physical processes such as the spread of wildfires. Once t…",
+   "one_liner_en": "Physics-Informed Neural Networks (PINNs) are powerful black-box models that can be used to learn the dynamics of complex physical processes such as the spread of wildfires. Once t…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Physics-Informed Neural Networks (PINNs) are powerful black-box models that can be used to learn the dynamics of complex physical processes such as the spread of wildfires. Once these models are trained as Bayesian statistical models, they are useful as fast, approximate surrogate models that provide ensembles of predictions that aid in quantifying predictive uncertainty. Bayesian Physics Informed Neural Networks (B-PINNs) extend the PINN by introducing uncertainty around the neural network parameters and training the model using methods such as Variational Inference (VI). This makes B-PINNs appealing as components of Bayesian hierarchical models (BHMs) for better understanding the dynamics of wildfires, and in real-time data-assimilation pipelines for rapid response planning. In this work, we explore: (i) how a B-PINN can be trained to mimic the behavior of a commonly used physical model for wildfire spread; (ii) some best practice principles that one should adopt when building a B-PINN; and (iii) two useful B-PINN architectures for wildfires.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.30068",
+    "pdf": "https://arxiv.org/pdf/2612.30068"
+   },
+   "retrieved_at": "2026-12-21T03:29:10Z"
+  },
+  {
+   "id": "2612.29536",
+   "slug": "arxiv-2612.29536",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Hyper-Dynamic Robot Manipulation",
+   "title_en": "Hyper-Dynamic Robot Manipulation",
+   "authors": [
+    "Zhenyang Feng",
+    "Jimin Heo",
+    "Erik Sudderth",
+    "Unnat Jain"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "tags": [
+    "vision-language-action",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succee…",
+   "one_liner_en": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succee…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these tasks requires a similar process. However, manipulation is usually trained as one visuo-motor skill, by imitating demonstrations teleoperated by human experts. In hyper-dynamic tasks, the object moves at several meters per second, and the robot has a fraction of a second to react. A human expert teleoperating the robot cannot keep up, and the demonstrations miss much of the skill. We instead decouple visuo-motor learning, as people do. Until contact, the object's motion does not depend on the robot, so the robot learns these scene dynamics by watching. The robot then learns its actor dynamics by practice, with reinforcement learning in a physics simulator. Without demonstrations teleoperated by a human expert, our ExoDyn policy catches 65% of balls thrown from 6 meters away, blocks 80% of lightsaber swings, and completes 94% of handovers from a walking person, achieving better-than-teleoperation quality success. Vision-language-action models fall far behind on all three skills, and baseline RL policies trained on hand-designed physical parameters catch less than half as many balls. Project webpage: https://exodyn-robot.github.io/",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.29536",
+    "pdf": "https://arxiv.org/pdf/2612.29536"
+   },
+   "retrieved_at": "2026-12-21T03:29:10Z"
+  },
+  {
+   "id": "2612.30211",
+   "slug": "arxiv-2612.30211",
+   "domain": "training",
+   "domains": [
+    "training",
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-18",
+   "updated": "2026-12-18",
+   "score": 62,
+   "domain_scores": {
+    "embodied": 46,
+    "training": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+   "title_en": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+   "authors": [
+    "Tian Zhang",
+    "Jiachun Shi",
+    "Hongrui Ye",
+    "Yusen Wang",
+    "Zengmao Wang",
+    "Qingping Zheng",
+    "Kaixuan Zhou",
+    "Chen Zhao",
+    "Yu Wu",
+    "Yadong Shao",
+    "Honglin Li",
+    "Rui Huang",
+    "Tao Chen"
+   ],
+   "cats": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "tags": [
+    "fine-tuning",
+    "post-training"
+   ],
+   "one_liner": "Vision-Language-Action (VLA) models have emerged as a promising paradigm in trajectory planning for end-to-end autonomous driving, with post-training playing a key role in correct…",
+   "one_liner_en": "Vision-Language-Action (VLA) models have emerged as a promising paradigm in trajectory planning for end-to-end autonomous driving, with post-training playing a key role in correct…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-Language-Action (VLA) models have emerged as a promising paradigm in trajectory planning for end-to-end autonomous driving, with post-training playing a key role in correcting planning failures. However, its effectiveness is constrained by substantial computational overhead and the high cost of collecting additional long-tail failure data. To address these challenges, we propose R$^2$-VLA, the first framework for efficient trajectory optimization through Representation Repair on intermediate VLA features. It leverages failure cases solely from existing training data while keeping the vision-language model (VLM) and action head completely frozen. Specifically, we first develop a Contrastive Repair Consolidation (CRC) module to construct a bank of repair operators that capture shared patterns across scenes. These operators are derived from feature shifts obtained by contrasting the base VLA's failed trajectory predictions with corresponding ground-truth trajectories, using solely the existing training set. We then introduce Repair-Preview Routing (RPR), a lightweight routing network that selects an appropriate repair operator based on scene observations and trajectory previews. The selected operator is applied to the VLM representation, which is subsequently fed into the action head to generate the final trajectory. Extensive experiments on NAVSIM demonstrate that R$^2$-VLA boosts PDMS from 90.48 to 92.76 and ePDMS from 86.30 to 91.04, achieving an average gain of 47.9 points across 1,251 failure scenarios without fine-tuning either the VLM or the action head.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.30211",
+    "pdf": "https://arxiv.org/pdf/2612.30211"
+   },
+   "retrieved_at": "2026-12-21T03:29:10Z"
+  },
+  {
+   "id": "2612.23830",
+   "slug": "arxiv-2612.23830",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics"
+   ],
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow",
+   "title_en": "Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow",
+   "authors": [
+    "Dana Lavacot",
+    "Yuxuan Xu",
+    "Fanwei Kong"
+   ],
+   "cats": [
+    "physics.comp-ph",
+    "cs.LG",
+    "physics.flu-dyn",
+    "q-bio.QM"
+   ],
+   "tags": [
+    "uncertainty",
+    "physics-informed",
+    "spatiotemporal"
+   ],
+   "one_liner": "Fluid flows within moving and deforming biological structures play a critical role in physiological function. In cardiovascular systems, characterizing blood flow patterns provide…",
+   "one_liner_en": "Fluid flows within moving and deforming biological structures play a critical role in physiological function. In cardiovascular systems, characterizing blood flow patterns provide…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Fluid flows within moving and deforming biological structures play a critical role in physiological function. In cardiovascular systems, characterizing blood flow patterns provides insights into cardiac function and disease. While advances in medical imaging enable detailed characterization of patient-specific anatomy and motion, accurately and efficiently measuring the corresponding flow fields remains challenging. Computational fluid dynamics offers an alternative but requires hemodynamic boundary conditions that are often incompletely measured. Moreover, incomplete observations may not uniquely determine the underlying flow field, motivating a probabilistic approach to flow reconstruction. We present CardioFlowGen, a physics-informed generative framework that combines a common-template representation, conditional neural fields, and latent diffusion to learn distributions of spatiotemporal flow fields across moving and anatomically varying domains. During inference, sparse velocity measurements, moving-wall boundary conditions, and continuity constraints guide the generation of flow fields within unseen moving anatomies. Experiments in idealized blood vessels and realistic left ventricular anatomies demonstrate that our model enables the reconstruction of plausible full-cycle flow fields across varying deforming geometries. Physics and sparse velocity measurement guidance improve reconstruction accuracy, enhance consistency with physical constraints, and reduce variability among generated samples. Inference-time guidance also enables reconstruction under unseen wall motions and reduces uncertainty associated with unknown inlet conditions as additional measurements become available. These findings highlight the potential of physics-informed generative modeling for reconstructing cardiovascular flow fields from incomplete and uncertain observations.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.23830",
+    "pdf": "https://arxiv.org/pdf/2612.23830"
+   },
+   "retrieved_at": "2026-12-21T03:29:10Z"
+  },
+  {
+   "id": "2612.27334",
+   "slug": "arxiv-2612.27334",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+   "title_en": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+   "authors": [
+    "Naman Shah",
+    "Yejin Kim",
+    "Rohun Tripathi",
+    "Sumeet Batra",
+    "Xinyu Zhang",
+    "Tobias Jülg",
+    "Jason Lee",
+    "Jordi Salvador",
+    "Stone Tao",
+    "Yichen Wei",
+    "Alvaro Herrasti",
+    "Harikrishnan Seetharaman",
+    "Rose Hendrix",
+    "Benned Hedegaard",
+    "Dongwon Son",
+    "Wilbert Pumacay",
+    "Yiqing Xu",
+    "Winson Han",
+    "Haibo Zhao",
+    "Eli VanderBilt",
+    "Arth Shukla",
+    "Cornelius Braun",
+    "Yi Ru Wang",
+    "Ge Yan",
+    "Jesse Zhang",
+    "Max Argus",
+    "Florian Shkurti",
+    "Dieter Fox"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task str…",
+   "one_liner_en": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task str…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation benchmarks are reproducible, but they rarely provide large-scale training data or control over how that data is generated. This paper presents ToyBlocks, a simulation framework for contact-rich and non-prehensile manipulation of semantically annotated blocks, in which one symbolic task specification drives data generation, policy training, and evaluation. ToyBlocks generates verified long-horizon demonstrations without teleoperation by sequencing motion-planned and reinforcement-learned skills with a task and skill planner across hundreds of parallel environments, trains hierarchical and end-to-end policies on the resulting data, and evaluates them with predicate-based measures of success and partial progress. Because the same specification is available at evaluation time, ToyBlocks can withhold parts of the task space by construction and replace either level of a hierarchical policy with an oracle. We use ToyBlocks for five studies. They show that fine-tuned vision-language-action models generalize poorly to withheld workspace regions and stack heights, and that simple changes to the training data recover much of the lost success; that the failures of a hierarchical VLA can be attributed to its planner or to its controller; that a frontier model acting through ToyBlocks skills plans reliably but makes perceptual errors; that video world models predict block interactions better than latent ones; and that policies trained only on ToyBlocks data transfer to a physical robot zero-shot. We release all code, data, models, and training recipes.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.27334",
+    "pdf": "https://arxiv.org/pdf/2612.27334"
+   },
+   "retrieved_at": "2026-12-21T03:29:10Z"
+  },
+  {
+   "id": "2612.26645",
+   "slug": "arxiv-2612.26645",
+   "domain": "training",
+   "domains": [
+    "training",
+    "ml"
+   ],
+   "lenses": [
+    "physics",
+    "data-efficient"
+   ],
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "score": 47,
+   "domain_scores": {
+    "ml": 38,
+    "training": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "READit: Rapid and Efficient Attention-based Distillation for Irregularly Sampled Light Curves",
+   "title_en": "READit: Rapid and Efficient Attention-based Distillation for Irregularly Sampled Light Curves",
+   "authors": [
+    "Torsha Majumder"
+   ],
+   "cats": [
+    "astro-ph.IM"
+   ],
+   "tags": [
+    "distillation"
+   ],
+   "one_liner": "Next-generation surveys like the Vera C. Rubin Observatory (LSST) will generate petabytes of data over the next decade, producing tens of terabytes each night, yet self-supervised…",
+   "one_liner_en": "Next-generation surveys like the Vera C. Rubin Observatory (LSST) will generate petabytes of data over the next decade, producing tens of terabytes each night, yet self-supervised…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Next-generation surveys like the Vera C. Rubin Observatory (LSST) will generate petabytes of data over the next decade, producing tens of terabytes each night, yet self-supervised learning often demands prohibitive compute. We introduce READit, an attention-based foundation model optimized via student-teacher self-distillation for asynchronous, multi-band light curves. Pre-trained on $\\sim 2.1$ million Zwicky Transient Facility (ZTF) light curves, READit converges in 11 epochs ($\\approx 15$ GPU-hours), while controlled ablations confirm a $19.9\\times$ wall-clock speedup (95.0% compute reduction) over contrastive objectives. This design pairs Temporal Anchoring and hybrid multi-crop views with physics-informed augmentations, utilizing linear memory scaling to elevate representation quality. READit outperforms astronomical foundation models, general time-series architectures, and classical baselines on 12-class classification, while maintaining strong zero-leakage performance on the human-vetted StarEmbed catalog. Moreover, READit exhibits high low-data label efficiency, clusters unseen classes, and surpasses prior multi-band baselines in zero-shot and few-shot transfer to simulated LSST data (PLAsTiCC). Consequently, READit establishes a sustainable, \"Green AI\" foundation model for survey-scale time-domain discovery.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.26645",
+    "pdf": "https://arxiv.org/pdf/2612.26645"
+   },
+   "retrieved_at": "2026-12-21T03:29:10Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy. Yet the infrastructure and maintenance cost of RTK-GNSS make it difficult to scale to commercial deployment,\n and to warp the GNSS-retrieved map to RTK-level alignment accuracy.\nTo explicitly impose this structure,"
+  },
+  {
+   "title": "MoM: Metric World Mapping on Maps - While crowd-sourced platforms such as Mapillary [47] provide abundant real-world videos with SfM reconstructions at scale, their...",
+   "url": "https://arxiv.org/html/2612.28885",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": " their geo-registration relies on consumer-grade GPS tags that are severely corrupted by multipath errors and systematic offsets [71], which would inject offsets into the learned model.\nWe validate our pseudo ground truth on the survey-grade MPMP benchmark [47] with centimeter-level RTK ground truth. As shown in Fig. 3(a), fusing multiple frames rapidly reduces the median position error to sub-meter level, with multi-crop approaches converging substantially faster than front-facing alone.\nMap Tile Sampling.\n heading,"
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Time Series Forecasting\nWe present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another.\nCan a model learn enough about prediction across tasks to forecast a new series directly from its history, without estimating a new set of parameters?\n up to an additive constant,"
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - The generator follows three principles:",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "It substantially improves over TS-ICL v1, reducing the aggregate SQL by 9.5%, and remains competitive with recent forecasting foundation models (Figure 6; MASE results in Table 5).\n as illustrated by electricity prices conditioned on load and generation forecasts (Figure 7) and retail sales conditioned on promotions (Figure 8).\nChronos-2 | 0.467 | 0.395 | 0.348 | 0.290 | 0.054 "
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - Forecast horizons span 480 or 600 time steps in the medium-horizon configurations and 720 or 900 in the long-horizon configurati...",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We compare the zero-shot forecasting accuracy of TimeH2O-v1 and its smaller univariate variant, TimeH2O-v1-tiny, on both benchmarks (Table 1). The 5.8-million-parameter model reaches 45.5% skill on fev-bench, compared with 50.8% for the full model with 108.8 million parameters. On GIFT-Eval,\nLoss falls on 24 of those 28 tasks.\n## 7 Conclusion"
+  },
+  {
+   "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence - Together, these studies demonstrate the transfer of general FM capabilities through prompts, tools, numerical encoding, and ligh...",
+   "url": "https://arxiv.org/html/2612.28845v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "General TSFMs transfer sequence-learning principles from language FMs to numerical signals, learning temporal patterns without relying on linguistic knowledge. In power systems, they mainly forecast demand, renewable generation, and related variables when local training data are limited. A probabilistic forecaster estimates\nMoirai [33] extends masked-encoder pretraining toward universal probabilistic forecasting across varying frequencies and numbers of variables. Pretrained on the Large-scale Open Time Series Archive (LOTSA) with over 27 billion observations,"
+  },
+  {
+   "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence - Its compact discrete representation enables efficient transfer, although reliance on simulated pretraining data limits evidence ...",
+   "url": "https://arxiv.org/html/2612.28845v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Tyan-WP [42] extends Transformer-based forecasting with wind-specific representations for zero-shot probabilistic prediction at newly commissioned sites. Historical power and meteorological measurements are independently patched and combined with calendar embeddings and static geographical attributes, including terrain and ecoregion.... and CRPS by 22.2% on 127 in-domain sites relative to the best general TSFM for each metric,\nA regime-aware sparse MoE replaces dense feed-forward layers to learn distinct operating patterns,\n probabilistic aggregation,\n respectively,"
+  },
+  {
+   "title": "AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System - 3 51.6",
+   "url": "https://arxiv.org/html/2611.32523v2",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "In this paper, we presented AirLeg, a VIL SLAM system for legged robots whose leg odometry is adapted to the real robot without ground truth or additional sensors. The leg odometry network is pre-trained in simulation,... in which the leg odometry helps refine the visual map through multi-sensor BA and the refined map in turn supervises the network,... a dual-window estimator fuses the adapted leg odometry with vision and the IMU,... legs, and IMU,"
+  },
+  {
+   "title": "AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System - II-C Imperative Learning",
+   "url": "https://arxiv.org/html/2611.32523v2",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "## IV Sim-to-Real Adaptation\nThese discrepancies can introduce systematic velocity errors that bias the leg odometry factors used in multi-sensor fusion and accumulate into odometry drift. We therefore adapt the simulation-pretrained network using real-world data to close this gap.\nA straightforward approach is to obtain camera poses or velocities from SLAM or structure from motion (SFM) and use these estimates as fixed pseudo labels. However, their accuracy depends on the quality of the visual observations.\nIntuitively,"
+  },
+  {
+   "title": "MoM: Metric World Mapping on Maps - Window-AUC [%]↑\\uparrow ATE [m]↓\\downarrow",
+   "url": "https://arxiv.org/html/2612.28885",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "IMU.\nGPS. With GPS, we model its position as a unary factor weighted by its reported accuracy. To prevent multipath errors from corrupting tracking, we formulate it as a max-mixture with a null hypothesis to reject outliers.\n1 and 2, our method can take additional sensors:\nHowever, in such scenarios, GNSS signals are rarely corrupted by urban multipath errors and can be readily integrated. Furthermore, our system still exhibits vertical drift without loop closure.\n gravity-aligned,"
+  },
+  {
+   "title": "Synchronous Observer Design for Landmark-Inertial SLAM with Intermittent GNSS Measurements - (15)",
+   "url": "https://arxiv.org/html/2604.05156v2",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "nkp2q+kxe−2qTτ≤\\displaystyle\\frac{nk_{p}}{2q}+k_{x}e^{-2qT}\\tau\\leq | sx(0)≤nkp+kx2q,\\displaystyle s_{x}(0)\\leq\\frac{nk_{p}+k_{x}}{2q}, | (17) \nThe translation error\n is globally exponentially stable to zero.VE¯V_{\\bar{E}}\nThe rotation error\n###### Proof:\nWith |"
+  },
+  {
+   "title": "Synchronous Observer Design for Landmark-Inertial SLAM with Intermittent GNSS Measurements - the set of VE¯≡0V_{\\bar{E}}\\equiv 0 rotations 180∘180^{\\circ} is a two-dimensional submanifold of {tr(RE¯)=−1}\\{\\operatorname{tr...",
+   "url": "https://arxiv.org/html/2604.05156v2",
+   "date": "2026-12-15T16:00:00+00:00",
+   "snippet": "\\mathrm{s},...g|\nThis paper presented a novel synchronous observer design for Landmark-inertial SLAM aided with GNSS position measurements. In the standard inertial SLAM problem with only landmark measurements,... necessitating the addition of GNSS position measurements to make the entire system observable. The measurement model of GNSS signals also explicitly considered intermittency, which is a significant theoretical and practical challenge to observer design. We exploited the modularity of synchronous observers to develop correction terms individually before adding them together,"
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Beyond Action Policies\nAn alternative route starts from vision-language models that already reason, equipping them to perceive camera views, interpret physical feedback, and operate robots across multi-turn closed loops. Exemplified by frontier proprietary models such as GPT-6 Astra [71, 116], this direction opens a third paradigm beyond action policies:\n online reasoning,\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47])."
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - Object-Relative 3D Trajectory Modeling.",
+   "url": "https://arxiv.org/html/2612.28879",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": " native 3D grounding retains 61.6% on PRO and 71.8% on Plus (75.4% overall) alongside higher canonical-view and background fit (92.8% vs. 86.0% on LIBERO, and 87.5% vs. 67.5% on Plus-BG; Table 9, top).\n yet remains bounded by autoregressive latency on high-speed dynamic tasks (e.g., catching) [19, 33],"
+  },
+  {
+   "title": "Visual Thought Action Model Grounding Video Foundation Models for Generalizable Robot Manipulation - VTA inherits multimodal in-context learning from its pretrained video foundation model without ICL-specific robot training (Sect...",
+   "url": "https://arxiv.org/html/2612.19032v2",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": " VTA amortizes the computational cost of visual conditioning over the execution of an entire semantic event. During execution within an event,\nVideo similarity can register differences in grasp alignment and object motion even when two attempts both receive zero task reward. In the rollout shown after video-guided refinement, the gripper secures the disk with a centered grasp and places it on the target mat to complete.8÷2=48\\div 2=4\nOur findings suggest a promising division of learning:\nAccepted;"
+  },
+  {
+   "title": "Visual Thought Action Model Grounding Video Foundation Models for Generalizable Robot Manipulation - License: arXiv",
+   "url": "https://arxiv.org/html/2612.19032v2",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution.\n grasp strategy,\nRather than directly executing the decoded actions,\n the imagined interactions can provide dense video-based reward guidance for reinforcement learning [21] or be paired with IDM-decoded actions to synthesize demonstrations for offline training [35, 81].\nAt runtime,"
+  },
+  {
+   "title": "CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2610.40799v3",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "CaPtain-Harness exposes only low-level perception, measurement, and guarded-motion primitives, returns a text receipt after every call, and is shared across five simulated benchmarks and a real robot.\nMulti-turn RL with a physics critic then refines the agent from its own interactions, building on streaming RL [26] and asymmetric actor-critic training [62]. The critic reads the simulator’s privileged physical state and credits each request by how much it changes the predicted probability of success,\n,"
+  },
+  {
+   "title": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors - (8)",
+   "url": "https://arxiv.org/html/2612.28992v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Table 6 compares the documented task-specific resources. SelVA reports 179k videos drawn from a roughly 500-hour corpus, 41M task-trained parameters, and two stages totaling 75k updates (Lee et al., 2026).\nSelVA | SelFoley (CSIO) \nThe reported CSIO checkpoint uses cached encoder features after omitting 35 stems from 13 clips that lack one or more required embeddings. †Measured for 300 updates from cached features;"
+  },
+  {
+   "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation - History can also reveal motion cues that a single frame cannot capture",
+   "url": "https://arxiv.org/html/2612.29411",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Q2: Does observability-based data curation improve downstream imitation learning?\n##### Policy Training.\nWe fine-tune OpenPI policies (Intelligence et al., 2025) with LoRA adapters in the PaliGemma backbone and action expert. Within each task, we keep initialization and the number of policy updates fixed across subsets....Both variants use their auxiliary observations only for scoring. Detailed training settings are provided in Appendix A.1.π0.5\\pi_{0.5}"
+  },
+  {
+   "title": "View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound - Class Precision Recall / Sensitivity Specificity F1",
+   "url": "https://arxiv.org/html/2612.28165",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "LoRA did not improve the three metric means in the progressive sequence, although a separate comparison with the same-view CutMix showed a higher mean Macro-F1 with LoRA. These observations indicate configuration-dependent performance differences across the segmentation and classification tasks.\n gestational ages,\n- [20] E. J. Hu, Y. Shen, P. Wallis, Z. Allen-Zhu, Y. Li, S. Wang, L. Wang, and W. Chen (2022) LoRA:"
+  },
+  {
+   "title": "G$^3$-LoRA: Organizing Reward-Weighted Video Data with Gradient-Guided Grouped LoRA",
+   "url": "https://arxiv.org/abs/2609.35189v2",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We study this problem in text-to-video post-training, where VBench2.0 dimensions define data buckets and an external multimodal reward pipeline assigns sample weights. We propose G^3\n and consolidates them into one adapter by weight merging followed by on-policy distillation.... the merged grouped adapter raises the mean score over 17 VBench2.0 dimensions from 46.99 under joint reward-weighted LoRA training to 48.18,... and raw-gradient partitions trained with the same pipeline,"
+  },
+  {
+   "title": "G3-LoRA: Organizing Reward-Weighted Video Data with Gradient-Guided Grouped LoRA - License: arXiv",
+   "url": "https://arxiv.org/html/2609.35189v2",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": " and consolidates them into one adapter by weight merging followed by on-policy distillation.\nFirst, G3-LoRA improves over joint training on two models.\nThe training videos are generated by the base model itself, so the set is a self-generated improvement pool rather than a separately collected video corpus. A sample K=17K=17 contains a video x=(v,p,c,w)x=(v,p,c,w), its prompt vv, its category pp, and a scalar reward weight cc."
+  }
+ ]
+}
