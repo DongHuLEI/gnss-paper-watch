@@ -1,0 +1,663 @@
+{
+ "edition": {
+  "date": "2026-12-22",
+  "number": 38,
+  "title": "2026-12-22 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 9 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 9 篇，覆盖 GNSS 高精度定位、电离层与空间天气、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "gnss",
+    "title": "GNSS 高精度定位 · 1 篇",
+    "text": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution"
+   },
+   {
+    "domain": "iono",
+    "title": "电离层与空间天气 · 2 篇",
+    "text": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift"
+   }
+  ],
+  "stats": [
+   {
+    "value": "9",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "5",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-22T05:15:38Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.31978",
+   "slug": "arxiv-2612.31978",
+   "domain": "gnss",
+   "domains": [
+    "gnss",
+    "perception"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-19",
+   "updated": "2026-12-19",
+   "score": 69,
+   "domain_scores": {
+    "gnss": 69,
+    "perception": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution",
+   "title_en": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution",
+   "authors": [
+    "Fei Yin",
+    "Liang Chen",
+    "Jingbin Liu",
+    "Xiaodong Gong",
+    "Ruizhi Chen"
+   ],
+   "cats": [
+    "cs.IT",
+    "eess.SP"
+   ],
+   "tags": [
+    "ambiguity resolution",
+    "beidou",
+    "integrity"
+   ],
+   "one_liner": "Fixing the integer carrier-phase ambiguities gives centimeter-level positions, but a wrong fix biases them without warning. Safety-critical users therefore need an acceptance test…",
+   "one_liner_en": "Fixing the integer carrier-phase ambiguities gives centimeter-level positions, but a wrong fix biases them without warning. Safety-critical users therefore need an acceptance test…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Fixing the integer carrier-phase ambiguities gives centimeter-level positions, but a wrong fix biases them without warning. Safety-critical users therefore need an acceptance test whose failure rate provably stays below a budget, typically $10^{-7}$ to $10^{-9}$. The failure rate of the difference test (DT) and ratio test (RT) cannot be proven to stay below the budget. Conversely, existing provable tests build on integer bootstrapping and lose part of the success rate. Moreover, these guarantees assume a correct covariance, and overbounding it is known to protect only the computed success rate. To address these problems, we propose a method to compute provable DT and RT thresholds, making these tests provable for the first time. Each failure rate is bounded by a sum of closed-form probabilities, one per nonzero lattice vector. However, only terms within a radius are summed exactly, and the infinite remainder is bounded by a product of one-dimensional theta functions. Inverting this bound gives the threshold of each epoch. We also prove that the DT threshold keeps its guarantee under covariance overbounding. In 108 simulated GPS, Galileo and BeiDou geometries, the DT bound was nearly tight down to $10^{-9}$ in three of four strong models. At $10^{-9}$, the provable DT exceeded the success rate of the best bootstrap-based test by 3-25 percentage points on average. On 69,110 epochs of four real baselines, including dual-frequency and dual-system models, the ranking was the same. Overall, if the noise model is overbounded, the DT can guarantee the budget with a high success rate.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.31978",
+    "pdf": "https://arxiv.org/pdf/2612.31978"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  },
+  {
+   "id": "2612.31844",
+   "slug": "arxiv-2612.31844",
+   "domain": "iono",
+   "domains": [
+    "iono"
+   ],
+   "lenses": [],
+   "date": "2026-12-19",
+   "updated": "2026-12-19",
+   "score": 76,
+   "domain_scores": {
+    "iono": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0",
+   "title_en": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0",
+   "authors": [
+    "Sharad C. Tripathi",
+    "Haris Haralambous"
+   ],
+   "cats": [
+    "astro-ph.SR",
+    "astro-ph.EP",
+    "physics.space-ph"
+   ],
+   "tags": [
+    "ionosphere",
+    "ionospheric",
+    "tec",
+    "gnss"
+   ],
+   "one_liner": "The 1 February 2026 GOES-18 X8.1/X8.3 solar flare (23:57:49 UTC peak) produced altitude-stratified perturbations across the sunlit ionosphere. Using global GNSS detrended TEC (dTE…",
+   "one_liner_en": "The 1 February 2026 GOES-18 X8.1/X8.3 solar flare (23:57:49 UTC peak) produced altitude-stratified perturbations across the sunlit ionosphere. Using global GNSS detrended TEC (dTE…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "The 1 February 2026 GOES-18 X8.1/X8.3 solar flare (23:57:49 UTC peak) produced altitude-stratified perturbations across the sunlit ionosphere. Using global GNSS detrended TEC (dTEC) grids (3,912 Japan and 750 Australia peak cells), 18 ionosondes, and NOAA D-RAP 2.0, we quantify this response. Thermospheric EUV photoionization drove prompt dayside SITEC with net surges of +1.15 TECU over Japan (flare-excluded: +0.68 +/-0.09 TECU), +1.47 TECU over Australia (+1.04 +/- 0.12 TECU), and +1.76 TECU mean (raw peak +2.19 TECU) over the South Pacific. Artifact-free detrending gives a surge ratio $R_{\\mathrm{obs}} \\approx$ 1.51-1.53 vs. geometric $R_{\\mathrm{geom}} \\approx 1.86$, a 22-23% higher yield per $\\cosχ$ over Japan (vs. 41-8% from centered moving averages), consistent with winter [O]/[N2], EIA proximity, local-time background, magnetic inclination, and neutral-wind dynamo transport. Mesospheric soft X-rays caused complete HF blackouts for $χ\\le 40.1^\\circ$ (none at four Antarctic sites) and Chapman scaling $Δ(f_{\\min}^2) \\propto (\\cosχ)^{0.55}$ ($R^2 = 0.51$; linear $Δf_{\\min}$: exponent 0.33, $R^2 = 0.41$). D-RAP 2.0's 34.1-34.2 MHz subsolar HAF captures low-frequency blackouts (2.7 MHz at 45 dB two-way), but its $f^{-1.5}$ roll-off underestimates 5-12 MHz loss. Its $(\\cosχ)^{0.75}$ scaling underpredicts $χ=$ 60-85$^\\circ$ attenuation by 1.5-4.0x (3.5-4.6 dB at 5 MHz, 1.3-1.6 dB at 10 MHz; observed $f_{\\min}$ exceeds 45 dB predictions by 3.0-7.1 MHz). Its $τ= 0$ formulation omits sluggishness lags (within +/-2.5 min cadence), recombination tails, and a secondary X2.9 flare. Transfer-function modeling shows the global post-flare negative dTEC trough (-0.80 to -1.80 TECU) is mainly a centered moving-average artifact ($R^2 =$ 0.92-0.94), without excluding weaker physical perturbations (recombination, AGWs, or drifts).",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.31844",
+    "pdf": "https://arxiv.org/pdf/2612.31844"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  },
+  {
+   "id": "2612.32457",
+   "slug": "arxiv-2612.32457",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-19",
+   "updated": "2026-12-19",
+   "score": 61,
+   "domain_scores": {
+    "perception": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References",
+   "title_en": "Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References",
+   "authors": [
+    "Jiahe Cui",
+    "Shuyao Shi",
+    "Yuze He",
+    "Zhenchao Ouyang",
+    "Jianwei Niu",
+    "Guoliang Xing"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "factor graph",
+    "slam",
+    "localization"
+   ],
+   "one_liner": "Visual SLAM is a promising approach for localization and mapping in autonomous driving using cost-effective visual sensors. However, existing visual SLAM frameworks suffer from su…",
+   "one_liner_en": "Visual SLAM is a promising approach for localization and mapping in autonomous driving using cost-effective visual sensors. However, existing visual SLAM frameworks suffer from su…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Visual SLAM is a promising approach for localization and mapping in autonomous driving using cost-effective visual sensors. However, existing visual SLAM frameworks suffer from substantial cumulative drift in real-world driving scenarios. In this paper, we propose VI-SLAM, a system that leverages distributed intelligent roadside infrastructure to achieve high-precision localization and globally consistent mapping for autonomous vehicles. VI-SLAM utilizes scene measurements from infrastructure nodes as global references to correct errors in the locally constructed vehicle map. To handle the non-uniform deformation caused by cumulative drift, VI-SLAM employs a novel elastic point cloud registration method that independently optimizes different parts of the local map for precise alignment with the infrastructure measurement. A lightweight factor graph optimization further corrects the vehicle trajectory and reconstructs the consistent global map. To address gaps in infrastructure coverage, VI-SLAM incorporates a cloud layer that aggregates corrected maps from prior vehicle trips and delivers compact backup references when infrastructure is unavailable or alignment is low-confidence. We implement VI-SLAM on real-world infrastructure testbeds and three vehicle platforms, and collect a dataset covering 17.6 km of driving trajectories with 44 infrastructure nodes across five road scenarios. Extensive evaluations show that VI-SLAM achieves decimeter-level localization and mapping accuracy with consumer-grade cameras across diverse scenarios, and the cloud layer maintains comparable accuracy where infrastructure is unavailable. A video demo is available at https://youtu.be/DMVpokZMNzQ.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.32457",
+    "pdf": "https://arxiv.org/pdf/2612.32457"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  },
+  {
+   "id": "2612.30686",
+   "slug": "arxiv-2612.30686",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-18",
+   "updated": "2026-12-18",
+   "score": 61,
+   "domain_scores": {
+    "embodied": 61,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models",
+   "title_en": "Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models",
+   "authors": [
+    "Bofang Jia",
+    "Kai Tang",
+    "Yingqi Zheng",
+    "Wei Xiao",
+    "Haichao Liu",
+    "Zhenyu Wu",
+    "Xinyang Song",
+    "Yuquan Xue",
+    "Ziwei Wang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Flow-based Vision-Language-Action (VLA) policies generate robot actions through a source-to-action process under multimodal conditioning, with the source distribution determining…",
+   "one_liner_en": "Flow-based Vision-Language-Action (VLA) policies generate robot actions through a source-to-action process under multimodal conditioning, with the source distribution determining…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Flow-based Vision-Language-Action (VLA) policies generate robot actions through a source-to-action process under multimodal conditioning, with the source distribution determining the initial states of generation. Although conditioned-source methods replace a fixed Gaussian with a context-dependent distribution, standard imitation supervises each source-to-action path independently and does not explicitly compare candidate starts under the same generation process. We therefore introduce Flow-GRO, a conditioned-source action head that separates source prediction from action conditioning and compares candidate starts through their terminal actions. Linear path-state matching jointly trains the conditional source distribution and the source-to-action process, while Group-Relative Optimization (GRO) forms paired candidates around the predicted source mean and converts their relative terminal-action errors into group-relative weights for a source-mean update. Action Positional Embedding (APOS) and Action Self-Attention (ASA) support action modeling, while Attention Memory provides recent history only through the action condition. Candidate groups are used only during training, whereas inference follows a single deterministic source-to-action path. We evaluate our model on both simulation benchmarks and real-world scenarios, where it shows significant promise in long-horizon manipulation, training efficiency, and multi-task deployment on real robots.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.30686",
+    "pdf": "https://arxiv.org/pdf/2612.30686"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  },
+  {
+   "id": "2612.31817",
+   "slug": "arxiv-2612.31817",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-19",
+   "updated": "2026-12-19",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+   "title_en": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+   "authors": [
+    "Soheyl Massoudi",
+    "Nathan Corecco",
+    "Grégory Duthé",
+    "Mark Fuge"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "tags": [
+    "lora",
+    "fine-tuning",
+    "evaluation"
+   ],
+   "one_liner": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space pro…",
+   "one_liner_en": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space pro…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from scratch, but effectively corrects catastrophic fine-tuning drift on 4B, 8B, and 27B models, reducing general-text KL drift by up to 94% while maintaining task accuracy. Auditing these runs shows that independent agent runs converge on the same closed-form operator on the LoRA input factor, which we formalize as Contrastive Covariance Filtering (CCF). Using domain and general activation covariances from a single forward pass, CCF computes a closed-form filter that retains domain behavior while suppressing general drift in minutes on one GPU without retraining. We evaluate CCF across three domains and three seeds each: programmatic CAD on 4B-27B models, MetaMathQA math on Llama-3.2-1B, and Dolly-15k safety on Qwen3.5-4B. Compared to WiSE-FT, CCF achieves up to 17.9x lower KL at higher CAD accuracy and 93% less WikiText-2 forgetting on math. On safety, it restores HEx-PHI alignment from 46.7% to 95.3%, and across benchmarks it outperforms Safe LoRA and training-time subspace baselines.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.31817",
+    "pdf": "https://arxiv.org/pdf/2612.31817"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  },
+  {
+   "id": "2612.32261",
+   "slug": "arxiv-2612.32261",
+   "domain": "iono",
+   "domains": [
+    "iono",
+    "gnss",
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-19",
+   "updated": "2026-12-19",
+   "score": 61,
+   "domain_scores": {
+    "gnss": 53,
+    "iono": 61,
+    "perception": 38
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase",
+   "title_en": "Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase",
+   "authors": [
+    "Daiki Niimi",
+    "Taro Suzuki",
+    "Junichi Meguro",
+    "Yoshiharu Amano"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "ionosphere",
+    "ionospheric",
+    "gnss"
+   ],
+   "one_liner": "This paper proposes Relative-PPP, a real-time trajectory estimation method using time-differenced carrier phase (TDCP) measurements from a single global navigation satellite syste…",
+   "one_liner_en": "This paper proposes Relative-PPP, a real-time trajectory estimation method using time-differenced carrier phase (TDCP) measurements from a single global navigation satellite syste…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "This paper proposes Relative-PPP, a real-time trajectory estimation method using time-differenced carrier phase (TDCP) measurements from a single global navigation satellite system (GNSS) receiver. Precise point positioning (PPP) requires a long convergence period for centimeter-level absolute positioning, whereas TDCP provides precise relative displacements without initial convergence. However, accumulating TDCP-derived displacements leads to drift over time, while cycle slips can significantly degrade trajectory estimation accuracy. Relative-PPP compensates for ionospheric and tropospheric delays and satellite orbit and clock errors using error-compensated ionosphere-free TDCP (EC-IF-TDCP), enabling accurate long-interval constraints in factor graph optimization to suppress drift. Furthermore, a two-dimensional factor combining EC-IF-TDCP and geometry-free TDCP enables frequency-specific cumulative cycle slip estimation without discarding affected observations. Evaluation using five publicly available unmanned aerial vehicle (UAV) flight datasets lasting approximately 20--30 min each demonstrates maximum 3D relative position errors below 0.18 m.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.32261",
+    "pdf": "https://arxiv.org/pdf/2612.32261"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  },
+  {
+   "id": "2612.33696",
+   "slug": "arxiv-2612.33696",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-20",
+   "updated": "2026-12-20",
+   "score": 47,
+   "domain_scores": {
+    "perception": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera",
+   "title_en": "MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera",
+   "authors": [
+    "Qing Cheng",
+    "Binyu Fang",
+    "Clemens Heckmann",
+    "Julian J. Zirbel",
+    "Aymeric Fleith",
+    "Daniel Cremers",
+    "Niclas Zeller"
+   ],
+   "cats": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "tags": [
+    "slam"
+   ],
+   "one_liner": "Metric scale is what monocular SLAM lacks, and the usual remedy requires a second device. A focused plenoptic camera delivers images and decoded metric depth maps, yet the systems…",
+   "one_liner_en": "Metric scale is what monocular SLAM lacks, and the usual remedy requires a second device. A focused plenoptic camera delivers images and decoded metric depth maps, yet the systems…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Metric scale is what monocular SLAM lacks, and the usual remedy requires a second device. A focused plenoptic camera delivers images and decoded metric depth maps, yet the systems built on it stop at sparse odometry, and Gaussian splatting SLAM, which delivers dense and renderable maps, has no metric scale from a single camera. We present MPGS-SLAM, the first online metric Gaussian splatting SLAM for a single focused plenoptic camera. The plenoptic depth enters a metric bundle adjustment, a learned dense bundle adjustment with the depth as metric anchors, so poses and map are metric in every stage, and one scale per keyframe stops the depth's errors from bending the trajectory. This holds only if the depth's error is treated by its structure rather than as noise, so we model it hierarchically: a systematic bias calibrated once per camera, a per-frame scale error removed online by metric scale alignment while the prior's absolute scale is kept, and per-pixel noise entered as a weight. Guarded bundle-adjustment steps keep tracking stable on fast and low-texture stretches, where the image offers little to match and the depth few anchors. On LiFMCR, MPGS-SLAM lowers the metric trajectory error against the plenoptic odometry PRISM-VO from 84.86 to 7.06 mm, and from 413.97 to 11.55 mm on hard sequences, and it carries over to the SSPVO dataset. We also introduce LiFLab, to our knowledge the first dataset on which the depth of a plenoptic SLAM map can be evaluated against a reference depth sensor. On its four recordings MPGS-SLAM has the lowest trajectory error and the lowest depth error without scaling.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.33696",
+    "pdf": "https://arxiv.org/pdf/2612.33696"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  },
+  {
+   "id": "2612.32974",
+   "slug": "arxiv-2612.32974",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20",
+   "score": 55,
+   "domain_scores": {
+    "embodied": 55,
+    "training": 39
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
+   "title_en": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
+   "authors": [
+    "Yansong Lin",
+    "Zheng Zhou",
+    "Jielei Wang",
+    "Guoming Lu"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "manipulation"
+   ],
+   "one_liner": "Vision-language models (VLMs) excel at 2D visual grounding, yet locating an object in an image does not tell a robot where to position its gripper in 3D. Existing approaches often…",
+   "one_liner_en": "Vision-language models (VLMs) excel at 2D visual grounding, yet locating an object in an image does not tell a robot where to position its gripper in 3D. Existing approaches often…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language models (VLMs) excel at 2D visual grounding, yet locating an object in an image does not tell a robot where to position its gripper in 3D. Existing approaches often incur substantial post-training costs or inference latency from repeated visual queries. We propose Free-RUA, a training-free robot-use agent for action-conditioned 3D grounding. A frozen VLM predicts the action, target, and geometry class. Based on these predictions, a controller decides whether to inspect the target, refine an image point, or use the available depth. The controller offsets measured surface points to compute 3D waypoints and adjusts them using execution feedback. On LIBERO, Free-RUA with Qwen3.8-27B achieves a success rate comparable to that of a strong post-trained agent while reducing mean episode time by 31.7%. On LIBERO-PRO Object, Free-RUA achieves at least 80% success with both Qwen and InternVL without further adaptation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.32974",
+    "pdf": "https://arxiv.org/pdf/2612.32974"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  },
+  {
+   "id": "2612.30441",
+   "slug": "arxiv-2612.30441",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-18",
+   "updated": "2026-12-18",
+   "score": 68,
+   "domain_scores": {
+    "training": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "FALQON-AMP: Noise Injection for Automatic MXFP8/NVFP4 Mixed-Precision in Fused LoRA",
+   "title_en": "FALQON-AMP: Noise Injection for Automatic MXFP8/NVFP4 Mixed-Precision in Fused LoRA",
+   "authors": [
+    "Myeonghwan Ahn",
+    "Sungjoo Yoo"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "parameter-efficient",
+    "lora",
+    "fine-tuning",
+    "benchmark"
+   ],
+   "one_liner": "Parameter-efficient fine-tuning (PEFT) methods have been introduced, including FALQON, which employs fused math and per-tensor FP8 matrix multiplication for efficient PEFT. In thi…",
+   "one_liner_en": "Parameter-efficient fine-tuning (PEFT) methods have been introduced, including FALQON, which employs fused math and per-tensor FP8 matrix multiplication for efficient PEFT. In thi…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Parameter-efficient fine-tuning (PEFT) methods have been introduced, including FALQON, which employs fused math and per-tensor FP8 matrix multiplication for efficient PEFT. In this paper, we extend FALQON to per-layer mixed-precision over MXFP8 and NVFP4 formats. We first present a framework that supports MXFP8 and NVFP4, and study its properties to suggest a strong baseline: MXFP8 Fprop, NVFP4 Dgrad and BF16 Wgrad. We then introduce noise injection as a proxy for automating mixed-precision selection on top of the framework, and show that it enables an efficient and consistent search over the per-layer Fprop datatype. The proposed method requires a single additional fine-tuning run with noise injection, costing $1.16\\text{--}1.19\\times$ a plain fine-tuning run of the same length, paid once per (model, dataset) pair. The following mixed-precision training achieves up to $2.06\\times$ speedup over QLoRA and 25% less GPU memory than the strong baseline, with benchmark results within the variance of uniform-precision counterparts.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.30441",
+    "pdf": "https://arxiv.org/pdf/2612.30441"
+   },
+   "retrieved_at": "2026-12-22T05:11:13Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution - The overbounding factor must therefore be determined from the tails of independent data, for example with Gaussian-mixture overb...",
+   "url": "https://arxiv.org/html/2612.31978v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "### 6 Conclusions\nThe resulting DT and RT thresholds satisfy as a theorem under the Gaussian model, and for the DT the guarantee survives any overbounding of the covariance. Importance sampling showed that the bound is nearly tight down to PF≤P¯FP_{\\mathrm{F}}\\leq\\bar{P}_{\\mathrm{F}} in three of the four strong models....For high-integrity ambiguity resolution, the DT can thus meet the target provably and still achieve a high success rate.\nAA□\\square"
+  },
+  {
+   "title": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution - 10.1002/navi.71",
+   "url": "https://arxiv.org/html/2612.31978v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "- Wang et al. (2017) Wang L, Feng Y, Guo J (2017) Reliability control of single-epoch RTK ambiguity resolution. GPS Solut 21(2):591–604.\n- Zhang and Wang (2024) Zhang W, Wang J (2024) GNSS PPP-RTK: integrity monitoring method considering wrong ambiguity fixing. GPS Solut 28(1):30. 10.1007/s10291-023-01572-9"
+  },
+  {
+   "title": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution - WTZR–WTZZ WTZZ–WTZA WTZR–WTZA GOPE–GOP6",
+   "url": "https://arxiv.org/html/2612.31978v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "The targets set upper limits of 605, 60 and 6 failures for these epochs....With the 10−610^{-6} cutoff, their only wrong fix was one GE1 epoch on WTZZ–WTZA, accepted by IAB and GIAB at 10∘10^{\\circ} and 10−310^{-3} and by model-driven IB fixing at 10−210^{-2}. Figure 8 therefore omits the strong models with this cutoff.\n### 5 Discussion"
+  },
+  {
+   "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment - License: CC BY-NC-ND 4.0",
+   "url": "https://arxiv.org/html/2612.12930v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization.\n which is conventionally obtained from Real-Time Kinematic GNSS (RTK-GNSS) with centimeter-level accuracy. Yet the infrastructure and maintenance cost of RTK-GNSS make it difficult to scale to commercial deployment,\n and to warp the GNSS-retrieved map to RTK-level alignment accuracy.\nTo explicitly impose this structure,"
+  },
+  {
+   "title": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution - μ∗=min{μ≥0:U¯DT(μ)≤P¯F}",
+   "url": "https://arxiv.org/html/2612.31978v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "###### Theorem 1.\nBy Lemmas 1–3,, and likewise for the RT. ∎PF(μ∗)≤UDT(μ∗)≤U¯DT(μ∗)≤P¯FP_{\\mathrm{F}}(\\mu^{\\ast})\\leq U_{\\mathrm{DT}}(\\mu^{\\ast})\\leq\\bar{U}_{\\mathrm{DT}}(\\mu^{\\ast})\\leq\\bar{P}_{\\mathrm{F}}\nThe guarantee of the theorem is not affected, because it rests on the bound."
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "Time Series Forecasting\nWe present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another.\nCan a model learn enough about prediction across tasks to forecast a new series directly from its history, without estimating a new set of parameters?\n up to an additive constant,"
+  },
+  {
+   "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification - The generator follows three principles:",
+   "url": "https://arxiv.org/html/2612.13610v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "It substantially improves over TS-ICL v1, reducing the aggregate SQL by 9.5%, and remains competitive with recent forecasting foundation models (Figure 6; MASE results in Table 5).\n as illustrated by electricity prices conditioned on load and generation forecasts (Figure 7) and retail sales conditioned on promotions (Figure 8).\nChronos-2 | 0.467 | 0.395 | 0.348 | 0.290 | 0.054 "
+  },
+  {
+   "title": "TimeH2O: A Foundation Model for Time Series Forecasting - Forecast horizons span 480 or 600 time steps in the medium-horizon configurations and 720 or 900 in the long-horizon configurati...",
+   "url": "https://arxiv.org/html/2612.13597v1",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We compare the zero-shot forecasting accuracy of TimeH2O-v1 and its smaller univariate variant, TimeH2O-v1-tiny, on both benchmarks (Table 1). The 5.8-million-parameter model reaches 45.5% skill on fev-bench, compared with 50.8% for the full model with 108.8 million parameters. On GIFT-Eval,\nLoss falls on 24 of those 28 tasks.\n## 7 Conclusion"
+  },
+  {
+   "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models - License: arXiv",
+   "url": "https://arxiv.org/html/2612.27840v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "In urban computing, recent spatio-temporal foundation models (STFMs) have demonstrated strong transferability and forecasting capabilities in both zero-shot and few-shot settings. However, these models typically require large-scale spatio-temporal pre-training and substantial computational resources.\nThis trend has motivated a new line of research on pre-trained time-series foundation models (TSFMs) and spatio-temporal foundation models (STFMs),...Representative STFMs,\nMeanwhile,\nComplementary to large-scale pre-training,\nHH"
+  },
+  {
+   "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.30433",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "###### Abstract\na separately adapted regression variant provides numerical forecasts.\nWe study this approach in VQ-LLMTS, a two-stage framework that integrates hierarchical time-series codes into an LLM’s input and output vocabulary.\nStage I trains a residual vector-quantized autoencoder on a hybrid synthetic generator spanning eight temporal pattern families. Its codebooks represent a signal through a sequence of coarse and residual codes.\nVocabulary expansion itself is also explored by ChatTime (Wang et al., 2024);"
+  },
+  {
+   "title": "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and Challenges - Finally, pedestrian recognition focuses on vulnerable road users whose behavior can be difficult to predict: CNN-, YOLO-, and SS...",
+   "url": "https://arxiv.org/html/2612.31362",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "The two are tightly coupled: a metric,...As Figure 9.9 shows,... with multi-sensor fusion the common thread that holds accuracy together when any single modality degrades.\nBecause no single sensor is reliable across occlusion, weather, and GPS dropout, sensor-fusion localization is the dominant paradigm: probabilistic estimators (particle filters, Kalman filters, and NDT scan matching) reconcile GNSS,... which motivate Bayesian uncertainty weighting and online-adaptive fusion that recalibrates as conditions change."
+  },
+  {
+   "title": "FRED: A Multi-Modal Autonomous Driving Dataset for Flooded Road Environments",
+   "url": "https://arxiv.org/abs/2605.22018v3",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": " to our knowledge,... and data from an iXblue ATLANS-C IMU corrected by a Geoflex RTK GNSS,...We provide semantic labels to enable the training and evaluation of both single-sensor and sensor-fusion methods for water hazard detection. Position and velocity, as well as data captured under dry conditions, are provided to enable the development of location-based detection methods that may incorporate maps, and to evaluate other tasks such as localisation and SLAM."
+  },
+  {
+   "title": "FRED: A Multi-Modal Autonomous Driving Dataset for Flooded Road Environments - Figure 2 illustrates the unique water hazards and environment that each location captures with sample images from four of the lo...",
+   "url": "https://arxiv.org/html/2605.22018v3",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "Sensor | Specifications \nA summary of the sensor specifications can be found in Table 3.\n### 7.3 Positioning System Accuracy\nThis is achieved through a fibre-optic gyroscope in the IMU and a multi-constellation GNSS provided with RTK corrections through a cellular network. For the proposed dataset, vehicle position is provided as both geodetic latitude and longitude (WGS84) and easting and northing in WGS84/UTM zone 56 south."
+  },
+  {
+   "title": "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and Challenges - [2619] deploy two drones flying at different altitudes to facilitate planning",
+   "url": "https://arxiv.org/html/2612.31362",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "Connectivity and positioning infrastructure. Aerial autonomy ultimately depends on shared positioning and communication backbones: the GNSS constellations introduced above (GPS [2473], GLONASS [2475], Galileo, and BeiDou [2476]) supply global timing and localization,\nLocalization & mapping | KITTI [653] | Visual / LiDAR SLAM | APE / RPE \nFigure 9.21 casts the task as a multi-sensor fusion problem.MtM_{t}"
+  },
+  {
+   "title": "FRED: A Multi-Modal Autonomous Driving Dataset for Flooded Road Environments - Birds-Eye-View Intersection Over Union",
+   "url": "https://arxiv.org/html/2605.22018v3",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "LiDAR-Based Segmentation\nSensor-Fusion-Based Segmentation\nTable 7 shows that the sensor-fusion baseline method does not perform as strongly as might be expected considering the separate camera and LiDAR-based performance....Overall,\nEach sequence contains images from a front and rear camera, a 360° LiDAR, and position information from a GNSS corrected IMU. To encourage further research into perception and localization tasks in these scenarios, we provide a development kit with tools for using and visualising the data."
+  },
+  {
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning - License: arXiv",
+   "url": "https://arxiv.org/html/2612.31345",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "Harnesses for robot-use agents....Harness VLA [35] exposes a frozen vision-language-action model as a retryable contact-rich primitive and composes it with a small library of analytic primitives,\n while Robo-COP [34] fine-tunes the vision-language-action model policy called by the agent on demonstrations curated from deployment. Such methods are bounded by the collected data, and the agent cannot improve further through its own capability.\nHowever,\nInstead of the unguided inference in Eq."
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Beyond Action Policies\nAn alternative route starts from vision-language models that already reason, equipping them to perceive camera views, interpret physical feedback, and operate robots across multi-turn closed loops. Exemplified by frontier proprietary models such as GPT-6 Astra [71, 116], this direction opens a third paradigm beyond action policies:\n online reasoning,\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47])."
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - License: arXiv",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "# Vision-Language-Action Models:\nThe term was introduced with RT-2 [1], which expressed robot actions as text tokens, co-fine-tuned a VLM on robot trajectories and web data, and showed emergent semantic generalisation.\n– Action output: how it turns vision-language features into motor commands, from discrete tokens to diffusion, flow matching and regression, usually as a chunk of future actions. – Intermediate predictions: what it predicts besides actions,...• Deployment: how it runs."
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - Flow-matching expert π0\\pi_{0} [17], π0.5\\pi_{0.5} [31], SmolVLA [47], X-VLA [48]",
+   "url": "https://arxiv.org/html/2611.18372v3",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": " motions,\nIt raises OpenVLA’s LIBERO average (Section 9) from 76.5% to 97.1% and its throughput by.... using demonstrations,\nOpenVLA | – | Monolithic | Discrete bin tokens | – | 970k OXE episodes | LoRA FT, quantisation | – \n | Language subtasks | 50 demos per task | – | High level ∼\\sim1 Hz, low ∼\\sim2 Hz"
+  },
+  {
+   "title": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models - Model Subtask (%) Multi-Step Plan (%)",
+   "url": "https://arxiv.org/html/2612.30380",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "This model achieves 85.7% Place success on the 217-instance evaluation set, compared with 9.2% for the model trained directly with the Pick-only recipe.\nOn 100 CounterToCabinet instances, we compare PlanMix (CF=22, Pick-only) under the complete multi-step plan and a truncated plan that removes all stages after gripper opening. Both inputs specify the same initial stages.\nOur controlled experiments identify two key limitations underlying this gap. First,\n## References"
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": " we use a LoRA-fine-tuned ESM-2 model as an attribution surrogate and use its scores to construct global and target-specific curation recipes. The recipes do not help: the global recipe matches but does not exceed the full-data baseline (0.470 0.005 across seeds),\nThe resulting attribution structure is moderately reproducible across independently fine-tuned ESM-2 and ESM-1v models and yields individual biologically interpretable training–test relationships.\n#### Data attribution and curation."
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction",
+   "url": "https://arxiv.org/abs/2612.30071v1",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "# Title:Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction\nWe fine-tune ESM-2 to predict fitness effects for held-out proteins, reaching a cross-protein macro Spearman correlation of 0.470. Because computing TRAK attribution for the full-fine-tuned model is prohibitively expensive,...The recipes do not help: the global recipe matches but does not exceed the full-data baseline (0.470 "
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - 5.2 Attribution rankings partially agree across backbones",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "Attribution direction is therefore substantially reproducible even though the protein set a filtering rule derives from it is not.ρ=0.413\\rho=0.413\nOur attribution analysis is constrained by computation. TRAK is computed using a LoRA surrogate rather than the fully fine-tuned model, from a fixed subsample of 200,000 training variants. We additionally retain only the most extreme variant-level scores before aggregating attribution to proteins.\nThe global recipe did outperform size-matched random removal,"
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - Mol Syst Biol, 19(78), 2023.",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "## Appendix C Attribution-guided curation details\nRecipe | Baseline (no curation) | Curated | Δ\\Delta \nPer-target, base-model TRAK →\\rightarrow Full-FT† | 0.476 (Full FT) | 0.474 | −0.002-0.002 \nSize-matched random removal | 0.470 (Full FT) | 0.460±0.0030.460\\pm 0.003 | −0.009-0.009 "
+  },
+  {
+   "title": "G$^3$-LoRA: Organizing Reward-Weighted Video Data with Gradient-Guided Grouped LoRA",
+   "url": "https://arxiv.org/abs/2609.35189v2",
+   "date": "2026-12-07T16:00:00+00:00",
+   "snippet": "We study this problem in text-to-video post-training, where VBench2.0 dimensions define data buckets and an external multimodal reward pipeline assigns sample weights. We propose G^3\n a data organization procedure that probes category-level gradients induced by reward-weighted video samples,... and consolidates them into one adapter by weight merging followed by on-policy distillation. We motivate this procedure by viewing reward-weighted flow matching as velocity-field regression:... semantic, and raw-gradient partitions trained with the same pipeline,"
+  }
+ ]
+}
