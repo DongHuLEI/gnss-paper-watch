@@ -1,0 +1,655 @@
+{
+ "edition": {
+  "date": "2026-12-23",
+  "number": 39,
+  "title": "2026-12-23 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 GNSS 高精度定位、时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "gnss",
+    "title": "GNSS 高精度定位 · 1 篇",
+    "text": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution"
+   },
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 1 篇",
+    "text": "Unlocking Prefix Sharing in Time Series Foundation Models"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "Multipath-Based SLAM With Gated Cross-Base-Station Extrinsic Feedback"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "5",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-23T04:25:59Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.33196",
+   "slug": "arxiv-2612.33196",
+   "domain": "gnss",
+   "domains": [
+    "gnss",
+    "perception"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20",
+   "score": 62,
+   "domain_scores": {
+    "gnss": 62,
+    "perception": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution",
+   "title_en": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution",
+   "authors": [
+    "Shizhuang Wang",
+    "Yuhang Gong",
+    "Jiaju Wang",
+    "Xingqun Zhan"
+   ],
+   "cats": [
+    "cs.RO",
+    "stat.AP"
+   ],
+   "tags": [
+    "ambiguity resolution",
+    "integrity"
+   ],
+   "one_liner": "Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). However, GNSS precise positionin…",
+   "one_liner_en": "Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). However, GNSS precise positionin…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). However, GNSS precise positioning with ambiguity resolution may produce hazardously large position errors due to measurement faults and incorrect ambiguity fixes. To ensure navigation integrity for safety-critical applications such as advanced air mobility and autonomous driving, we propose the first integrity monitoring approach for GNSS precise positioning that rigorously protects against both threats simultaneously. Two challenges that were not addressed in prior studies are identified: (a) the probability density of measurement faults is unknown, and (b) the occurrence of measurement faults affects the probability of incorrect ambiguity fixing. In response, the proposed approach introduces a dual-layer multiple hypothesis solution separation (DL-MHSS) scheme, where the first-layer hypotheses are associated with measurement faults and the second-layer hypotheses correspond to incorrect-fix events of each fault-tolerant solution. Ambiguities are fixed using integer bootstrapping, so that the probabilities of the second-layer events are available in closed form. This scheme enables fault detection based on solution separation and a rigorous evaluation of protection levels, which requires neither the distribution of measurement faults nor the assumption on the probability of incorrect-fix events. Also, partial ambiguity resolution is considered to improve the integrity performance. Illustrative examples demonstrate the effectiveness of the proposed approach and show that enabling ambiguity resolution benefits navigation accuracy and integrity performance.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.33196",
+    "pdf": "https://arxiv.org/pdf/2612.33196"
+   },
+   "retrieved_at": "2026-12-23T04:22:04Z"
+  },
+  {
+   "id": "2612.34053",
+   "slug": "arxiv-2612.34053",
+   "domain": "ml",
+   "domains": [
+    "ml",
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 54,
+   "domain_scores": {
+    "ml": 54,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Unlocking Prefix Sharing in Time Series Foundation Models",
+   "title_en": "Unlocking Prefix Sharing in Time Series Foundation Models",
+   "authors": [
+    "Yunqin Zhu",
+    "Feng Qiu",
+    "Yao Xie"
+   ],
+   "cats": [
+    "cs.LG",
+    "stat.ML"
+   ],
+   "tags": [
+    "forecasting",
+    "time series"
+   ],
+   "one_liner": "Time series foundation models (TSFMs) use the same history to draw many sample paths or forecast under different scenarios of future covariates, yet most implementations recompute…",
+   "one_liner_en": "Time series foundation models (TSFMs) use the same history to draw many sample paths or forecast under different scenarios of future covariates, yet most implementations recompute…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Time series foundation models (TSFMs) use the same history to draw many sample paths or forecast under different scenarios of future covariates, yet most implementations recompute that history per forecast. Language models avoid this by reusing the key-value (KV) cache of a shared prompt, but such reuse is exact only if the representation of the history does not depend on what differs between forecasts. By tracing this dependency across 14 TSFMs, we find that causal attention is neither necessary nor sufficient for sharing the full history. Sampling generally permits sharing with fixed normalization, whereas future covariates break it wherever the history attends to them. For these models, we mask that attention and let each scenario recompute a short window of recent history, optionally fine-tuning under the mask with the original model as a teacher. Our attention kernel FlashBranch then reads the shared history and each forecast's own tokens in one fused pass. Speedups over independent execution reach $2.9\\times$ for sampling with Chronos-T5 and $23\\times$ for scenario-based forecasting with TimesFM 3.0. Without fine-tuning, Timestral matches full-attention accuracy within 0.7% on 14 long-history tasks at $4.5$--$10.2\\times$ the speed. During training, sharing adds scenarios per history at comparable cost, reducing Chronos-3's simulated counterfactual effect error by 13-15% at equal histories per update. Our framework enables efficient prefix sharing across diverse TSFMs. Code is available at https://github.com/VinciZhu/FlashBranch.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.34053",
+    "pdf": "https://arxiv.org/pdf/2612.34053"
+   },
+   "retrieved_at": "2026-12-23T04:22:04Z"
+  },
+  {
+   "id": "2612.34506",
+   "slug": "arxiv-2612.34506",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 69,
+   "domain_scores": {
+    "perception": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Multipath-Based SLAM With Gated Cross-Base-Station Extrinsic Feedback",
+   "title_en": "Multipath-Based SLAM With Gated Cross-Base-Station Extrinsic Feedback",
+   "authors": [
+    "Zhibo Duan",
+    "Jiancun Fan",
+    "Yulin Fu",
+    "Shiyu Zhai",
+    "Jie Luo"
+   ],
+   "cats": [
+    "eess.SP"
+   ],
+   "tags": [
+    "multipath",
+    "slam",
+    "localization"
+   ],
+   "one_liner": "Multipath-based simultaneous localization and mapping (SLAM) uses wireless multipath propagation to jointly estimate mobile agent states and virtual landmark positions, commonly v…",
+   "one_liner_en": "Multipath-based simultaneous localization and mapping (SLAM) uses wireless multipath propagation to jointly estimate mobile agent states and virtual landmark positions, commonly v…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Multipath-based simultaneous localization and mapping (SLAM) uses wireless multipath propagation to jointly estimate mobile agent states and virtual landmark positions, commonly via factor-graph belief propagation (BP) for joint estimation and data association (DA). However, existing BP methods typically use only the predicted agent state for per-base-station (BS) DA as well as landmark updates and birth before updating the agent state unidirectionally, neglecting extrinsic feedback along the loops formed by the agent node and per-BS subgraphs. Moreover, in sensor deployment, equipping both synchronized clocks and large antenna arrays incurs high hardware cost; adopting low-cost sensors with only one-dimensional (1-D) observations lowers measurement redundancy and further exposes this unidirectional scheduling limitation under dense clutter or agent maneuvers, causing DA ambiguity, lower landmark update and birth accuracy, and slower 1-D landmark convergence. We thus propose a gated cross-BS extrinsic feedback multipath SLAM algorithm that pools multi-BS spatial constraints at the central agent node and feeds back extrinsic messages to jointly improve DA and landmark updates and birth, while introducing convergence gating to truncate unstable feedback from unconverged new landmarks with large initial spatial uncertainty. Simulations show substantial reductions in localization and mapping errors.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.34506",
+    "pdf": "https://arxiv.org/pdf/2612.34506"
+   },
+   "retrieved_at": "2026-12-23T04:22:04Z"
+  },
+  {
+   "id": "2612.35592",
+   "slug": "arxiv-2612.35592",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 90,
+   "domain_scores": {
+    "embodied": 90,
+    "training": 46
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+   "title_en": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+   "authors": [
+    "Zhilong Zhang",
+    "Yihao Sun",
+    "Longfei Li",
+    "Hao Luo",
+    "Da Peng",
+    "Yucheng Wang",
+    "Guanghao Li",
+    "Juncheng Mu",
+    "Heyuan Yao",
+    "Yang Yu",
+    "Ceyuan Yang",
+    "Qian Wang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "world model",
+    "reinforcement learning"
+   ],
+   "one_liner": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretra…",
+   "one_liner_en": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretra…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable low-level controller for long-horizon embodied agents.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.35592",
+    "pdf": "https://arxiv.org/pdf/2612.35592"
+   },
+   "retrieved_at": "2026-12-23T04:22:04Z"
+  },
+  {
+   "id": "2612.35696",
+   "slug": "arxiv-2612.35696",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+   "title_en": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+   "authors": [
+    "Kaisheng Liang"
+   ],
+   "cats": [
+    "cs.CL",
+    "cs.LG",
+    "cs.SE"
+   ],
+   "tags": [
+    "lora",
+    "fine-tuning",
+    "sft",
+    "post-training"
+   ],
+   "one_liner": "Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool c…",
+   "one_liner_en": "Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool c…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill the user request, especially when a tool looks relevant but cannot fulfill it. We investigate post-training for direct function calling and find that supervised fine-tuning (SFT) substantially improves accuracy, with limited further gains from DPO or GRPO. After SFT, the model may still call a tool that looks relevant but cannot fulfill the request. We propose Tools Inside-Out (TIO), a two-stage post-training framework that selects examples from the existing training data through Reason-Filtered Replay and adds new refusal examples through Hard-Negative Refusals. To reinforce correct tool use, we prompt the model to reason through training requests, and we replay only the call outputs from correct responses. To reduce erroneous calls, we replace usable tools with look-alikes that cannot fulfill the same requests and train the model to make no call. Experiments on Llama and Qwen models show that TIO improves single-turn accuracy on BFCL under both LoRA and full-parameter fine-tuning. For example, on Llama-3.2-3B-Instruct, our two-stage training improves accuracy from 62.6% on the original model to 75.0%, the highest score among the methods compared.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.35696",
+    "pdf": "https://arxiv.org/pdf/2612.35696"
+   },
+   "retrieved_at": "2026-12-23T04:22:04Z"
+  },
+  {
+   "id": "2612.36775",
+   "slug": "arxiv-2612.36775",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-22",
+   "updated": "2026-12-22",
+   "score": 47,
+   "domain_scores": {
+    "perception": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions",
+   "title_en": "Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions",
+   "authors": [
+    "Mohamed Gallai",
+    "Azaz-Ur-Rehman Nasir",
+    "Anwar Elhadad"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "slam"
+   ],
+   "one_liner": "SLAM pose revisions can change what a saved depth observation says about a surface's presence. Because clipped log-odds accumulation is non-invertible, correcting an earlier updat…",
+   "one_liner_en": "SLAM pose revisions can change what a saved depth observation says about a surface's presence. Because clipped log-odds accumulation is non-invertible, correcting an earlier updat…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "SLAM pose revisions can change what a saved depth observation says about a surface's presence. Because clipped log-odds accumulation is non-invertible, correcting an earlier update cannot generally be reduced to subtracting it from the final score. Full replay restores consistency but repeats comparisons whose contributions may remain unchanged. Frame-wide motion thresholds skip work, yet the same revision can leave evidence unchanged on a smooth surface and alter it at a depth boundary. We introduce Certified Evidence Reuse, which certifies unchanged region-keyframe contributions and recomputes the remainder before replaying the clipped histories. For fixed surface geometry, eight-corner projective bounds and lazily populated multiradius depth summaries test local invariance. Certification is conditional on conservative numerical enclosures of the implemented scorer, with recalculation when its conditions fail. Across 50,000 adversarial trials, all 42,823 skipped contributions matched full replay exactly. Native RTAB-Map evaluations on TUM RGB-D and sensor-adapted ETH3D also recorded zero contribution differences. On ten dense TUM configurations with neighborhood scoring, certification reduces aggregate memory-maintenance time by 42.17% against optimized full replay and 36.22% against the fastest of three exact baselines selected per configuration, winning six of ten against the latter. In aggregate across these ten dense TUM configurations, it outperforms all four tested 1 mm accumulated-motion settings in runtime and replay fidelity. Across four sensor-adapted ETH3D neighborhood-scoring suites, aggregate speedups over hindsight range from 1.250x to 1.470x, with 15 of 16 wins. On two held-out dense recordings, a development-selected threshold matches certification's false and missed removal counts despite score and subpatch-class disagreements.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.36775",
+    "pdf": "https://arxiv.org/pdf/2612.36775"
+   },
+   "retrieved_at": "2026-12-23T04:22:04Z"
+  },
+  {
+   "id": "2612.34257",
+   "slug": "arxiv-2612.34257",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 90,
+   "domain_scores": {
+    "embodied": 90,
+    "training": 46
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+   "title_en": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+   "authors": [
+    "Haoxiang Ren",
+    "Yifei Sheng",
+    "Haonan Wang",
+    "Runjie Xu",
+    "Nan Tang",
+    "Botao Zhang",
+    "Junyin Ye",
+    "Xiang Yang",
+    "Suyao Shou",
+    "Ning Lv",
+    "Yirui Chen",
+    "Bowen Lu",
+    "Kaiqiang Tang",
+    "Fan-Ming Luo",
+    "Haoxin Lin",
+    "Yang Yu"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "world model",
+    "reinforcement learning"
+   ],
+   "one_liner": "Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. O…",
+   "one_liner_en": "Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. O…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. Offline world model-based reinforcement learning (MBRL) offers a promising path toward this goal by allowing vision-language-action (VLA) models to learn from imagined interactions grounded in past robot experience. However, scaling this approach requires efficiently coordinating rollout generation and policy optimization while accommodating diverse world models and learning algorithms. To this end, we introduce Rehearsal, a flexible and high-performance framework for large-scale offline MBRL that combines customizable learning workflows with efficient distributed execution. To support effective policy learning within Rehearsal, we develop Saros, a unified action-conditioned world model trained on 5,000 hours of heterogeneous robot experience, and RIMPO, a rubric-guided policy optimization algorithm. RIMPO explores alternative actions in Saros through short rollouts branched from critical decision points and uses task-specific rubrics to assess task progress and execution quality. Through large-scale experiments, we demonstrate near-linear scaling of rollout throughput with computational resources and growing benefits of model-based post-training with increasing amounts of offline robot experience. In our performance experiment at scale, RIMPO leverages 2,000 hours of robot experience to improve average task success from 62.3% to 87.4% across 200 real-world manipulation tasks and 3 embodiments.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.34257",
+    "pdf": "https://arxiv.org/pdf/2612.34257"
+   },
+   "retrieved_at": "2026-12-23T04:22:04Z"
+  },
+  {
+   "id": "2612.36734",
+   "slug": "arxiv-2612.36734",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-22",
+   "updated": "2026-12-22",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning",
+   "title_en": "Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning",
+   "authors": [
+    "Augusto B. Corrêa",
+    "Luckeciano C. Melo",
+    "André G. Pereira",
+    "Levi H. S. Lelis"
+   ],
+   "cats": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "tags": [
+    "post-training",
+    "reinforcement learning",
+    "distillation"
+   ],
+   "one_liner": "LLMs have recently improved in their planning capabilities. The biggest improvements have occurred since reasoning models came into play. However, the reason for this improvement…",
+   "one_liner_en": "LLMs have recently improved in their planning capabilities. The biggest improvements have occurred since reasoning models came into play. However, the reason for this improvement…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "LLMs have recently improved in their planning capabilities. The biggest improvements have occurred since reasoning models came into play. However, the reason for this improvement is not fully understood. Training recipes used for frontier models are rarely available to the public, and their data mixtures are often kept secret. In this paper, we present empirical results with open-weight models to better understand how LLMs can improve their planning capabilities. We focus on reinforcement learning (RL) post-training, the training stage most frequently credited with improvements in reasoning tasks for LLMs. We study three different recipes for RL post-training. First, we study its use for training expert models, where one model is trained for a single domain. This is analogous to the most common approaches in planning, where we try to learn a heuristic function, a policy, or another source of knowledge targeted to a single domain. Second, we analyze the possibilities of training generalist models that are trained over multiple domains at once. Lastly, we study the recent multi-teacher on-policy distillation (MOPD) approaches. The idea is to combine the two previous approaches: we first train expert domain models and then we distill these models into a single generalist model. We run an empirical study of these three recipes on domains of the IPC 2023 Learning Track using two open-weight models, Gemma 4 E4B and Ministral 3 3B Reasoning. In our results, both the generalist and the distilled models outperform the experts across all tested comparisons, including when normalizing for compute and the number of training updates. Between the two, MOPD offers a low-cost way to unify existing experts while preserving shorter reasoning traces, while joint RL post-training generalizes further, especially on larger tasks and fresh unseen domains.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.36734",
+    "pdf": "https://arxiv.org/pdf/2612.36734"
+   },
+   "retrieved_at": "2026-12-23T04:22:04Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - 1) Measurement Models",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-19T16:00:00+00:00",
+   "snippet": "1) Measurement Models\n since each of them is the sum of an integer ambiguity and a receiver phase bias that is common to all the satellites of the same constellation and frequency.𝒖\\boldsymbol{u}\n\\qquad\\mathbf{Q}_{\\hat{a}\\hat{a},\nLet 𝚪i\\boldsymbol{\\Gamma}_{i} denote a non-reference satellite, and let ss represent the reference satellite of the same constellation and frequency. Then, the single-differenced ambiguity of satellite pp is given asss\n## V Conclusion"
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-19T16:00:00+00:00",
+   "snippet": " precise point positioning (PPP),...However, carrier phases contain unknown integer cycle ambiguities, which must be estimated together with other unknown parameters such as position coordinates and clock offsets. If these cycle ambiguities are treated as real-valued variables, one obtains the position estimate that is called a float solution. Resolving them as integers instead, known as ambiguity resolution, produces the fixed solution. Because ambiguity resolution exploits the integer nature of the ambiguities, it is critical for rapid and precise positioning [10]."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - In addition, (57) has a solution only if for every coordinate PA,thr,i=0\\mathrm{P}_{\\mathrm{A},\\mathrm{thr},i}=0,qq",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-19T16:00:00+00:00",
+   "snippet": "### III-H Partial Ambiguity Resolution\nthe fixed solution would suffer from frequent incorrect fixes, and a large number of incorrect-fix events would need to be monitored (Section III-III-G)....As mentioned in Section III-III-D, PAR determines which ambiguities are included in, and the remaining ones are kept in 𝒂i\\boldsymbol{a}_{i} as real-valued parameters (Remark 1).𝒃i\\boldsymbol{b}_{i}\nTwo selection methods are considered here:\n1) Satellite Elimination"
+  },
+  {
+   "title": "Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase - License: arXiv",
+   "url": "https://arxiv.org/html/2612.32261",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "However, accumulating TDCP-derived displacements leads to drift over time, while cycle slips can significantly degrade trajectory estimation accuracy. Relative-PPP compensates for ionospheric and tropospheric delays and satellite orbit and clock errors using error-compensated ionosphere-free TDCP (EC-IF-TDCP),\nHowever, RTK-GNSS requires real-time observations from a nearby reference station, typically within 10–20 km of the rover.\n### 2.1 PPP\nTo suppress this drift,"
+  },
+  {
+   "title": "Provable difference-test thresholds for high-integrity GNSS ambiguity resolution - The overbounding factor must therefore be determined from the tails of independent data, for example with Gaussian-mixture overb...",
+   "url": "https://arxiv.org/html/2612.31978v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "### 6 Conclusions\nThe resulting DT and RT thresholds satisfy as a theorem under the Gaussian model, and for the DT the guarantee survives any overbounding of the covariance. Importance sampling showed that the bound is nearly tight down to PF≤P¯FP_{\\mathrm{F}}\\leq\\bar{P}_{\\mathrm{F}} in three of the four strong models....For high-integrity ambiguity resolution, the DT can thus meet the target provably and still achieve a high success rate.\nAA□\\square"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - ruling out propagating waves as the main cause of the synchronous trough.35∘35^{\\circ}",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "These results explain why large post-flare negative excursions appear in running-mean detrended TEC maps:\nThis study examined the altitude-dependent ionospheric response to the 1 February 2026 X8.1/X8.3 solar flare and tested NOAA SWPC D-RAP 2.0 using 18 manually scaled ionosondes and native ISEE global GNSS Detrended TEC grids. Our main conclusions are:\n, 5-min cadence).... respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - dTEC(t)=dTEC0(t)+ΔTECflare(t)−1T∫t−T/2t+T/2ΔTECflare(t′)dt′\\text{dTEC}(t)=\\text{dTEC}_{0}(t)+\\Delta\\text{TEC}_{\\text{flare}}(t)-...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "At flare peak (dTEC(t)\\text{dTEC}(t)minutes, 23:58–00:00 UTC), EUV photoionization drives dTEC to its positive peak (t≈+8–10t\\approx+8\\text{--}10TECU in Australia, +0.53+0.53TECU in Japan). During recovery (+0.16+0.16minutes, 00:10–00:40 UTC),"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Station Name SZA χ\\chi Baseline fminf_{\\min} Peak fminf_{\\min} Δfmin\\Delta f_{\\min} Relative Increase Blackout Durat...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "OMNI indices (5.755.75, Kp=1.0–2.3K_{p}=1.0\\text{--}2.3 to Dst=−4\\text{Dst}=-4nT; flare-peak −6-6nT across 23:50–00:25 UTC) indicate quiet-to-unsettled geomagnetic conditions with no auroral blackout.AE=92–158\\text{AE}=92\\text{--}158"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Resolution of Detrending Filter Depressions: Transfer-function modeling (",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "Resolution of Detrending Filter Depressions: Transfer-function modeling (\n) and 6-hour meridional Hovmöller keograms show that the dominant, globally synchronous post-flare negative dTEC dips are mainly artifacts of centered moving-average filtering, though filtered grids cannot rule out weaker co-existing physical disturbances (recombination, weak AGWs, or electrodynamic drifts).... showing that East Asia’s deeper trough reflects its steeper morning diurnal curvature.\n## Data Availability"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0",
+   "url": "https://arxiv.org/abs/2612.31844",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0\nUsing global GNSS detrended TEC (dTEC) grids (3,912 Japan and 750 Australia peak cells), 18 ionosondes, and NOAA D-RAP 2.0, we quantify this response.... consistent with winter [O]/[N2],... and neutral-wind dynamo transport."
+  },
+  {
+   "title": "AME-TS: Anchored Mixture-of-Experts for Time Series Forecasting - License: arXiv",
+   "url": "https://arxiv.org/html/2605.25166",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": " trend,\nTime series foundation models have achieved strong zero-shot and transfer performance by scaling Transformer-based architectures over large and diverse collections of time series Ansari et al. (2025); Cao et al. (2025);\nMotivated by this view, we propose Anchored Mixture-of-Experts (AME-TS), a structure-guided sparse time series foundation model that uses interpretable temporal descriptors to guide MoE routing.\nRecent progress in time series forecasting has been driven by large pretrained forecasting models."
+  },
+  {
+   "title": "Beyond Attention: A Probabilistic Transformer Architecture for Time-series Analysis - License: arXiv",
+   "url": "https://arxiv.org/html/2512.21435v2",
+   "date": "2026-12-18T16:00:00+00:00",
+   "snippet": "Modern time-series foundation models can forecast new series accurately without local fitting.\nIn non-stationary settings,\nConsider a daily count.\n and three foundation models pretrained on large collections of time series (Das et al., 2024; Jain and Sen, 2026; Petralia et al., 2026; Chronos Team, 2026). Even the smallest pretrained model has roughly 19 to 30 times as many parameters as DynAttn (Table 2)."
+  },
+  {
+   "title": "Unlocking Prefix Sharing in Time Series Foundation Models - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.34053v1",
+   "date": "2026-12-20T16:00:00+00:00",
+   "snippet": "Time series foundation models (TSFMs) use the same history to draw many sample paths or forecast under different scenarios of future covariates,\nIn power system operations,\nPrefix sharing also applies to training when the same history is paired with multiple scenarios, as when learning intervention effects from a simulator that provides the outcome of each intervention. Summing the gradients across branches then allows the model to learn from all outcomes with a single backward pass through the history (Section 4.3).\nOur contributions are tri-fold:"
+  },
+  {
+   "title": "Tracked Site Adaptation of a Time-Series Foundation Model for Short-Term Forecasting of AI Data Center Training Loads - License: arXiv",
+   "url": "https://arxiv.org/html/2612.34027v1",
+   "date": "2026-12-20T16:00:00+00:00",
+   "snippet": "# Tracked Site Adaptation of a Time-Series Foundation Model for Short-Term Forecasting of AI Data Center Training Loads\nTime-series foundation models such as Chronos, TimesFM, Moirai and TiRex are pretrained on large collections of series and forecast a new series without training,\nThe pretrained model is Chronos-2 [Ansari et al., 2025], a transformer encoder with 12 layers, a width of 768 and 119.5 million parameters."
+  },
+  {
+   "title": "Why Do Time Series Models Need Long Context Windows? - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2606.01999v2",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "Experiments on synthetic and real-world data validate our insights and their relevance for designing forecasting architectures.PP\nDeep learning approaches have become primary tools in forecasting large collections of time series [Benidis et al., 2022, Wang et al., 2024]....For this purpose, they are trained on vast corpora of time series coming from different domains, and usually rely on very long input windows and high model complexity. Interestingly,\nNote that the latter setting is typical of foundation models.\n,"
+  },
+  {
+   "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33983",
+   "date": "2026-12-20T16:00:00+00:00",
+   "snippet": "Additionally,\nThis method is often used in robots equipped with high-precision sensors like RTK-GNSS, operating in open environments where GNSS signals are stable [7]. Therefore, the application of RTK-GNSS is widely used for autonomous navigation in agricultural robots [17, 18]....Consequently,\nTwo stereo cameras, an RTK-GNSS receiver, a 3D Lidar, and an IMU are integrated into the robot.\n RTK-GNSS,"
+  },
+  {
+   "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming",
+   "url": "https://arxiv.org/abs/2612.33983v1",
+   "date": "2026-12-20T16:00:00+00:00",
+   "snippet": "Navigating through orchards with automated systems using RTK-GNSS or row tracking can be challenging due to factors such as uneven crop distribution, environmental obstacles, and signal instability under tree canopies. In this study, we present the design and development of an autonomous agricultural robot intended to navigate orchards and assist with pesticide spraying tasks....The localization system integrates sensor fusion, combining RTK-GNSS, visual odometry, and IMU data for enhanced accuracy. Additionally,"
+  },
+  {
+   "title": "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and Challenges - Finally, pedestrian recognition focuses on vulnerable road users whose behavior can be difficult to predict: CNN-, YOLO-, and SS...",
+   "url": "https://arxiv.org/html/2612.31362",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "If perception answers what is around the vehicle, localization and mapping answer where the vehicle is and what the persistent structure of the world is. The two are tightly coupled: a metric,... with multi-sensor fusion the common thread that holds accuracy together when any single modality degrades.\nBecause no single sensor is reliable across occlusion, weather, and GPS dropout, sensor-fusion localization is the dominant paradigm: probabilistic estimators (particle filters, Kalman filters, and NDT scan matching) reconcile GNSS,"
+  },
+  {
+   "title": "Sapling-NeRF: Geo-Localised Sapling Reconstruction in Forests for Ecological Monitoring - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2602.22731v2",
+   "date": "2026-12-19T16:00:00+00:00",
+   "snippet": " LiDAR-based Simultaneous Localisation and Mapping (SLAM),...Our system proposes a three-level representation:\nTo overcome the limitations mentioned above, we propose to loosely couple NeRF reconstruction with LiDAR-based SLAM (Simultaneous Localisation and Mapping). By guiding the system with GNSS information (Figure 1), we can represent saplings at 3 levels of positioning and reconstruction: imprecise Earth-frame location;\nIn Figure 2, we show an overview of the proposed system."
+  },
+  {
+   "title": "FRED: A Multi-Modal Autonomous Driving Dataset for Flooded Road Environments - License: arXiv",
+   "url": "https://arxiv.org/html/2605.22018v3",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "# FRED: A Multi-Modal Autonomous Driving Dataset for Flooded Road Environments\n and data from an iXblue ATLANS-C IMU corrected by a Geoflex RTK GNSS,...We provide semantic labels to enable the training and evaluation of both single-sensor and sensor-fusion methods for water hazard detection. Position and velocity,\nGNSS corrected IMU data for use in map generation and map-based water hazard detection approaches, as well as for reference trajectories in localisation research."
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879v1",
+   "date": "2026-12-16T16:00:00+00:00",
+   "snippet": "Beyond Action Policies\nAn alternative route starts from vision-language models that already reason, equipping them to perceive camera views, interpret physical feedback, and operate robots across multi-turn closed loops. Exemplified by frontier proprietary models such as GPT-6 Astra [71, 116], this direction opens a third paradigm beyond action policies:\n online reasoning,\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47])."
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - License: arXiv",
+   "url": "https://arxiv.org/html/2611.18372",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": "# Vision-Language-Action Models:\nThe term was introduced with RT-2 [1], which expressed robot actions as text tokens, co-fine-tuned a VLM on robot trajectories and web data, and showed emergent semantic generalisation.\n– Action output: how it turns vision-language features into motor commands, from discrete tokens to diffusion, flow matching and regression, usually as a chunk of future actions. – Intermediate predictions: what it predicts besides actions,...• Deployment: how it runs."
+  },
+  {
+   "title": "A Generalist via Latent Actions for Real-World Robot Manipulation - License: arXiv",
+   "url": "https://arxiv.org/html/2612.18079v1",
+   "date": "2026-12-10T16:00:00+00:00",
+   "snippet": "Collecting robot demonstrations at scale remains challenging, as it typically requires human teleoperation, specialized hardware setups, and careful data curation [33, 24].\nTo address this,\nMVP-LAM | 94.1 | N/A | 46.9 | 33.2 | 0.0 | 11.3 \nUniVLA | 95.2 | N/A | 51.1 | 51.3 | 0.9 | 11.7 "
+  },
+  {
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning - License: arXiv",
+   "url": "https://arxiv.org/html/2612.31345",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "Harnesses for robot-use agents....Harness VLA [35] exposes a frozen vision-language-action model as a retryable contact-rich primitive and composes it with a small library of analytic primitives,\n while Robo-COP [34] fine-tunes the vision-language-action model policy called by the agent on demonstrations curated from deployment. Such methods are bounded by the collected data, and the agent cannot improve further through its own capability.\nHowever,\nInstead of the unguided inference in Eq."
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - Flow-matching expert π0\\pi_{0} [17], π0.5\\pi_{0.5} [31], SmolVLA [47], X-VLA [48]",
+   "url": "https://arxiv.org/html/2611.18372",
+   "date": "2026-12-12T16:00:00+00:00",
+   "snippet": " motions,\nIt raises OpenVLA’s LIBERO average (Section 9) from 76.5% to 97.1% and its throughput by.... using demonstrations,\nOpenVLA | – | Monolithic | Discrete bin tokens | – | 970k OXE episodes | LoRA FT, quantisation | – \n | Language subtasks | 50 demos per task | – | High level ∼\\sim1 Hz, low ∼\\sim2 Hz"
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": " we use a LoRA-fine-tuned ESM-2 model as an attribution surrogate and use its scores to construct global and target-specific curation recipes. The recipes do not help: the global recipe matches but does not exceed the full-data baseline (0.470 0.005 across seeds),\nThe resulting attribution structure is moderately reproducible across independently fine-tuned ESM-2 and ESM-1v models and yields individual biologically interpretable training–test relationships.\n#### Data attribution and curation."
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction",
+   "url": "https://arxiv.org/abs/2612.30071v1",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "# Title:Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction\nWe fine-tune ESM-2 to predict fitness effects for held-out proteins, reaching a cross-protein macro Spearman correlation of 0.470. Because computing TRAK attribution for the full-fine-tuned model is prohibitively expensive,...The recipes do not help: the global recipe matches but does not exceed the full-data baseline (0.470 "
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - 5.2 Attribution rankings partially agree across backbones",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "Attribution direction is therefore substantially reproducible even though the protein set a filtering rule derives from it is not.ρ=0.413\\rho=0.413\nOur attribution analysis is constrained by computation. TRAK is computed using a LoRA surrogate rather than the fully fine-tuned model, from a fixed subsample of 200,000 training variants. We additionally retain only the most extreme variant-level scores before aggregating attribution to proteins.\nThe global recipe did outperform size-matched random removal,"
+  },
+  {
+   "title": "A Data-Centric Perspective on the Lifecycle of Large Language Models - License: arXiv",
+   "url": "https://arxiv.org/html/2612.34128v1",
+   "date": "2026-12-20T16:00:00+00:00",
+   "snippet": "# A Data-Centric Perspective on the Lifecycle of Large Language Models\nThese questions define a three-tier framework comprising Data Substrates, Data Creation and Selection, and Data Ingestion Strategies. We apply this framework across pretraining,... clarifying boundary distinctions such as subset selection versus training-time sampling and dataset construction versus query-time retrieval. Synthesizing the literature reveals four recurring shifts:\n constructing, selecting,\nTier 2: Data Creation and Selection (Content and Composition Transformations). Operations that construct,"
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - Mol Syst Biol, 19(78), 2023.",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-17T16:00:00+00:00",
+   "snippet": "## Appendix C Attribution-guided curation details\nRecipe | Baseline (no curation) | Curated | Δ\\Delta \nPer-target, base-model TRAK →\\rightarrow Full-FT† | 0.476 (Full FT) | 0.474 | −0.002-0.002 \nSize-matched random removal | 0.470 (Full FT) | 0.460±0.0030.460\\pm 0.003 | −0.009-0.009 "
+  }
+ ]
+}
