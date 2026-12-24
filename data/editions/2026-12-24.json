@@ -1,0 +1,646 @@
+{
+ "edition": {
+  "date": "2026-12-24",
+  "number": 40,
+  "title": "2026-12-24 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workfl…"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-24T04:34:38Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.37399",
+   "slug": "arxiv-2612.37399",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 83,
+   "domain_scores": {
+    "ml": 83
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting",
+   "title_en": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting",
+   "authors": [
+    "Keonvin Park",
+    "Yeonseok Lee"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "forecasting",
+    "prediction",
+    "physics-informed",
+    "spatiotemporal",
+    "time series"
+   ],
+   "one_liner": "Accurate and physically consistent forecasting of complex spatiotemporal phenomena remains a fundamental challenge in artificial intelligence for science. Although physics-informe…",
+   "one_liner_en": "Accurate and physically consistent forecasting of complex spatiotemporal phenomena remains a fundamental challenge in artificial intelligence for science. Although physics-informe…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurate and physically consistent forecasting of complex spatiotemporal phenomena remains a fundamental challenge in artificial intelligence for science. Although physics-informed learning incorporates domain-specific knowledge into predictive models, extending temporal physical constraints to high-dimensional spatial fields while maintaining computational efficiency remains challenging. We propose PINT-JEPA, a spatiotemporal physics-informed learning framework that extends Physics-Informed Neural Time Series Models (PINT) through Joint-Embedding Predictive Architectures (JEPA). Unlike the original PINT framework, which primarily models temporal dynamics, PINT-JEPA jointly captures spatial dependencies and temporal evolution through physics-informed latent predictive learning. The framework integrates latent-space prediction, lightweight physical-state decoding, and regularization derived from ordinary and partial differential equations to encourage temporal periodicity, spatial coherence, and physically consistent evolution without repeated high-dimensional reconstruction. Using ERA5 reanalysis data from WeatherBench, we propose an experimental protocol to investigate long-horizon forecasting, spatial generalization, and robustness under limited observations. Comparative experiments and ablation studies are designed to evaluate predictive accuracy, physical consistency, computational efficiency, and the contributions of individual physical constraints. By bridging physics-informed learning and joint-embedding predictive architectures, PINT-JEPA provides a methodological foundation for scalable and physically grounded scientific forecasting of complex dynamical systems.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.37399",
+    "pdf": "https://arxiv.org/pdf/2612.37399"
+   },
+   "retrieved_at": "2026-12-24T04:30:15Z"
+  },
+  {
+   "id": "2612.34292",
+   "slug": "arxiv-2612.34292",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 47,
+   "domain_scores": {
+    "perception": 47
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM",
+   "title_en": "HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM",
+   "authors": [
+    "Xuanwei An",
+    "Dezhong Chen",
+    "Xiaowei Zhou",
+    "Junyu Dong"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam"
+   ],
+   "one_liner": "Underwater scattering, attenuation, weak texture, and limited visibility make cross-view depth estimation unreliable, even when incremental tracking remains feasible. In Gaussian…",
+   "one_liner_en": "Underwater scattering, attenuation, weak texture, and limited visibility make cross-view depth estimation unreliable, even when incremental tracking remains feasible. In Gaussian…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Underwater scattering, attenuation, weak texture, and limited visibility make cross-view depth estimation unreliable, even when incremental tracking remains feasible. In Gaussian SLAM, inconsistent depths can leave gaps or duplicate surfaces. We present HistGeo-SLAM, a monocular underwater Gaussian splatting SLAM system that decouples pose updates from historical geometry fusion. An underwater-adapted MASt3R front end maintains camera poses and local depth, while a covisibility memory retrieves earlier keyframes for multi-view depth inference with an adapted \\OmegaModel{} model. The mapper aligns multi-view depth to the tracker scale and admits it only when confidence, cross-model depth agreement, and historical reprojection checks pass; rejected pixels retain valid front-end depth. Verified non-water depth initializes Gaussians, and a calibrated frozen-depth prior regularizes rendered depth and relative surface ordering. On four SeaThru-NeRF scenes and common valid MIMIR-UW targets, HistGeo-SLAM achieves the best performance compared with the baselines.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.34292",
+    "pdf": "https://arxiv.org/pdf/2612.34292"
+   },
+   "retrieved_at": "2026-12-24T04:30:15Z"
+  },
+  {
+   "id": "2612.33332",
+   "slug": "arxiv-2612.33332",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20",
+   "score": 61,
+   "domain_scores": {
+    "embodied": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models",
+   "title_en": "WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models",
+   "authors": [
+    "Weiqi Li",
+    "Dianye Huang",
+    "Hao Liu",
+    "Mianjie Yu",
+    "Xuantang Xiong",
+    "Guangrun Wang",
+    "Zhongliang Jiang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Vision-language-action models trained on human demonstrations inevitably inherit human execution timing, creating a timing gap between demonstrated trajectories and robot capabili…",
+   "one_liner_en": "Vision-language-action models trained on human demonstrations inevitably inherit human execution timing, creating a timing gap between demonstrated trajectories and robot capabili…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action models trained on human demonstrations inevitably inherit human execution timing, creating a timing gap between demonstrated trajectories and robot capabilities. Existing methods either decouple timing adaptation from policy learning or restrict every action within a chunk to a fixed time interval, hindering the balance between execution efficiency and interaction precision. We introduce WeavePace, a flow-matching VLA framework that jointly predicts robot actions and their individual pace, defined as the execution interval between consecutive generated actions. Conditioned on a speed scaling factor, a single policy supports both demonstrated and accelerated execution, speeding up transit phases while preserving or refining temporal resolution during interaction phases without explicit phase classifiers or routers. Because joint action and pace generation entangles broad trajectory progression with fine-grained local adjustments, we integrate a pace-guided multiscale wavelet refinement branch into the pretrained action expert. Decomposing pace and actions into complementary coarse and fine subspaces via Haar wavelets and Alpert multiwavelets, this branch refines the pace estimate first to guide coarse- and fine-scale action corrections at each denoising step. Built upon $π_{0.5}$, WeavePace improves both task success and execution efficiency across LIBERO, Planar and 3D Push-T, MuJoCo fluid pouring, and two real-world manipulation tasks.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.33332",
+    "pdf": "https://arxiv.org/pdf/2612.33332"
+   },
+   "retrieved_at": "2026-12-24T04:30:15Z"
+  },
+  {
+   "id": "2612.38231",
+   "slug": "arxiv-2612.38231",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "score": 83,
+   "domain_scores": {
+    "training": 83
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows",
+   "title_en": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows",
+   "authors": [
+    "Bo Zhang",
+    "Bocheng Huang",
+    "Fei Sun",
+    "Qianyu Yao",
+    "Huimei Wang"
+   ],
+   "cats": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "evaluation",
+    "benchmark"
+   ],
+   "one_liner": "Darwin-27B is a closed-source, 27B-parameter model adapted from Qwen3.8-27B through continued pretraining (CPT) and supervised fine-tuning (SFT). It targets scientific knowledge,…",
+   "one_liner_en": "Darwin-27B is a closed-source, 27B-parameter model adapted from Qwen3.8-27B through continued pretraining (CPT) and supervised fine-tuning (SFT). It targets scientific knowledge,…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Darwin-27B is a closed-source, 27B-parameter model adapted from Qwen3.8-27B through continued pretraining (CPT) and supervised fine-tuning (SFT). It targets scientific knowledge, complex reasoning, and problem solving. We propose pairing it with the existing AIPOCH Open-Science workbench for task organization, tool execution, and evidence management. Internal AIPOCH evaluation materials report scores of 97.2%, 81.4%, 63.4%, 51.1%, and 96.0% on GPQA Diamond, SciCode, CritPt v2, HLE-Diamond, and MMMU-Pro, respectively. The same materials report scores of 18.2%, 63.4%, and 41.9% on Terminal-Bench-Science 0.1, AA-AnalystAgent, and VIALS-AA, respectively. The underlying evaluation records are not publicly available. The source materials list higher scores for Darwin-27B than for Qwen3.8-27B on benchmarks where scores for both are available. Comparisons with the listed frontier models vary by benchmark. We propose organizing execution records into research traces, checking their quality, and screening them for authorization. The resulting candidate materials could support Skills reuse, future model adaptation, or both. Evaluation on held-out tasks would inform subsequent use or deployment. The joint architecture and feedback pathways are design proposals for reusing research experience systematically and supporting continued model improvement.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.38231",
+    "pdf": "https://arxiv.org/pdf/2612.38231"
+   },
+   "retrieved_at": "2026-12-24T04:30:15Z"
+  },
+  {
+   "id": "2612.34496",
+   "slug": "arxiv-2612.34496",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [],
+   "date": "2026-12-21",
+   "updated": "2026-12-22",
+   "score": 69,
+   "domain_scores": {
+    "ml": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly $NO_2$ across European Monitoring Stations",
+   "title_en": "CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly $NO_2$ across European Monitoring Stations",
+   "authors": [
+    "Mahima Kumavat",
+    "Khushwant Pilaniwala",
+    "Aditya Maheshwari"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "tags": [
+    "neural network",
+    "forecasting",
+    "spatiotemporal"
+   ],
+   "one_liner": "We propose Chronos-GNN-PINN (CGP), a novel hybrid fusion architecture that integrates a pretrained Chronos-Bolt-Tiny model, a Graph Attention Network (GAT), and Physics Informed N…",
+   "one_liner_en": "We propose Chronos-GNN-PINN (CGP), a novel hybrid fusion architecture that integrates a pretrained Chronos-Bolt-Tiny model, a Graph Attention Network (GAT), and Physics Informed N…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We propose Chronos-GNN-PINN (CGP), a novel hybrid fusion architecture that integrates a pretrained Chronos-Bolt-Tiny model, a Graph Attention Network (GAT), and Physics Informed Neural Network (PINN) principles. This model estimates monthly $NO_2$ concentration for the next one, three, and six month horizons based on twelve month historical observation data from 25 European air quality monitoring stations. Within this framework, the frozen Chronos encoder identifies temporal variations within each station's data, while GAT learns the spatial dependencies among stations with correlated $NO_2$ patterns. A cross attention mechanism integrates these two types of information to derive a learned residual correction for each month. This residual is then added to a physics inspired baseline derived from seasonal patterns and inter station graphs diffusion. We compared this model against eight other models and found that the CGP model achieved the lowest Mean Absolute Error (MAE) across all three forecast horizons, with 1.7406, 1.7540, and 1.9189 $μg/m^3$ respectively. Furthermore, an ablation study on the three month horizon demonstrated that removing the learned residual increased the MAE by 53.3\\% (the most significant impact observed in our ablation study), whereas removing the physics informed loss resulted in a minor 0.5\\% MAE increase. This framework provides a realistic, physics inspired solution for operational air quality forecasting at a continental scale and directly supports traffic management strategies, low emission zone planning, public health alerts and decarbonisation of road transport across Europe. Code and dataset are available here- \\href{https://github.com/Khushwantpil/CHRONOS_GNN_PINNS_BHARATGEN}{link}.",
+   "version": "v2",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.34496",
+    "pdf": "https://arxiv.org/pdf/2612.34496"
+   },
+   "retrieved_at": "2026-12-24T04:30:15Z"
+  },
+  {
+   "id": "2612.33859",
+   "slug": "arxiv-2612.33859",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 45,
+   "domain_scores": {
+    "perception": 45
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints",
+   "title_en": "SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints",
+   "authors": [
+    "Yanlai Yan",
+    "Feng Zhu",
+    "Jiarui Lv",
+    "Haitao Yu",
+    "Zhichao Tian",
+    "Kaihong Chen",
+    "Xiaohong Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "lidar",
+    "real-time",
+    "localization"
+   ],
+   "one_liner": "Wheel-legged survey robots can roll along paved roads and step across obstacles or between floors. Mapping these environments requires a continuous sensor trajectory through chang…",
+   "one_liner_en": "Wheel-legged survey robots can roll along paved roads and step across obstacles or between floors. Mapping these environments requires a continuous sensor trajectory through chang…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Wheel-legged survey robots can roll along paved roads and step across obstacles or between floors. Mapping these environments requires a continuous sensor trajectory through changes in wheel contact and shocks at touchdown. We introduce SmartPNT-WLR, a multisensor dataset comprising 17 mixedterrain surveys with 12.54 km of reference trajectories. A MID-360 LiDAR, two fisheye cameras, two onboard 96-channel LiDARs and IMUs record the scene and platform motion alongside measurements from all 12 leg joints and four driven wheels. Raw rover and base-station GNSS observations and separate handheld laser surveys support georeferencing and map-based localization. We evaluate against 200 Hz POSMind reference trajectories. POSMind applies bidirectional smoothing to tightly coupled GNSS/SINS outdoors and to loosely coupled scan-to-map positions and HG4930 IMU measurements indoors. Benchmarking FAST-LIVO2 revealed displacement errors after touchdown and vertical drift on a multilevel route. To constrain motion through these transitions, we developed WLR-LIVO, which estimates the MID-360 IMU velocity from loaded wheels. Supported velocities before and after a clipped landing recover the missing velocity increment. During rolling and stepping, the same contact model supplies directional velocity observations or bounds the predicted threedimensional velocity. In real-time runs, WLR-LIVO reduced route-mean aligned position RMSE by 71.5% relative to FAST-LIVO2, with lower error on 11 of the 17 routes.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.33859",
+    "pdf": "https://arxiv.org/pdf/2612.33859"
+   },
+   "retrieved_at": "2026-12-24T04:30:15Z"
+  },
+  {
+   "id": "2612.28879",
+   "slug": "arxiv-2612.28879",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "score": 59,
+   "domain_scores": {
+    "embodied": 59,
+    "training": 52
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "title_en": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "authors": [
+    "Zidong Wang",
+    "Bolun Wang",
+    "Zile Wang",
+    "Runjia Qian",
+    "Guanjie Chen",
+    "Fan Xie",
+    "Xiaoyang Tang",
+    "Yaokun Li",
+    "Yuhan Zhou",
+    "Xingyu Lai",
+    "Zeyu Lu",
+    "Xiangyuan Xue",
+    "Fan Wu",
+    "Yunyi Li",
+    "Zexiang Liu",
+    "Fei Kang",
+    "Mengyin An",
+    "Yaohui Wang",
+    "Wanli Ouyang",
+    "Yang Liu",
+    "Yangguang Li"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) l…",
+   "one_liner_en": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) l…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware. Keywords: Robot-use-agent, Agentic embodied intelligence.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.28879",
+    "pdf": "https://arxiv.org/pdf/2612.28879"
+   },
+   "retrieved_at": "2026-12-24T04:30:15Z"
+  },
+  {
+   "id": "2612.39343",
+   "slug": "arxiv-2612.39343",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "score": 69,
+   "domain_scores": {
+    "training": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+   "title_en": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+   "authors": [
+    "YongShun Wang",
+    "Yong Ma"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "tags": [
+    "post-training",
+    "pre-training",
+    "distillation"
+   ],
+   "one_liner": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical…",
+   "one_liner_en": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical NVMe SSD random-read latency fully exposed on the decode critical path. While continued pre-training systems hide SSD latency via a 1.5-layer post-attention (2-M) lookahead window and an 18 B/tok/layer single shared key head, we find that distilling such cross-head-collapsed keys onto a 100% frozen dense GQA backbone triggers a severe Minority Spike-Head Starvation Paradox: achieving 82.44% mean diffuse attention-mass recall while collapsing RULER-32K multi-needle retrieval to 46.0%. We propose FlashAdapter-KV, which flips the compression axis to head-preserving cross-M-layer group-shared INT4 anchor latent keys, paired with zero-initialized Pre-RoPE signed w=4 soft-probe pooling, Complex Reduced-Rank Regression warm-started single-layer-graph Mass-KL distillation (50M tokens, zero backbone weight updates), and a GIL-free 4 KiB-aligned io_uring + O_DIRECT asynchronous SSD engine. On frozen Qwen3-8B, FlashAdapter-KV matches the exact 18.0 B (M=4) and 34.0 B/tok/layer (M=2) resident index budgets while restoring 32K MK3 to 90.0% and 92.0%, leading all sparse baselines on RULER-128K (68.77%) and 32K Long-CoT AIME 2024/2025 (75.00% mean, suppressing 32K infinite-loop derailment), and scaling physical NVMe decoding to 81.38 tok/s at 128K B=32 (4.58x over SparDA-dagger) past the HBM OOM wall.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.39343",
+    "pdf": "https://arxiv.org/pdf/2612.39343"
+   },
+   "retrieved_at": "2026-12-24T04:30:15Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - 1) Measurement Models",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "1) Measurement Models\n since each of them is the sum of an integer ambiguity and a receiver phase bias that is common to all the satellites of the same constellation and frequency.𝒖\\boldsymbol{u}\n\\qquad\\mathbf{Q}_{\\hat{a}\\hat{a},\nLet 𝚪i\\boldsymbol{\\Gamma}_{i} denote a non-reference satellite, and let ss represent the reference satellite of the same constellation and frequency. Then, the single-differenced ambiguity of satellite pp is given asss\n## V Conclusion"
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": " precise point positioning (PPP),...However, carrier phases contain unknown integer cycle ambiguities, which must be estimated together with other unknown parameters such as position coordinates and clock offsets. If these cycle ambiguities are treated as real-valued variables, one obtains the position estimate that is called a float solution. Resolving them as integers instead, known as ambiguity resolution, produces the fixed solution. Because ambiguity resolution exploits the integer nature of the ambiguities, it is critical for rapid and precise positioning [10]."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - In addition, (57) has a solution only if for every coordinate PA,thr,i=0\\mathrm{P}_{\\mathrm{A},\\mathrm{thr},i}=0,qq",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "### III-H Partial Ambiguity Resolution\nthe fixed solution would suffer from frequent incorrect fixes, and a large number of incorrect-fix events would need to be monitored (Section III-III-G)....As mentioned in Section III-III-D, PAR determines which ambiguities are included in, and the remaining ones are kept in 𝒂i\\boldsymbol{a}_{i} as real-valued parameters (Remark 1).𝒃i\\boldsymbol{b}_{i}\nTwo selection methods are considered here:\n1) Satellite Elimination"
+  },
+  {
+   "title": "Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase - License: arXiv",
+   "url": "https://arxiv.org/html/2612.32261",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "However, accumulating TDCP-derived displacements leads to drift over time, while cycle slips can significantly degrade trajectory estimation accuracy. Relative-PPP compensates for ionospheric and tropospheric delays and satellite orbit and clock errors using error-compensated ionosphere-free TDCP (EC-IF-TDCP),\nHowever, RTK-GNSS requires real-time observations from a nearby reference station, typically within 10–20 km of the rover.\n### 2.1 PPP\nTo suppress this drift,"
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - σss,i2=σ˘i2+σ˘02−2𝒈i⊤𝚷i𝐏0𝒈0\\sigma_{ss,i}^{2}=\\breve{\\sigma}_{i}^{2}+\\breve{\\sigma}_{0}^{2}-2\\,\\boldsymbol{g}_{i}^{\\top}\\boldsymb...",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": " |\nIn addition,\nPFAtrue≤\\displaystyle\\mathrm{P}_{\\mathrm{FA}}^{\\mathrm{true}}\\leq{} | ∑q=13∑i=1NH2Q(Ti,q−αi,q−α0,qσss,i,q)\\displaystyle\\sum_{q=1}^{3}\\sum_{i=1}^{N_{\\mathrm{H}}}2Q\\left(\\frac{T_{i,q}-\\alpha_{i,q}-\\alpha_{0,q}}{\\sigma_{ss,i,q}}\\right) "
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - ruling out propagating waves as the main cause of the synchronous trough.35∘35^{\\circ}",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "These results explain why large post-flare negative excursions appear in running-mean detrended TEC maps:\nThis study examined the altitude-dependent ionospheric response to the 1 February 2026 X8.1/X8.3 solar flare and tested NOAA SWPC D-RAP 2.0 using 18 manually scaled ionosondes and native ISEE global GNSS Detrended TEC grids. Our main conclusions are:\n, 5-min cadence).... respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - dTEC(t)=dTEC0(t)+ΔTECflare(t)−1T∫t−T/2t+T/2ΔTECflare(t′)dt′\\text{dTEC}(t)=\\text{dTEC}_{0}(t)+\\Delta\\text{TEC}_{\\text{flare}}(t)-...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "At flare peak (dTEC(t)\\text{dTEC}(t)minutes, 23:58–00:00 UTC), EUV photoionization drives dTEC to its positive peak (t≈+8–10t\\approx+8\\text{--}10TECU in Australia, +0.53+0.53TECU in Japan). During recovery (+0.16+0.16minutes, 00:10–00:40 UTC),"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Station Name SZA χ\\chi Baseline fminf_{\\min} Peak fminf_{\\min} Δfmin\\Delta f_{\\min} Relative Increase Blackout Durat...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "OMNI indices (5.755.75, Kp=1.0–2.3K_{p}=1.0\\text{--}2.3 to Dst=−4\\text{Dst}=-4nT; flare-peak −6-6nT across 23:50–00:25 UTC) indicate quiet-to-unsettled geomagnetic conditions with no auroral blackout.AE=92–158\\text{AE}=92\\text{--}158"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Resolution of Detrending Filter Depressions: Transfer-function modeling (",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Resolution of Detrending Filter Depressions: Transfer-function modeling (\n) and 6-hour meridional Hovmöller keograms show that the dominant, globally synchronous post-flare negative dTEC dips are mainly artifacts of centered moving-average filtering, though filtered grids cannot rule out weaker co-existing physical disturbances (recombination, weak AGWs, or electrodynamic drifts).... showing that East Asia’s deeper trough reflects its steeper morning diurnal curvature.\n## Data Availability"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0",
+   "url": "https://arxiv.org/abs/2612.31844",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0\nUsing global GNSS detrended TEC (dTEC) grids (3,912 Japan and 750 Australia peak cells), 18 ionosondes, and NOAA D-RAP 2.0, we quantify this response.... consistent with winter [O]/[N2],... and neutral-wind dynamo transport."
+  },
+  {
+   "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.35709",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "# HERMES: A Pre-trained Foundation Model\nfor Intraday Forecasting\nThe input window covers bars of 30 to 120 minutes.\nThe model predicts the quantiles of the 20 targets (τ∈{0.1,0.5,0.9}\\tau\\in\\{0.1,0.5,0.9\\} path functionals 55×\\times horizons), and is optimized using the pinball loss [28] averaged over the 60 outputs:44"
+  },
+  {
+   "title": "AME-TS: Anchored Mixture-of-Experts for Time Series Forecasting - License: arXiv",
+   "url": "https://arxiv.org/html/2605.25166",
+   "date": "2026-12-18T00:00:00+08:00",
+   "snippet": " trend,\nTime series foundation models have achieved strong zero-shot and transfer performance by scaling Transformer-based architectures over large and diverse collections of time series Ansari et al. (2025); Cao et al. (2025);\nMotivated by this view, we propose Anchored Mixture-of-Experts (AME-TS), a structure-guided sparse time series foundation model that uses interpretable temporal descriptors to guide MoE routing.\nRecent progress in time series forecasting has been driven by large pretrained forecasting models."
+  },
+  {
+   "title": "Unlocking Prefix Sharing in Time Series Foundation Models - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.34053v1",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "Time series foundation models (TSFMs) use the same history to draw many sample paths or forecast under different scenarios of future covariates,\nIn power system operations,\nPrefix sharing also applies to training when the same history is paired with multiple scenarios, as when learning intervention effects from a simulator that provides the outcome of each intervention. Summing the gradients across branches then allows the model to learn from all outcomes with a single backward pass through the history (Section 4.3).\nOur contributions are tri-fold:"
+  },
+  {
+   "title": "FLAME: Flow Enhanced Legendre Memory Models for General Time Series Forecasting - License: arXiv",
+   "url": "https://arxiv.org/html/2512.14253v5",
+   "date": "2026-12-22T00:00:00+08:00",
+   "snippet": " a surge of pretrained time series foundation models [11, 12, 13, 14, 15, 16] have been developed for out-of-distribution tasks,\nMoreover, predicting accurate distributions over the forecasting horizon is difficult because assuming prior distributions like Isotropic Gaussian Distributions constrains the modeling capabilities of real data distributions. On the other hand, modeling arbitrarily complex distributions relies on generative mechanisms [25, 26], which may increase the model complexity and hinder the efficiency.\nSpecifically,"
+  },
+  {
+   "title": "Beyond Attention: A Probabilistic Transformer Architecture for Time-series Analysis - License: arXiv",
+   "url": "https://arxiv.org/html/2512.21435v2",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Modern time-series foundation models can forecast new series accurately without local fitting.\nIn non-stationary settings,\nConsider a daily count.\n and three foundation models pretrained on large collections of time series (Das et al., 2024; Jain and Sen, 2026; Petralia et al., 2026; Chronos Team, 2026). Even the smallest pretrained model has roughly 19 to 30 times as many parameters as DynAttn (Table 2)."
+  },
+  {
+   "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33983",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "Additionally,\nThis method is often used in robots equipped with high-precision sensors like RTK-GNSS, operating in open environments where GNSS signals are stable [7]. Therefore, the application of RTK-GNSS is widely used for autonomous navigation in agricultural robots [17, 18]....Consequently,\nTwo stereo cameras, an RTK-GNSS receiver, a 3D Lidar, and an IMU are integrated into the robot.\n RTK-GNSS,"
+  },
+  {
+   "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming",
+   "url": "https://arxiv.org/abs/2612.33983v1",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "Navigating through orchards with automated systems using RTK-GNSS or row tracking can be challenging due to factors such as uneven crop distribution, environmental obstacles, and signal instability under tree canopies. In this study, we present the design and development of an autonomous agricultural robot intended to navigate orchards and assist with pesticide spraying tasks....The localization system integrates sensor fusion, combining RTK-GNSS, visual odometry, and IMU data for enhanced accuracy. Additionally,"
+  },
+  {
+   "title": "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and Challenges - Finally, pedestrian recognition focuses on vulnerable road users whose behavior can be difficult to predict: CNN-, YOLO-, and SS...",
+   "url": "https://arxiv.org/html/2612.31362",
+   "date": "2026-12-18T00:00:00+08:00",
+   "snippet": "If perception answers what is around the vehicle, localization and mapping answer where the vehicle is and what the persistent structure of the world is. The two are tightly coupled: a metric,... with multi-sensor fusion the common thread that holds accuracy together when any single modality degrades.\nBecause no single sensor is reliable across occlusion, weather, and GPS dropout, sensor-fusion localization is the dominant paradigm: probabilistic estimators (particle filters, Kalman filters, and NDT scan matching) reconcile GNSS,"
+  },
+  {
+   "title": "Sapling-NeRF: Geo-Localised Sapling Reconstruction in Forests for Ecological Monitoring - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2602.22731v2",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": " LiDAR-based Simultaneous Localisation and Mapping (SLAM),...Our system proposes a three-level representation:\nTo overcome the limitations mentioned above, we propose to loosely couple NeRF reconstruction with LiDAR-based SLAM (Simultaneous Localisation and Mapping). By guiding the system with GNSS information (Figure 1), we can represent saplings at 3 levels of positioning and reconstruction: imprecise Earth-frame location;\nIn Figure 2, we show an overview of the proposed system."
+  },
+  {
+   "title": "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and Challenges - Figure 10.6 contrasts geometric fusion, neural and point-based scene representations, and world-scale localization as complement...",
+   "url": "https://arxiv.org/html/2612.31362",
+   "date": "2026-12-18T00:00:00+08:00",
+   "snippet": "Geometric reconstruction forms the base: geometric SLAM and dense methods fuse depth or RGB data into volumetric maps,...At global scale, visual positioning systems (VPS) combine local reconstructions into a worldwide map that lets a mobile device localize from a single image, as in Niantic’s Lightship platform. These methods are evaluated on indoor datasets such as ScanNet and Matterport3D,...The standard metrics are absolute trajectory error (ATE) for localization, surface reconstruction error for geometry,"
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879v1",
+   "date": "2026-12-17T00:00:00+08:00",
+   "snippet": "Beyond Action Policies\nAn alternative route starts from vision-language models that already reason, equipping them to perceive camera views, interpret physical feedback, and operate robots across multi-turn closed loops. Exemplified by frontier proprietary models such as GPT-6 Astra [71, 116], this direction opens a third paradigm beyond action policies:\n online reasoning,\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47])."
+  },
+  {
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning - License: arXiv",
+   "url": "https://arxiv.org/html/2612.31345",
+   "date": "2026-12-18T00:00:00+08:00",
+   "snippet": "Based on the fine-tuned model from teacher demonstrations,\nHarnesses for robot-use agents....Harness VLA [35] exposes a frozen vision-language-action model as a retryable contact-rich primitive and composes it with a small library of analytic primitives,\n while Robo-COP [34] fine-tunes the vision-language-action model policy called by the agent on demonstrations curated from deployment. Such methods are bounded by the collected data, and the agent cannot improve further through its own capability."
+  },
+  {
+   "title": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation - License: arXiv",
+   "url": "https://arxiv.org/html/2611.16246v5",
+   "date": "2026-12-22T00:00:00+08:00",
+   "snippet": "We use low-rank adaptation [9] to train the VLA on these labels and standard geodesic-expert data [13, 2, 12]. At test time the VLA navigates without the external planner.\n#### VLA.\nThe VLA needs no separate stop head.30∘30^{\\circ}\n| (4) \n4. The VLA minimizes the masked 𝒟R2R\\mathcal{D}_{\\mathrm{R2R}} loss over the mixtureL1L_{1}"
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - License: arXiv",
+   "url": "https://arxiv.org/html/2611.18372",
+   "date": "2026-12-13T00:00:00+08:00",
+   "snippet": "# Vision-Language-Action Models:\nThe term was introduced with RT-2 [1], which expressed robot actions as text tokens, co-fine-tuned a VLM on robot trajectories and web data, and showed emergent semantic generalisation.\n– Action output: how it turns vision-language features into motor commands, from discrete tokens to diffusion, flow matching and regression, usually as a chunk of future actions. – Intermediate predictions: what it predicts besides actions,...• Deployment: how it runs."
+  },
+  {
+   "title": "WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision Language Action Models - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.33332",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "# WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision Language Action Models\nVision-language-action models trained on human demonstrations inevitably inherit human execution timing, creating a timing gap between demonstrated trajectories and robot capabilities. Existing methods either decouple timing adaptation from policy learning or restrict every action within a chunk to a fixed time interval,\n under-sampling contact,\nWhen training targets are sampled at a fixed interval, the displacement between successive targets encodes how quickly the demonstrator moved."
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-18T00:00:00+08:00",
+   "snippet": " we use a LoRA-fine-tuned ESM-2 model as an attribution surrogate and use its scores to construct global and target-specific curation recipes. The recipes do not help: the global recipe matches but does not exceed the full-data baseline (0.470 0.005 across seeds),\nThe resulting attribution structure is moderately reproducible across independently fine-tuned ESM-2 and ESM-1v models and yields individual biologically interpretable training–test relationships.\n#### Data attribution and curation."
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - 5.2 Attribution rankings partially agree across backbones",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-18T00:00:00+08:00",
+   "snippet": "Attribution direction is therefore substantially reproducible even though the protein set a filtering rule derives from it is not.ρ=0.413\\rho=0.413\nOur attribution analysis is constrained by computation. TRAK is computed using a LoRA surrogate rather than the fully fine-tuned model, from a fixed subsample of 200,000 training variants. We additionally retain only the most extreme variant-level scores before aggregating attribution to proteins.\nThe global recipe did outperform size-matched random removal,"
+  },
+  {
+   "title": "A Data-Centric Perspective on the Lifecycle of Large Language Models - License: arXiv",
+   "url": "https://arxiv.org/html/2612.34128v1",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "# A Data-Centric Perspective on the Lifecycle of Large Language Models\nThese questions define a three-tier framework comprising Data Substrates, Data Creation and Selection, and Data Ingestion Strategies. We apply this framework across pretraining,... clarifying boundary distinctions such as subset selection versus training-time sampling and dataset construction versus query-time retrieval. Synthesizing the literature reveals four recurring shifts:\n constructing, selecting,\nTier 2: Data Creation and Selection (Content and Composition Transformations). Operations that construct,"
+  },
+  {
+   "title": "Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction - Mol Syst Biol, 19(78), 2023.",
+   "url": "https://arxiv.org/html/2612.30071",
+   "date": "2026-12-18T00:00:00+08:00",
+   "snippet": "## Appendix C Attribution-guided curation details\nRecipe | Baseline (no curation) | Curated | Δ\\Delta \nPer-target, base-model TRAK →\\rightarrow Full-FT† | 0.476 (Full FT) | 0.474 | −0.002-0.002 \nSize-matched random removal | 0.470 (Full FT) | 0.460±0.0030.460\\pm 0.003 | −0.009-0.009 "
+  },
+  {
+   "title": "Machine Unlearning via Decomposable LoRA Adaptation for Brain MRI Segmentation",
+   "url": "https://arxiv.org/abs/2612.36013",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "[Submitted on 21 Dec 2026]\n# Title:Machine Unlearning via Decomposable LoRA Adaptation for Brain MRI Segmentation\nBuilding on low-rank adaptation (LoRA), we train a surrogate model to predict an update for each patient. Across 698 patients, adaptation improved segmentation performance for both Swin UNETR and nnFormer....Our method removes a stored patient contribution from the model in milliseconds, avoiding the cost of refitting standard LoRA adapters or repeating full fine-tuning."
+  }
+ ]
+}
