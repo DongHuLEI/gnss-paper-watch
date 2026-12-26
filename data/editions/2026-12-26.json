@@ -1,0 +1,736 @@
+{
+ "edition": {
+  "date": "2026-12-26",
+  "number": 42,
+  "title": "2026-12-26 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 9 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 9 篇，覆盖 GNSS 高精度定位、时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "gnss",
+    "title": "GNSS 高精度定位 · 1 篇",
+    "text": "Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row…"
+   },
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric…"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs"
+   }
+  ],
+  "stats": [
+   {
+    "value": "9",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "5",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-26T04:02:03Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.35759",
+   "slug": "arxiv-2612.35759",
+   "domain": "gnss",
+   "domains": [
+    "gnss",
+    "perception",
+    "embodied"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 55,
+   "domain_scores": {
+    "gnss": 55,
+    "perception": 39,
+    "embodied": 39
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields",
+   "title_en": "Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields",
+   "authors": [
+    "Asifur Rahman",
+    "Hussein Gharakhani",
+    "John Wes Lowe",
+    "Jingdao Chen",
+    "Brian K. Pieralisi",
+    "Md Sazedur Rahman",
+    "Conner Wright"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "rtk"
+   ],
+   "one_liner": "Preharvest plastic contamination in cotton fields creates a need for autonomous ground vehicles capable of navigating crop rows and supporting robotic retrieval. This study develo…",
+   "one_liner_en": "Preharvest plastic contamination in cotton fields creates a need for autonomous ground vehicles capable of navigating crop rows and supporting robotic retrieval. This study develo…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Preharvest plastic contamination in cotton fields creates a need for autonomous ground vehicles capable of navigating crop rows and supporting robotic retrieval. This study developed and field-evaluated a single-antenna real-time kinematic global navigation satellite system (RTK-GNSS) navigation framework for a modified over-the-row unmanned ground vehicle (UGV). A controller combining cross-track error (XTE), the lateral deviation from the reference path, with proportional-derivative (PD) feedback, low-pass filtering (LPF), trajectory-derived heading feedback, steering constraints, and an adaptive-speed approach to predefined target positions (waypoints) was implemented. Straight-line guidance was evaluated on nominal 111 m reference paths at commanded speeds of 0.50, 0.75, and 1.00 m/s at Site A (gravel road) and Site B (cotton field). Waypoint navigation was evaluated at 4, 8, and 16 m spacing. The median absolute unfiltered (raw) XTE was 1.2 cm at Site A and 1.1 cm at Site B, with corresponding 95th-percentile errors of 5.5 and 3.5 cm, respectively. The mean radial waypoint acceptance distances, measured from the UGV position when the target was accepted to the commanded waypoint, were 13.8 cm at Site A and 13.5 cm at Site B, consistent with the predefined 15 cm arrival radius. The results demonstrate centimeter-scale RTK-GNSS-referenced lateral tracking and consistent target acceptance under the tested field conditions, providing a navigation foundation for subsequent integration with robotic plastic contaminant retrieval.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.35759",
+    "pdf": "https://arxiv.org/pdf/2612.35759"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  },
+  {
+   "id": "2612.33648",
+   "slug": "arxiv-2612.33648",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics"
+   ],
+   "date": "2026-12-20",
+   "updated": "2026-12-20",
+   "score": 68,
+   "domain_scores": {
+    "ml": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation",
+   "title_en": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation",
+   "authors": [
+    "Joel Janek Dabrowski",
+    "Harry Bowman",
+    "Reena Kapoor",
+    "Thevindu Weerasuriya",
+    "Josh Pinskier"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "neural network",
+    "prediction",
+    "uncertainty",
+    "physics-informed"
+   ],
+   "one_liner": "Accurate state estimation of deformable materials remains challenging due to model uncertainty, contact interactions, and limited observational data. We apply a physics-informed n…",
+   "one_liner_en": "Accurate state estimation of deformable materials remains challenging due to model uncertainty, contact interactions, and limited observational data. We apply a physics-informed n…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurate state estimation of deformable materials remains challenging due to model uncertainty, contact interactions, and limited observational data. We apply a physics-informed neural network for state estimation in fabric-forming processes. Carbon-fibre fabric is modelled as a mesh of damped springs with frictional contact against a rigid tool over continuous-time. The approach is experimentally validated on a hemispherical tool and a fabric with a 15-by-15 grid of tracked markers by 3D vision. Sparse marker observations are assimilated during training, and performance is evaluated on held-out marker locations. In a ten-fold cross validation, the approach reduces prediction errors at unseen locations by 81.6% compared to the physics baseline. Furthermore, we show how accuracy increases with increasing assimilation data and how severe sparsity is handled. Our results demonstrate that physics-informed learning with data assimilation can reconstruct full-field deformable-system states from limited observations, providing a pathway toward digital twins and decision-making for composite manufacturing processes.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.33648",
+    "pdf": "https://arxiv.org/pdf/2612.33648"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  },
+  {
+   "id": "2612.41122",
+   "slug": "arxiv-2612.41122",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 69,
+   "domain_scores": {
+    "perception": 69
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+   "title_en": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+   "authors": [
+    "Junxiang Pang",
+    "Lipu Zhou"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam",
+    "real-time",
+    "localization"
+   ],
+   "one_liner": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering, but balancing localization accuracy, rendering quality, and computational efficie…",
+   "one_liner_en": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering, but balancing localization accuracy, rendering quality, and computational efficie…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering, but balancing localization accuracy, rendering quality, and computational efficiency remains challenging. Classical sparse SLAM provides efficient localization but limited geometric priors for Gaussian mapping, while learning-based dense visual estimation introduces substantial computational costs. Geometric foundation models (GFMs) offer an alternative by providing dense geometric priors through feed-forward inference. Therefore, we propose HyViGS-SLAM, an efficient hybrid GS-SLAM system that combines classical visual-inertial estimation with GFM in an asynchronous architecture. A classical visual-inertial estimator provides real-time pose estimates, while a GFM predicts dense geometric priors. The Gaussian mapper incrementally constructs and optimizes the map using these geometric priors. To further improve mapping efficiency, we organize Gaussian map expansion and optimization at the batch level and decouple density control from the number of optimization iterations. Experiments on multiple real-world datasets demonstrate that HyViGS-SLAM achieves competitive localization accuracy and high-quality rendering while reducing computational and memory requirements. Across ORI sequences R03-R05, HyViGS-SLAM achieves 2.36 to 3.02 times the reported frame rates of VINGS-Mono and VIGS-SLAM, with 57.9% to 71.8% lower reported peak GPU memory usage. We will release our source code at https://geneta2580.github.io/HyViGS-SLAM.io/.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.41122",
+    "pdf": "https://arxiv.org/pdf/2612.41122"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  },
+  {
+   "id": "2612.40741",
+   "slug": "arxiv-2612.40741",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal",
+    "edge"
+   ],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 69,
+   "domain_scores": {
+    "embodied": 69,
+    "training": 38
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+   "title_en": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+   "authors": [
+    "Yiqi Deng",
+    "Jiafeng Xu",
+    "Haoming Xu",
+    "Xiaowen Chang",
+    "Xiurui Guo",
+    "Yaqing Xu",
+    "Hao Dong"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history. Many existing vision-language-action…",
+   "one_liner_en": "Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history. Many existing vision-language-action…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history. Many existing vision-language-action (VLA) and world-action model (WAM) policies learn action generation primarily through action-denoising objectives (e.g., diffusion or flow matching), and memory-augmented extensions often inherit these objectives when fine-tuned end-to-end. However, policies trained with these objectives may fit the aggregate action distribution associated with similar observations without adequately resolving history-dependent action choices. This suggests a potential supervision mismatch: action denoising alone may provide an insufficient training signal for learning to extract, retain, and utilize decision relevant memory. We present R3M-WAM (Rethinking Recurrent and Real-Time Memory), a lightweight memory-adaptation framework that strengthens memory learning in pretrained VLA and WAM policies through non-denoising auxiliary supervision, instantiated in this work as latent-action prediction and future-feature prediction. Its fixed-size recurrent state aggregates interaction history through online updates at action-chunk boundaries. The auxiliary branches predict these targets from cur- rent observations and accumulated memory. Designed for plug-and-play integration with large-scale pretrained VLA and WAM policies, R3 M-WAM integrates memory learning into a single stage of downstream post-training or task-specific fine-tuning. Experiments in simulation and on real robots demonstrate strong performance in memory-dependent decision-making and robotic manipulation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.40741",
+    "pdf": "https://arxiv.org/pdf/2612.40741"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  },
+  {
+   "id": "2612.41128",
+   "slug": "arxiv-2612.41128",
+   "domain": "training",
+   "domains": [
+    "training",
+    "embodied"
+   ],
+   "lenses": [
+    "uncertainty",
+    "multimodal"
+   ],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 68,
+   "domain_scores": {
+    "embodied": 52,
+    "training": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+   "title_en": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+   "authors": [
+    "Yifan Chang",
+    "Jiangnan Shao",
+    "Xiaofeng Wang",
+    "Guosheng Zhao",
+    "Xinyu Zhou",
+    "Hengtao Li",
+    "Boyuan Wang",
+    "Guan Huang",
+    "Zheng Zhu",
+    "Xingang Wang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "fine-tuning",
+    "post-training",
+    "reinforcement learning",
+    "distillation"
+   ],
+   "one_liner": "Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, parti…",
+   "one_liner_en": "Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, parti…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the emergence of flow-based policies. However, existing post-training methods primarily optimize individual manipulation tasks and struggle to extend to multi-task settings. A promising direction is On-Policy Distillation (OPD), which enables continual policy improvement from student-generated trajectories, but adapting OPD to flow-based VLA models remains an open challenge. In this paper, we propose MF-OPD, the first On-Policy Distillation framework for flow-based VLA models, enabling effective multi-task post-training while remaining practical for real-world robotic deployment. Building on the ReinFlow formulation, we recast the deterministic flow sampling process as a stochastic one and derive a per-step on-policy distillation objective over continuous action chunks. To eliminate the need for expensive online teacher interaction, we introduce an Offline Observation Buffer, which preserves on-policy supervision by accumulating observations from student rollouts. Furthermore, we propose Teacher Confidence Weighting to mitigate unreliable supervision under out-of-distribution observations, leading to more stable and effective optimization. Extensive experiments in both simulation and real-world environments demonstrate that MF-OPD consistently outperforms existing post-training baselines on diverse multi-task manipulation benchmarks, achieving an average improvement of 19.3% in simulation and 36.7% on real-world tasks while remaining practical for deployment on physical robots.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.41128",
+    "pdf": "https://arxiv.org/pdf/2612.41128"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  },
+  {
+   "id": "2612.35789",
+   "slug": "arxiv-2612.35789",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "sim2real"
+   ],
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "score": 67,
+   "domain_scores": {
+    "ml": 67
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+   "title_en": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+   "authors": [
+    "Gerardo Pastrana",
+    "Anoushka Vyas",
+    "Sina Khoshfetrat Pakazad",
+    "Henrik Ohlsson"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "transformer",
+    "forecasting",
+    "prediction",
+    "foundation model",
+    "time series"
+   ],
+   "one_liner": "Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute…",
+   "one_liner_en": "Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute to their performance and on which tasks. This work investigates how the tokenizer, the Transformer block with its position encoding, the attention support across channels, the pretraining objective, and the synthetic data generator affect a simple patch Transformer pretrained under a single recipe. These design components are varied progressively under a fixed compute budget. Each model is evaluated as a zero-shot forecaster and, with its encoder frozen, on classification, anomaly detection, and long horizon forecasting. The results show that the design components that shape the frozen embeddings differ from those that shape zero-shot forecasting. Some convolutional tokenizers and a latent prediction term in the style of I-JEPA improve classification and anomaly detection but increase the zero- shot error, the position encoding mainly affects zero-shot forecasting and depends on the tokenizer, and factored attention across channels and the alternative synthetic generators change the scores only marginally. These findings indicate that the benefit of a design component depends on the task for which the model is used",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.35789",
+    "pdf": "https://arxiv.org/pdf/2612.35789"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  },
+  {
+   "id": "2612.40204",
+   "slug": "arxiv-2612.40204",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 61,
+   "domain_scores": {
+    "perception": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements",
+   "title_en": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements",
+   "authors": [
+    "Aniket Gupta",
+    "Zihao Dong",
+    "Ajinkya Bhandare",
+    "Andrew Snowdy",
+    "Carlos Anzola Castellanos",
+    "Abhinav Reddy Kowkuntla",
+    "Alenna Spiro",
+    "Bishoy Galoaa",
+    "Dennis Giaya",
+    "Jasen Levoy",
+    "Jonah Jaffe",
+    "Lillian Miles",
+    "Mia Yim",
+    "Nikolas R. Sanderson",
+    "Parth Mahajan",
+    "Raj Harshit Srirangam",
+    "Rohith Poola",
+    "Srijan Dokania",
+    "Tapan Shashikant Patil",
+    "Xiangyu Bai",
+    "Zhexin Xu",
+    "Sarah Ostadabbas",
+    "Huaizu Jiang",
+    "Michael Everett",
+    "Hanumant Singh",
+    "David M. Rosen",
+    "Alan Papalia"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam",
+    "lidar",
+    "localization"
+   ],
+   "one_liner": "Reliable collaborative SLAM (C-SLAM) requires robots to perceive robustly enough to remain localized independently, associate observations across viewpoints and platforms while re…",
+   "one_liner_en": "Reliable collaborative SLAM (C-SLAM) requires robots to perceive robustly enough to remain localized independently, associate observations across viewpoints and platforms while re…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Reliable collaborative SLAM (C-SLAM) requires robots to perceive robustly enough to remain localized independently, associate observations across viewpoints and platforms while rejecting false matches from perceptual aliasing, and communicate over intermittent, bandwidth-limited links. Existing multi-robot datasets capture only subsets of these challenges. We present the Northeastern University Robotic Observation and Mapping (NeuROAM) dataset, collected simultaneously by five heterogeneous robots on Northeastern University's Boston campus. NeuROAM comprises 67 sequences spanning 3.95 h and 12.7 km across 14 floors of two buildings and outdoor routes, including 28 elevator rides. The robots record stereo images, LiDAR scans, inertial measurements, and inter-robot link statistics, all timestamped by a shared GNSS-disciplined clock. We provide ground-truth trajectories in a common frame and 246 manually verified intra- and inter-robot revisits. We benchmark eight single-robot SLAM systems and find that no method evaluated on complete multi-floor routes tracks all of them reliably. Camera-based methods lose tracking during rapid motion in poorly lit or textureless areas, while LiDAR-based methods struggle in geometrically degenerate environments. To separate local estimation errors from failures in collaborative mapping, we evaluate two C-SLAM systems with ground-truth odometry. Even with unrestricted communication, both systems produce distorted team maps by accepting false loop closures between floors with similar layouts. Replaying the measured communication links further limits collaboration, with both systems detecting substantially fewer inter-robot revisits. NeuROAM provides a test bed for C-SLAM systems that sustain localization, resolve perceptual ambiguity, and make effective use of intermittent communication. Project Page: https://neufieldrobotics.github.io/NeuROAM/",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.40204",
+    "pdf": "https://arxiv.org/pdf/2612.40204"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  },
+  {
+   "id": "2612.37085",
+   "slug": "arxiv-2612.37085",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-22",
+   "updated": "2026-12-22",
+   "score": 68,
+   "domain_scores": {
+    "embodied": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+   "title_en": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+   "authors": [
+    "Yuxuan Xiao",
+    "Changtong Chen",
+    "Yao Li",
+    "Shuai Shao",
+    "Weikai Shi",
+    "Zhimeng Zhao",
+    "Meng Wang",
+    "Ruoyu Pang",
+    "Jianmin Ji",
+    "Yanyong Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Recent work leverages effective reinforcement learning (RL) strategies to further improve pretrained Vision-Language-Action (VLA) models by steering action noise. However, applyin…",
+   "one_liner_en": "Recent work leverages effective reinforcement learning (RL) strategies to further improve pretrained Vision-Language-Action (VLA) models by steering action noise. However, applyin…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Recent work leverages effective reinforcement learning (RL) strategies to further improve pretrained Vision-Language-Action (VLA) models by steering action noise. However, applying such approaches to contact-rich manipulation faces three practical challenges. First, vision-only noise steering lacks explicit force/torque feedback to capture fine-grained contact dynamics that are important for action noise initialization. Second, directly steering action noise across high-dimensional action spaces and temporal horizons leads to inefficient exploration. Third, low-frequency action chunk generation limits timely responses to high-frequency contact variations during execution. To address these challenges, we propose ForceSteer, a force-aware real-world RL framework that enhances pretrained VLA models through force-guided action noise steering and adaptive compliance control. Specifically, to determine how to steer VLA actions under varying contact conditions, ForceSteer incorporates recent force/torque history alongside visual and proprioceptive observations into the noise initialization. Moreover, to improve exploration efficiency, we introduce an autoregressive noise generation mechanism that decomposes high-dimensional latent noise into consecutive low-dimensional blocks. During execution, to enable timely responses to contact variations, we develop a force-adaptive compliance control strategy that dynamically adjusts action execution using high-frequency force feedback. Additionally, we design force-aware rewards that penalize excessive interaction forces, force fluctuations, and abrupt motions to encourage safe and stable contact behavior. Extensive real-robot experiments on diverse contact-rich manipulation tasks demonstrate that ForceSteer outperforms competing methods in task success rates while reducing peak interaction forces in assembly tasks.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.37085",
+    "pdf": "https://arxiv.org/pdf/2612.37085"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  },
+  {
+   "id": "2612.36522",
+   "slug": "arxiv-2612.36522",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-22",
+   "updated": "2026-12-22",
+   "score": 68,
+   "domain_scores": {
+    "training": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+   "title_en": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+   "authors": [
+    "Linhao Zhong",
+    "Huanyi Zheng",
+    "Liyang Li",
+    "Xuehao Wang",
+    "Duochao Shi",
+    "Haokai Zhang",
+    "Jiuhe Shu",
+    "Xiaoman Li",
+    "Hao Chen",
+    "Jingdong Chen",
+    "Chunhua Shen"
+   ],
+   "cats": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "tags": [
+    "post-training",
+    "distillation",
+    "evaluation",
+    "benchmark"
+   ],
+   "one_liner": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consol…",
+   "one_liner_en": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consol…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD studies consider only single-teacher settings, and even the few MOPD studies use differing teachers, data mixtures, and protocols. Costly specialist-teacher training and multi-domain rollouts further motivate a shared basis for comparison. To bridge this gap, we benchmark 10 representative methods across six domains and three model sizes, covering standard OPD baselines, single-teacher OPD methods applied to MOPD, and dedicated MOPD methods. Our study spans 14 benchmarks and 450 checkpoint evaluations, totaling 12,915.4 recorded TPU-hours. Our evaluation yields three main findings. First, basic MOPD with standard OPD objectives already approaches the teacher composite reference, leaving limited room to improve final accuracy. Second, similar final scores mask substantial differences in convergence speed, training stability, and multi-teacher compute cost. Third, near-identical single-turn performance contrasts with sharp divergence and severe degradation on multi-turn agentic tasks. We will release all code, specialist teacher models, and evaluation pipelines, and hope this unified platform helps researchers focus more on practical MOPD beyond single-teacher settings.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.36522",
+    "pdf": "https://arxiv.org/pdf/2612.36522"
+   },
+   "retrieved_at": "2026-12-26T03:57:44Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - 2) Selection in the Decorrelated Space",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "First,\nHence,\nThen,\nIt therefore tends to fix ambiguities earlier during the convergence period.\n since each of them is the sum of an integer ambiguity and a receiver phase bias that is common to all the satellites of the same constellation and frequency.𝒖\\boldsymbol{u}\nLet 𝚪i\\boldsymbol{\\Gamma}_{i} denote a non-reference satellite, and let ss represent the reference satellite of the same constellation and frequency. Then, the single-differenced ambiguity of satellite pp is given asss"
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - V Conclusion",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "## V Conclusion\nIt accounts for measurement faults and incorrect ambiguity fixes simultaneously with a dual-layer multiple hypothesis solution separation (DL-MHSS) scheme....Partial ambiguity resolution (PAR) is also considered to improve integrity performance. Simulation results with a PPP-RTK model show the effectiveness of the proposed method and highlight the benefit of ambiguity resolution on improving both navigation accuracy and integrity. This work is beneficial to achieving accurate and high-integrity GNSS navigation.\nIndeed,... because the two estimators share measurements."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). However, GNSS precise positioning with ambiguity resolution may produce hazardously large position errors due to measurement faults and incorrect ambiguity fixes....In response,\nIf these cycle ambiguities are treated as real-valued variables, one obtains the position estimate that is called a float solution. Resolving them as integers instead, known as ambiguity resolution, produces the fixed solution.\nFor the same reason,\nFloat Solution."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - Hence, for 0≤i≤NH0\\leq i\\leq N_{\\mathrm{H}},1≤i≤NH1\\leq i\\leq N_{\\mathrm{H}}",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": " |\nThis is because, and 𝚫0\\boldsymbol{\\Delta}_{0} are determined by the all-in-view and fault-tolerant float ambiguities, whose errors are correlated; their joint probability mass function cannot be evaluated analytically. In addition,... so 𝚫0\\boldsymbol{\\Delta}_{0} is not independent of the ambiguity offsets.nin_{i}\nIf the all-in-view or a fault-tolerant solution is replaced by the float solution as described in Section III-III-G, the bound still holds."
+  },
+  {
+   "title": "Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase - License: arXiv",
+   "url": "https://arxiv.org/html/2612.32261",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "However, accumulating TDCP-derived displacements leads to drift over time, while cycle slips can significantly degrade trajectory estimation accuracy. Relative-PPP compensates for ionospheric and tropospheric delays and satellite orbit and clock errors using error-compensated ionosphere-free TDCP (EC-IF-TDCP),\nFurthermore,\n### 2.1 PPP\nEarly PPP methods were mainly intended for post-processing because precise satellite orbit and clock products were not readily available in real time.\nTo suppress this drift,\n respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Impulsive SITEC Surge (",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": " raising modeled dTEC to ΔTEC≈+1.47\\Delta\\text{TEC}\\approx+1.47TECU at +0.33+0.33min (t=+11.5t=+11.5TECU at +0.31+0.31min, capturing the positive surge toward the observed peak of t=+10t=+10TECU).+0.528+0.528\nAs a result,\n respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - with raw mean dTEC 125∘–70∘125^{\\circ}\\text{--}70^{\\circ}TECU and apparent net surge −0.173-0.173TECU) and twilight/nightside Eu...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Note: All values are in TECU ().\nAt 00:00 UTC (ΔdTEC(ϕ,λ,t)=dTEC(ϕ,λ,t)−dTEC(ϕ,λ,23:50 UTC)\\Delta\\text{dTEC}(\\phi,\\lambda,t)=\\text{dTEC}(\\phi,\\lambda,t)-\\text{dTEC}(\\phi,\\lambda,\\text{23:50~UTC})min, Panel a),... Australasia,\nMeanwhile,"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - 2024)",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Because simple 41–48%41\\text{--}48\\% scaling assumes horizontally uniform ionospheric and thermospheric conditions,\nThe Japanese observations (Figure 4) show this altitude separation clearly: all four NICT stations lay inside the positive SITEC surge (TECU), yet their bottomside ionograms kept continuous echoes with no blackout. At intermediate solar zenith angles (>+0.8–+1.3>+0.8\\text{--}+1.3),\n,"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - License: arXiv",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0\nWe examine this coupled response using global GNSS detrended total electron content (dTEC) grids (3,912 valid peak cells over Japan and 750 over Australia),\n rapid EUV photoionization produces an immediate increase in dayside column electron content,\n we evaluate the coupling between mesospheric absorption and thermospheric SITEC,\nHowever,"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Station Name SZA χ\\chi Baseline fminf_{\\min} Peak fminf_{\\min} Δfmin\\Delta f_{\\min} Relative Increase Blackout Durat...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Note: Baseline represents the pre-flare quiet mean (23:30–23:45 UTC).\nHigh-Sun Regime (\nIntermediate Regime (\nLow-Sun and Polar Regime (\n(Correlations beyond τeff≈[2αeffNe]−1\\tau_{\\text{eff}}\\approx[2\\alpha_{\\text{eff}}N_{e}]^{-1}minutes also reflect re-ionization from the secondary X2.9 flare at 00:36 UTC.)+20+20"
+  },
+  {
+   "title": "Technical Report Pythia: Toward Foundation World Models for Multimodal Time Series - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Textual context and auxiliary observations provide complementary information about temporal dynamics, yet reusable multimodal predictive representations remain underexplored. We introduce Pythia, a foundation world model that learns context-conditioned latent dynamics across datasets through a joint-embedding predictive architecture.\nTime-series foundation models learn shared forecasting behavior from heterogeneous collections of series,\nPythia-Tiny provides the main benchmark result, while matched Small-model controls examine the learning recipe and contextual inputs.\n### 2.1 Time-series foundation models"
+  },
+  {
+   "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.35709",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "# HERMES: A Pre-trained Foundation Model\nfor Intraday Forecasting\nThe input window covers bars of 30 to 120 minutes.\nThe model predicts the quantiles of the 20 targets (τ∈{0.1,0.5,0.9}\\tau\\in\\{0.1,0.5,0.9\\} path functionals 55×\\times horizons), and is optimized using the pinball loss [28] averaged over the 60 outputs:44"
+  },
+  {
+   "title": "FLAME: Flow Enhanced Legendre Memory Models for General Time Series Forecasting - License: arXiv",
+   "url": "https://arxiv.org/html/2512.14253v5",
+   "date": "2026-12-22T00:00:00+08:00",
+   "snippet": " a surge of pretrained time series foundation models [11, 12, 13, 14, 15, 16] have been developed for out-of-distribution tasks,\nMoreover, predicting accurate distributions over the forecasting horizon is difficult because assuming prior distributions like Isotropic Gaussian Distributions constrains the modeling capabilities of real data distributions. On the other hand, modeling arbitrarily complex distributions relies on generative mechanisms [25, 26], which may increase the model complexity and hinder the efficiency.\nSpecifically,"
+  },
+  {
+   "title": "Technical Report A Unified Scaling Law for Time Series Foundation Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.05269v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "A Unified Scaling Law for\n large neural models pretrained from scratch on time series,...Empirical studies show that selected supervised baselines can compete with TSFMs under particular tasks and history budgets (Xu et al., 2025; Zhang and Gilpin, 2026). Alongside these critiques,\n data,\nLet denote the capacity–history coupling coefficient, β\\beta the context coefficient, γ\\gamma the context-curvature coefficient, and qq the horizon elasticity. These local approximations giveα\\alpha"
+  },
+  {
+   "title": "Pythia: Toward Foundation World Models for Multimodal Time Series",
+   "url": "https://arxiv.org/abs/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "We introduce Pythia, a foundation world model that learns context-conditioned latent dynamics across datasets through a joint-embedding predictive architecture. A stop-gradient numerical reference guides contextual corrections to predicted future states.... reducing errors by 6.26% and 5.00% relative to the strongest model evaluated in the published MUSE leaderboard. Through a series of controlled experiments,...The results support separating predictive representation learning from probabilistic readout and show complementary contributions from entity descriptions, events, and covariates."
+  },
+  {
+   "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33983v1",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "Therefore, autonomous navigation systems among crop rows encounter many issues.\nThis method is often used in robots equipped with high-precision sensors like RTK-GNSS, operating in open environments where GNSS signals are stable [7]. Therefore, the application of RTK-GNSS is widely used for autonomous navigation in agricultural robots [17, 18].\nTwo stereo cameras, an RTK-GNSS receiver, a 3D Lidar, and an IMU are integrated into the robot."
+  },
+  {
+   "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming",
+   "url": "https://arxiv.org/abs/2612.33983",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "Navigating through orchards with automated systems using RTK-GNSS or row tracking can be challenging due to factors such as uneven crop distribution, environmental obstacles, and signal instability under tree canopies. In this study, we present the design and development of an autonomous agricultural robot intended to navigate orchards and assist with pesticide spraying tasks....The localization system integrates sensor fusion, combining RTK-GNSS, visual odometry, and IMU data for enhanced accuracy. Additionally,"
+  },
+  {
+   "title": "Descriptor: Multimodal Unstructured Drive (MUDrive) - License: arXiv",
+   "url": "https://arxiv.org/html/2612.37446",
+   "date": "2026-12-22T00:00:00+08:00",
+   "snippet": "MUDrive provides synchronized data from multiple RGB cameras, LiDAR, GPS,... deserts, snow,\nmultiple synthetic locations\n## COLLECTION METHODS AND DESIGN\n### Simulation Platform and Sensor Modeling\nThis package integrates 3D Lidar, various camera, IMU, and GNSS sensors into Unity3D, enabling physically grounded simulation of multiple sensing modalities commonly used in autonomous vehicles. In our simulator,... a GNSS/GPS module for global positioning, and an IMU sensor for inertial and motion dynamics."
+  },
+  {
+   "title": "Descriptor: Multimodal Unstructured Drive (MUDrive) - The event-level designations include: benign, in which the vehicle had normal traversal and experienced no collisions, collision...",
+   "url": "https://arxiv.org/html/2612.37446",
+   "date": "2026-12-22T00:00:00+08:00",
+   "snippet": "### Sensor Quality\nThe recorded modalities include rendered RGB camera images, LiDAR point clouds, GNSS coordinates, and IMU measurements....In particular, the simulated LiDAR measurements depend on the scene geometry and colliders, while GNSS and IMU measurements reflect the simulated vehicle state and sensor implementation. Consequently, the dataset is intended to support the development and evaluation of off-road autonomy methods in simulation;\n LiDAR, GNSS, and IMU data enable research on multimodal perception and sensor fusion,"
+  },
+  {
+   "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls - doi:10.1109/lra.2023.3315205",
+   "url": "https://arxiv.org/html/2612.39231",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "single-chip mmWave radar aided egomotion estimation via deep sensor fusion. In Proceedings of the 18th Conference on Embedded Networked Sensor Systems.\n- Sie et al. (2024) Emerson Sie, Xinyu Wu, Heyu Guo, and Deepak Vasisht.\n- Zhuang et al. (2023) Yuan Zhuang, Binliang Wang, Jianzhu Huai, and Miao Li.\nWork | Sensors | Structure from | Quadrant from "
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879v1",
+   "date": "2026-12-17T00:00:00+08:00",
+   "snippet": "Beyond Action Policies\nAn alternative route starts from vision-language models that already reason, equipping them to perceive camera views, interpret physical feedback, and operate robots across multi-turn closed loops. Exemplified by frontier proprietary models such as GPT-6 Astra [71, 116], this direction opens a third paradigm beyond action policies:\n online reasoning,\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47])."
+  },
+  {
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment - License: arXiv",
+   "url": "https://arxiv.org/html/2611.18372",
+   "date": "2026-12-13T00:00:00+08:00",
+   "snippet": "# Vision-Language-Action Models:\nThe term was introduced with RT-2 [1], which expressed robot actions as text tokens, co-fine-tuned a VLM on robot trajectories and web data, and showed emergent semantic generalisation.\n– Action output: how it turns vision-language features into motor commands, from discrete tokens to diffusion, flow matching and regression, usually as a chunk of future actions. – Intermediate predictions: what it predicts besides actions,...• Deployment: how it runs."
+  },
+  {
+   "title": "MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.36166",
+   "date": "2026-12-22T00:00:00+08:00",
+   "snippet": "Coordinating the two is challenging because the same body and gaze motions draw on different information:\n with spatial memory,\nVision-language-action (VLA) models [16] provide a framework for integrating these abilities with language-conditioned whole-body control [14, 21, 7, 10, 8, 25].\nIn preliminary trials,\nA two-stage training scheme that adds the memory path to a frozen vision path, so that the robot learns the return without changing its learned search and manipulation."
+  },
+  {
+   "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation - License: arXiv",
+   "url": "https://arxiv.org/html/2612.36514",
+   "date": "2026-12-22T00:00:00+08:00",
+   "snippet": "Focusing on hinged objects,\nHingeTrace adapts pretrained visual-language knowledge to object-motion prediction and uses the predicted trajectory to condition an execution policy (Fig. 3). Simulated and real-scene synthetic motion data train the high-level predictor;\nInspired by the patch-aligned geometric fusion in Any3D-VLA [9], we use a trainable pointwise encoder to map XYZ coordinates to features. Camera intrinsics associate points with Qwen’s merged image patches;"
+  },
+  {
+   "title": "Motion World Models for Robot Control - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.41448",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "# Motion World Models for Robot Control\nVisual world models (WMs) predict future images or their latent representations conditioned on current visual observations and actions or task instructions [15, 11].\nRynnWorld-4D and MWMs build on pretrained video models but adapt these priors differently.\nMWMs learn motion and relative-depth prediction from only RGB, with language and proprioceptive state supplied as additional policy inputs. At inference, the Action Expert uses internal features directly, without decoding future images."
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "Such mixtures are expensive to curate and to train on, and each additional source may bring supervision that conflicts with the others. On the model side,\n audio,\nMost clips in a large corpus satisfy only some of these properties, so adding them brings cost without bringing the right supervision.\n### 3.2 Data Curation and Supervision\nWe reuse SolarWM’s data engine [23] to align video, audio, metric cameras, and captions on a common timeline (Fig. 2)."
+  },
+  {
+   "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.38821",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": " we introduce Modality-Privileged On-Policy Distillation (MP-OPD), a label-free adaptation framework that exploits source question text as privileged information [43] during training. Specifically, the student first encodes the question image through recurrent latent tokens to integrate visual information before sampling discrete answer trajectories. A frozen copy of the same backbone,...At inference, the LoRA-adapted student [16] operates solely on question images, requiring neither the teacher nor source text.\nMP-OPD."
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models - Because this pose comes from the input path, the first six queries start with an empty bank",
+   "url": "https://arxiv.org/html/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "Corpus composition and mixture reconciliation....14,248 physical and hand interactions (37.3%), 8,924 environment changes (23.4%), 8,244 object edits (21.6%), and 6,753 imaginative events (17.7%). Keeping 52% event-free controls is necessary for stable exploration.\nFirst, a two-call LLM pipeline authors structured scene, before, action, and after slots from real anchor frames and counterfactual triads....Second,"
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models - 15 2 Metric World Crafter (6-step) Lyra2 (4-step) EVOKE (3-step) Echo-WM (4-step) Matrix Game 3.5 (3-step) HY Nomas ...",
+   "url": "https://arxiv.org/html/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "## 6 More Details: Data Engine and Curation\n### 6.1 Unified multi-source data engine\n and semantic screening (quality rating, entity density, scene type, and explicit indicators including blurry, ui_overlay, watermark, and near_static). Dense captions describe only persistent scene structure and lighting while excluding actions and camera terminology so text conditions do not leak camera motion.\n5,11 Partition / training subset | Clips / seqs. | Share / note "
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+   "url": "https://arxiv.org/abs/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": " and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training,...For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancing event-rich dynamics, aligned audio, and clean camera motion. This reduces FVD by 23% with one-fifth the bidirectional adaptation steps while preserving MiniMax-H3's native audio-video and text-prompted event generation capabilities. For capabilities,"
+  }
+ ]
+}
