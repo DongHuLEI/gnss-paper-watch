@@ -1,0 +1,593 @@
+{
+ "edition": {
+  "date": "2026-12-27",
+  "number": 43,
+  "title": "2026-12-27 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 7 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 7 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dyna…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 1 篇",
+    "text": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation"
+   }
+  ],
+  "stats": [
+   {
+    "value": "7",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-27T03:53:37Z",
+  "retrieval_status": "partial",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.38890",
+   "slug": "arxiv-2612.38890",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "uncertainty",
+    "physics"
+   ],
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity",
+   "title_en": "Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity",
+   "authors": [
+    "Huy Hoang Le",
+    "Kim-Anh Nguyen",
+    "Guang Lin"
+   ],
+   "cats": [
+    "cs.LG",
+    "math.NA"
+   ],
+   "tags": [
+    "uncertainty",
+    "physics-informed"
+   ],
+   "one_liner": "Accurate mean-field predictions can conceal severe uncertainty quantification errors, while learning operators for Itô stochastic partial differential equations under temporally w…",
+   "one_liner_en": "Accurate mean-field predictions can conceal severe uncertainty quantification errors, while learning operators for Itô stochastic partial differential equations under temporally w…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurate mean-field predictions can conceal severe uncertainty quantification errors, while learning operators for Itô stochastic partial differential equations under temporally white, spatially projected multiplicative noise faces costly trajectory ensembles and non-differentiable paths. We develop a physics-informed Wiener chaos operator method that learns deterministic Galerkin propagators from modal residuals without simulated trajectory supervision. Noise-amplitude preconditioning, exact lifting of band-limited initial states, sparse Wick-Hermite contractions, and separable differentiation enable direct Parseval evaluation of means, variances, and covariances. At fixed stochastic resolution, we establish small-noise-uniform relative variance stability against the closed Galerkin system under explicit boundedness and non-degeneracy assumptions, and derive reference-free modal and variance bounds for closed Burgers systems via flux symmetry and cubic cancellation. Experiments on linear advection-diffusion, convective Burgers, and cubic Allen-Cahn benchmarks show markedly higher relative variance error for Burgers than Allen-Cahn across paired unseen initial conditions against matched classical Wiener chaos references. Modal decompositions trace this gap to amplitude damping near compressive fronts, and an empirical scaling relation combining viscosity with cumulative deterministic compression predicts log-relative variance error on held-out profiles without refitting. Calibrated ensemble screening isolates reliable Burgers predictions before classical fallback, while cross-hardware benchmarks delineate break-even regimes.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.38890",
+    "pdf": "https://arxiv.org/pdf/2612.38890"
+   },
+   "retrieved_at": "2026-12-27T03:49:01Z"
+  },
+  {
+   "id": "2612.40859",
+   "slug": "arxiv-2612.40859",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 45,
+   "domain_scores": {
+    "perception": 45
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations",
+   "title_en": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations",
+   "authors": [
+    "Raj Thilak Rajan",
+    "Jasmina Lazendic-Galloway",
+    "Richard Heusdens",
+    "Mark J. Bentum"
+   ],
+   "cats": [
+    "eess.SP",
+    "astro-ph.IM"
+   ],
+   "tags": [
+    "interference",
+    "jamming",
+    "spoofing"
+   ],
+   "one_liner": "Accurate navigation and timing on Earth and in near-Earth space rely primarily on global navigation satellite systems (GNSS), whose signals are degraded in obstructed environments…",
+   "one_liner_en": "Accurate navigation and timing on Earth and in near-Earth space rely primarily on global navigation satellite systems (GNSS), whose signals are degraded in obstructed environments…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Accurate navigation and timing on Earth and in near-Earth space rely primarily on global navigation satellite systems (GNSS), whose signals are degraded in obstructed environments, vulnerable to jamming and spoofing, and unavailable in deep space. Pulsars, i.e., pulsating neutron stars, offer a complementary solution as natural beacons: the times of arrival (TOAs) of pulses from several pulsars with known timing models yield the position, velocity and clock offset of the receiver. Radio pulsar navigation has historically been seen as less plausible than its X-ray counterpart, due to the need for large antennas. We revisit it from a system-level perspective for terrestrial and space platforms, and argue that the radio band offers a larger pulsar population, a mature timing infrastructure, coherent signal processing and ground testability. We present a receiver architecture, from antenna to navigation filter, and relate its subsystems to the radiometer equation. In particular, we propose a pulsar-gated and whitened array processing approach, which estimates the steering vectors of bright pulsars under strong radio-frequency interference, enabling both beamforming and attitude estimation with a single array. For an example vehicle-mounted array of 8 m$^2$, the brightest pulsars yield a range error of approximately 1-2 km within one hour, which can bound inertial navigation drift along the line of sight or discipline the on-board clock, whereas a standalone solution i.e., position and clock from at least four pulsars, requires larger apertures.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.40859",
+    "pdf": "https://arxiv.org/pdf/2612.40859"
+   },
+   "retrieved_at": "2026-12-27T03:49:01Z"
+  },
+  {
+   "id": "2612.38446",
+   "slug": "arxiv-2612.38446",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "score": 62,
+   "domain_scores": {
+    "embodied": 62,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "title_en": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "authors": [
+    "Tianshan Zhang",
+    "Arsh Chawla",
+    "Akira Zhao",
+    "Yue Yang",
+    "Hao Tang",
+    "Zeyu Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "embodied",
+    "reinforcement learning"
+   ],
+   "one_liner": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. Howev…",
+   "one_liner_en": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. Howev…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1% success at 0.331 s per round on one A800, and on a real robot it succeeds in 100 of 120 trials without any real-robot data.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.38446",
+    "pdf": "https://arxiv.org/pdf/2612.38446"
+   },
+   "retrieved_at": "2026-12-27T03:49:01Z"
+  },
+  {
+   "id": "2612.36467",
+   "slug": "arxiv-2612.36467",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-22",
+   "updated": "2026-12-22",
+   "score": 68,
+   "domain_scores": {
+    "training": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation",
+   "title_en": "BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation",
+   "authors": [
+    "Yin Zhu",
+    "Yifu Liu",
+    "Teng Cao",
+    "Bin Yang"
+   ],
+   "cats": [
+    "cs.CL",
+    "cs.DB"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "reinforcement learning",
+    "data curation"
+   ],
+   "one_liner": "From-scratch data synthesis has emerged as a promising approach for training Text-to-SQL models, yet a critical Synthesis-Execution Gap persists: existing pipelines produce struct…",
+   "one_liner_en": "From-scratch data synthesis has emerged as a promising approach for training Text-to-SQL models, yet a critical Synthesis-Execution Gap persists: existing pipelines produce struct…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "From-scratch data synthesis has emerged as a promising approach for training Text-to-SQL models, yet a critical Synthesis-Execution Gap persists: existing pipelines produce structurally rich schemas and candidate queries but often lack sufficiently informative populated databases, limiting execution-grounded data curation and training. We propose BridgeSQL, a pipeline-agnostic, execution-grounded framework for data curation designed as a downstream stage of from-scratch synthesis pipelines. BridgeSQL introduces two core mechanisms: (1) Code-Driven Database Population, which transforms empty schemas into realistic, large-scale databases via LLM-generated code, and (2) Execution-Grounded Peer Review, which uses multi-model agreement over execution results to screen candidates and construct training targets. The resulting curated datasets naturally support both Supervised Fine-Tuning and Reinforcement Learning from Verifiable Rewards. Using the same SFT recipe on a 7B model, BridgeSQL-48k achieves 60.1% average execution accuracy across seven cross-domain benchmarks, surpassing the 58.2% achieved by SynSQL-2.5M; GRPO-based RLVR further raises its performance to 61.7%.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.36467",
+    "pdf": "https://arxiv.org/pdf/2612.36467"
+   },
+   "retrieved_at": "2026-12-27T03:49:01Z"
+  },
+  {
+   "id": "2612.38756",
+   "slug": "arxiv-2612.38756",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction",
+   "title_en": "SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction",
+   "authors": [
+    "Shiyuan Piao",
+    "Sebastian Mauricio Salas Laurens",
+    "Amritam Das",
+    "Roland Tóth"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "physics-informed",
+    "neural operator"
+   ],
+   "one_liner": "Reconstruction of electric fields plays an important role in the analysis, diagnosis, and monitoring of electromagnetic systems and especially in the characterization of their ele…",
+   "one_liner_en": "Reconstruction of electric fields plays an important role in the analysis, diagnosis, and monitoring of electromagnetic systems and especially in the characterization of their ele…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Reconstruction of electric fields plays an important role in the analysis, diagnosis, and monitoring of electromagnetic systems and especially in the characterization of their electromagnetic compatibility. Recovering the full field only from sparse measurements is challenging due to the limited sensor information and the complex spatial-temporal dynamics of physical fields. Recently, neural operator based models have been successfully applied in reconstruction problems of physical fields. However, existing methods usually rely on a fixed sensor layout and may lead to large errors on unseen sensor layouts, while retraining for each new sensor layout is computationally expensive and often impractical. Recent studies have explored neural operators for varying sensor configurations, but training them using sparse measurements data from only a limited number of sensor layouts remains challenging due to the lack of information to achieve generalization to unseen layouts. To this end, we propose a sensor-layout variable physics-informed neural operator (SVPINO), which can handle sparse measurements from varying sensor layouts. The proposed SVPINO, primarily formulated for electric field reconstruction, encodes the measurements and corresponding spatial-temporal coordinates into latent representations, which are then fused by a permutation-invariant attention based aggregation mechanism. To achieve training with sparse measurements from a single sensor layout, we propose a physics-consistent data augmentation process that generates pseudo-measurements. When the pseudo-measurements are taken as the input of the SVPINO, the model is constrained to satisfy the measurements and underlying physics by minimizing physics-consistent data augmentation loss functions. The effectiveness of SVPINO is demonstrated in various numerical cases the results.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.38756",
+    "pdf": "https://arxiv.org/pdf/2612.38756"
+   },
+   "retrieved_at": "2026-12-27T03:49:01Z"
+  },
+  {
+   "id": "2612.40558",
+   "slug": "arxiv-2612.40558",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 61,
+   "domain_scores": {
+    "embodied": 61,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+   "title_en": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+   "authors": [
+    "Bo Yin",
+    "Jingyun Chang",
+    "Yifan Chen",
+    "Kaiyou Song"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "manipulation"
+   ],
+   "one_liner": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging. Action-level supervision provides onl…",
+   "one_liner_en": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging. Action-level supervision provides onl…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging. Action-level supervision provides only indirect guidance on how tactile features should modify the policy's predictions. We introduce Surrogate-Guided Tactile Residual Learning (SuTaR), a post-training method that constructs explicit supervision for tactile residuals. SuTaR reuses a frozen pretrained tactile encoder and integrates its features through lightweight adapters that add contact-conditioned residuals to intermediate action-expert features. During training, a response surrogate predicts how candidate residual modifications change the policy's flow-velocity prediction and guides a search for modifications that reduce prediction error. The current policy verifies the selected candidates, and only residuals from candidates that reduce the error become supervision targets for the adapters. The surrogate is used only during training; deployment runs the adapted policy directly. Across six UniVTAC simulation tasks, SuTaR achieves mean success rates of 72.0% with GR00T and 69.0% with SmolVLA, improving over the corresponding baselines by 24.7 and 41.8 percentage points, respectively. Across three real-robot tasks, SuTaR achieves 62.7% mean success, compared with 49.3% for tactile residual adaptation trained without surrogate guidance and 26.7% for GR00T.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.40558",
+    "pdf": "https://arxiv.org/pdf/2612.40558"
+   },
+   "retrieved_at": "2026-12-27T03:49:01Z"
+  },
+  {
+   "id": "2612.41077",
+   "slug": "arxiv-2612.41077",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 66,
+   "domain_scores": {
+    "training": 66
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "FactorLLM1.0 Technical Report",
+   "title_en": "FactorLLM1.0 Technical Report",
+   "authors": [
+    "Yuehan Jin",
+    "Ziyang Xu",
+    "Kaiqi Zhong",
+    "Xiyuan Zhang",
+    "Gaochen Wu",
+    "Junhui Liu",
+    "Dingbin Huang",
+    "Hengyu Zhang",
+    "Yu Lei",
+    "Ze Gong",
+    "Dongting Xie",
+    "Zixiao Zhao",
+    "Junqing He",
+    "Yi Pang",
+    "Zhiyi Chen",
+    "Min Yang"
+   ],
+   "cats": [
+    "cs.CL"
+   ],
+   "tags": [
+    "fine-tuning",
+    "sft",
+    "post-training",
+    "distillation",
+    "evaluation"
+   ],
+   "one_liner": "We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriente…",
+   "one_liner_en": "We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriente…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriented training data from three complementary sources: financial research reports, public factor libraries with operator documentation, and backtest-screened distillation from strong language models. We use supervised fine-tuning (SFT) to adapt Qwen3.8-27B. To evaluate both factor-mining knowledge and the quality of generated factors, we present FactorLLM-Benchmark, built from our data and our Alpha-Kernel backtesting engine. The benchmark measures basic knowledge, answer completeness and explainability, and factor performance under full, incremental, and standalone evaluation. Small-data experiments show that several 200-example variants improve over the base model on important benchmark dimensions, although the strongest API model remains ahead on the reported aggregate metrics. These results motivate broader controlled experiments on data composition and post-training. We release the fine-tuned model weights and FactorLLM-Benchmark.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.41077",
+    "pdf": "https://arxiv.org/pdf/2612.41077"
+   },
+   "retrieved_at": "2026-12-27T03:49:01Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - 2) Selection in the Decorrelated Space",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "First,\nHence,\nThen,\nIt therefore tends to fix ambiguities earlier during the convergence period.\n since each of them is the sum of an integer ambiguity and a receiver phase bias that is common to all the satellites of the same constellation and frequency.𝒖\\boldsymbol{u}\nLet 𝚪i\\boldsymbol{\\Gamma}_{i} denote a non-reference satellite, and let ss represent the reference satellite of the same constellation and frequency. Then, the single-differenced ambiguity of satellite pp is given asss"
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - V Conclusion",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "## V Conclusion\nIt accounts for measurement faults and incorrect ambiguity fixes simultaneously with a dual-layer multiple hypothesis solution separation (DL-MHSS) scheme....Partial ambiguity resolution (PAR) is also considered to improve integrity performance. Simulation results with a PPP-RTK model show the effectiveness of the proposed method and highlight the benefit of ambiguity resolution on improving both navigation accuracy and integrity. This work is beneficial to achieving accurate and high-integrity GNSS navigation.\nIndeed,... because the two estimators share measurements."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). However, GNSS precise positioning with ambiguity resolution may produce hazardously large position errors due to measurement faults and incorrect ambiguity fixes....In response,\nIf these cycle ambiguities are treated as real-valued variables, one obtains the position estimate that is called a float solution. Resolving them as integers instead, known as ambiguity resolution, produces the fixed solution.\nFor the same reason,\nFloat Solution."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - Hence, for 0≤i≤NH0\\leq i\\leq N_{\\mathrm{H}},1≤i≤NH1\\leq i\\leq N_{\\mathrm{H}}",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": " |\nThis is because, and 𝚫0\\boldsymbol{\\Delta}_{0} are determined by the all-in-view and fault-tolerant float ambiguities, whose errors are correlated; their joint probability mass function cannot be evaluated analytically. In addition,... so 𝚫0\\boldsymbol{\\Delta}_{0} is not independent of the ambiguity offsets.nin_{i}\nIf the all-in-view or a fault-tolerant solution is replaced by the float solution as described in Section III-III-G, the bound still holds."
+  },
+  {
+   "title": "Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase - License: arXiv",
+   "url": "https://arxiv.org/html/2612.32261",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "However, accumulating TDCP-derived displacements leads to drift over time, while cycle slips can significantly degrade trajectory estimation accuracy. Relative-PPP compensates for ionospheric and tropospheric delays and satellite orbit and clock errors using error-compensated ionosphere-free TDCP (EC-IF-TDCP),\nFurthermore,\n### 2.1 PPP\nEarly PPP methods were mainly intended for post-processing because precise satellite orbit and clock products were not readily available in real time.\nTo suppress this drift,\n respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Impulsive SITEC Surge (",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": " raising modeled dTEC to ΔTEC≈+1.47\\Delta\\text{TEC}\\approx+1.47TECU at +0.33+0.33min (t=+11.5t=+11.5TECU at +0.31+0.31min, capturing the positive surge toward the observed peak of t=+10t=+10TECU).+0.528+0.528\nAs a result,\n respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - with raw mean dTEC 125∘–70∘125^{\\circ}\\text{--}70^{\\circ}TECU and apparent net surge −0.173-0.173TECU) and twilight/nightside Eu...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Note: All values are in TECU ().\nAt 00:00 UTC (ΔdTEC(ϕ,λ,t)=dTEC(ϕ,λ,t)−dTEC(ϕ,λ,23:50 UTC)\\Delta\\text{dTEC}(\\phi,\\lambda,t)=\\text{dTEC}(\\phi,\\lambda,t)-\\text{dTEC}(\\phi,\\lambda,\\text{23:50~UTC})min, Panel a),... Australasia,\nMeanwhile,"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - 2024)",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Because simple 41–48%41\\text{--}48\\% scaling assumes horizontally uniform ionospheric and thermospheric conditions,\nThe Japanese observations (Figure 4) show this altitude separation clearly: all four NICT stations lay inside the positive SITEC surge (TECU), yet their bottomside ionograms kept continuous echoes with no blackout. At intermediate solar zenith angles (>+0.8–+1.3>+0.8\\text{--}+1.3),\n,"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - License: arXiv",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0\nWe examine this coupled response using global GNSS detrended total electron content (dTEC) grids (3,912 valid peak cells over Japan and 750 over Australia),\n rapid EUV photoionization produces an immediate increase in dayside column electron content,\n we evaluate the coupling between mesospheric absorption and thermospheric SITEC,\nHowever,"
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Station Name SZA χ\\chi Baseline fminf_{\\min} Peak fminf_{\\min} Δfmin\\Delta f_{\\min} Relative Increase Blackout Durat...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Note: Baseline represents the pre-flare quiet mean (23:30–23:45 UTC).\nHigh-Sun Regime (\nIntermediate Regime (\nLow-Sun and Polar Regime (\n(Correlations beyond τeff≈[2αeffNe]−1\\tau_{\\text{eff}}\\approx[2\\alpha_{\\text{eff}}N_{e}]^{-1}minutes also reflect re-ionization from the secondary X2.9 flare at 00:36 UTC.)+20+20"
+  },
+  {
+   "title": "Technical Report Pythia: Toward Foundation World Models for Multimodal Time Series - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Textual context and auxiliary observations provide complementary information about temporal dynamics, yet reusable multimodal predictive representations remain underexplored. We introduce Pythia, a foundation world model that learns context-conditioned latent dynamics across datasets through a joint-embedding predictive architecture.\nTime-series foundation models learn shared forecasting behavior from heterogeneous collections of series,\nPythia-Tiny provides the main benchmark result, while matched Small-model controls examine the learning recipe and contextual inputs.\n### 2.1 Time-series foundation models"
+  },
+  {
+   "title": "Pythia: Toward Foundation World Models for Multimodal Time Series",
+   "url": "https://arxiv.org/abs/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "We introduce Pythia, a foundation world model that learns context-conditioned latent dynamics across datasets through a joint-embedding predictive architecture. A stop-gradient numerical reference guides contextual corrections to predicted future states.... reducing errors by 6.26% and 5.00% relative to the strongest model evaluated in the published MUSE leaderboard. Through a series of controlled experiments,...The results support separating predictive representation learning from probabilistic readout and show complementary contributions from entity descriptions, events, and covariates."
+  },
+  {
+   "title": "Technical Report A Unified Scaling Law for Time Series Foundation Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.05269v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "A Unified Scaling Law for\n large neural models pretrained from scratch on time series,...Empirical studies show that selected supervised baselines can compete with TSFMs under particular tasks and history budgets (Xu et al., 2025; Zhang and Gilpin, 2026). Alongside these critiques,\n data,\nLet denote the capacity–history coupling coefficient, β\\beta the context coefficient, γ\\gamma the context-curvature coefficient, and qq the horizon elasticity. These local approximations giveα\\alpha"
+  },
+  {
+   "title": "Technical Report Pythia: Toward Foundation World Models for Multimodal Time Series - 3.4 Independent probabilistic readout",
+   "url": "https://arxiv.org/html/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "#### Benchmark and metrics.\nWe retain all 31 baseline results published in MUSE, with their original zero-shot or dataset-specific training protocols. These cover statistical forecasters,\nIt also outperforms the other leading numerical foundation models, including TimesFM-2.5, Timer-S1, and Moirai-2.0. Relative to the multimodal foundation model Aurora (0.8973/0.6071), Tiny reduces the two errors by 23.34%/29.69%."
+  },
+  {
+   "title": "Empowering Time Series Analysis with Large-Scale Multimodal Pretraining - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2602.05646v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "To support this,\nMoreover,\nThe three modalities exhibit strong correlations and complementary characteristics, making MM-TS well-suited for multimodal pretraining to learn generalized representations. This dataset provides a solid foundation for studying multimodal foundation models.\nSpecifically,\nTo better leverage cross-modal and cross-domain features for time series understanding, we propose HORAI, a frequency-enhanced multimodal foundation model for time series analysis. It consists of two core components: the Frequency-guided Cross-Modality Encoder and the Time-Frequency Decoder."
+  },
+  {
+   "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33983v1",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "Therefore, autonomous navigation systems among crop rows encounter many issues.\nThis method is often used in robots equipped with high-precision sensors like RTK-GNSS, operating in open environments where GNSS signals are stable [7]. Therefore, the application of RTK-GNSS is widely used for autonomous navigation in agricultural robots [17, 18].\nTwo stereo cameras, an RTK-GNSS receiver, a 3D Lidar, and an IMU are integrated into the robot."
+  },
+  {
+   "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming",
+   "url": "https://arxiv.org/abs/2612.33983v1",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "Navigating through orchards with automated systems using RTK-GNSS or row tracking can be challenging due to factors such as uneven crop distribution, environmental obstacles, and signal instability under tree canopies. In this study, we present the design and development of an autonomous agricultural robot intended to navigate orchards and assist with pesticide spraying tasks....The localization system integrates sensor fusion, combining RTK-GNSS, visual odometry, and IMU data for enhanced accuracy. Additionally,"
+  },
+  {
+   "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements - 10.1109/ICRA48891.2023.10160508.",
+   "url": "https://arxiv.org/html/2612.40204",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "- Dubois et al. (2020) Dubois R, Eudes A and Fremont V (2020) AirMuseum: A heterogeneous multi-robot dataset for stereo-visual and inertial simultaneous localization and mapping.\n- Shan et al. (2020) Shan T, Englot B, Meyers D, Wang W, Ratti C and Rus D (2020) LIO-SAM: Tightly-coupled LiDAR inertial odometry via smoothing and mapping.\nOnline first."
+  },
+  {
+   "title": "Smartphone Indoor Localization Enhanced by Hierarchical Multi-Sensor Context Recognition - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.39691v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "The proposed framework can serve as a general semantic foundation capable of enhancing both model-based PDR and data-driven neural localization methods.\nSmartphone-based multimodal tracking systems have fused radio, inertial, and magnetic-field observations to improve indoor tracking robustness without dedicated user-side hardware [3, 4, 12].\nHowever, their correction rules are usually designed for a single dead-reckoning chain, making the contextual cue difficult to reuse in learned inertial odometry or other localization schemes.\nTable I summarizes this distinction."
+  },
+  {
+   "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls - doi:10.1109/lra.2023.3315205",
+   "url": "https://arxiv.org/html/2612.39231",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "single-chip mmWave radar aided egomotion estimation via deep sensor fusion. In Proceedings of the 18th Conference on Embedded Networked Sensor Systems.\n- Sie et al. (2024) Emerson Sie, Xinyu Wu, Heyu Guo, and Deepak Vasisht.\n- Zhuang et al. (2023) Yuan Zhuang, Binliang Wang, Jianzhu Huai, and Miao Li.\nWork | Sensors | Structure from | Quadrant from "
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879v1",
+   "date": "2026-12-17T00:00:00+08:00",
+   "snippet": "Beyond Action Policies\nAn alternative route starts from vision-language models that already reason, equipping them to perceive camera views, interpret physical feedback, and operate robots across multi-turn closed loops. Exemplified by frontier proprietary models such as GPT-6 Astra [71, 116], this direction opens a third paradigm beyond action policies:\n online reasoning,\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47])."
+  },
+  {
+   "title": "OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.39287v4",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": " and waypoint generation,\nSecond,\nMAM retains visual-action history in compact event tokens, and MSP initializes action generation from a context-conditioned motion distribution.\nOpenFlyV2 outperformed the other VLN models in both seen and unseen environments, achieving SR of 63.25% (506 of 800 episodes) and 51.33% (154 of 300), respectively. Collisions occurred in 2.8% of its simulated episodes (31 of 1,100)."
+  },
+  {
+   "title": "EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2609.37181v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "###### Abstract\nThese streams are synchronized at 50 Hz.\n##### Policy learning and deployment.\nWe use SAM2 (Ravi et al., 2025) to segment human forearms and wrist-mounted PICO trackers, then fill the masked regions with DiffuEraser (Li et al., 2025b). We render G1 arms from aligned joint positions and adjust their translation, rotation, and uniform scale to match human wrists and forearms before compositing onto the inpainted backgrounds."
+  },
+  {
+   "title": "1NetScribe writes policy networks for manipulation tasks it has never seen. Left: seen (training) tasks from three benchmarks. Center: inference on an unseen task. From a language instruction and scene images alone, the vision-language model writes a sequence of weight tokens; decoded and added to a base network shared by all tasks, they form the written network, which controls the robot in closed",
+   "url": "https://arxiv.org/html/2612.40615",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "Instruction-conditioned hypernetworks can also regress policy parameters [51, 3, 2], but they rely on separate regression heads trained on at most a hundred tasks within a single benchmark. Here, we instead train a vision-language model (VLM) to write visual manipulation policy weights natively, token by token, and examine how its zero-shot generalization scales across benchmarks.\n dynamic,\n#### Multi-task visuomotor policies and multimodal adaptation.\nWe concatenate these visual features with proprioception,"
+  },
+  {
+   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents - 4.2 Main Results on RLBench",
+   "url": "https://arxiv.org/html/2612.38446",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "It is below the other 3D keyframe policies (62.9–86.8%) and the VLAs with 3D inputs (88.2–91.8%). JevBot solves short tasks with a single target,\nEvery failed step-option episode ends at the round limit (Section A.1), so the policy drifts over many small moves rather than taking invalid actions. Keyframes with only 100 demonstrations per task already reach 14.9%.\nVal.:"
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "Such mixtures are expensive to curate and to train on, and each additional source may bring supervision that conflicts with the others. On the model side,\n audio,\nMost clips in a large corpus satisfy only some of these properties, so adding them brings cost without bringing the right supervision.\n### 3.2 Data Curation and Supervision\nWe reuse SolarWM’s data engine [23] to align video, audio, metric cameras, and captions on a common timeline (Fig. 2)."
+  },
+  {
+   "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.38821",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": " we introduce Modality-Privileged On-Policy Distillation (MP-OPD), a label-free adaptation framework that exploits source question text as privileged information [43] during training. Specifically, the student first encodes the question image through recurrent latent tokens to integrate visual information before sampling discrete answer trajectories. A frozen copy of the same backbone,...At inference, the LoRA-adapted student [16] operates solely on question images, requiring neither the teacher nor source text.\nMP-OPD."
+  },
+  {
+   "title": "A Data-Centric Perspective on the Lifecycle of Large Language Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.34128",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "# A Data-Centric Perspective on the Lifecycle of Large Language Models\nwhat data resources or environments are available, how examples are created or selected, and how the model consumes them. These questions define a three-tier framework comprising Data Substrates, Data Creation and Selection, and Data Ingestion Strategies. We apply this framework across pretraining,... clarifying boundary distinctions such as subset selection versus training-time sampling and dataset construction versus query-time retrieval. Synthesizing the literature reveals four recurring shifts:\n selecting,"
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models - Because this pose comes from the input path, the first six queries start with an empty bank",
+   "url": "https://arxiv.org/html/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "Corpus composition and mixture reconciliation....14,248 physical and hand interactions (37.3%), 8,924 environment changes (23.4%), 8,244 object edits (21.6%), and 6,753 imaginative events (17.7%). Keeping 52% event-free controls is necessary for stable exploration.\nFirst, a two-call LLM pipeline authors structured scene, before, action, and after slots from real anchor frames and counterfactual triads....Second,"
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models - 15 2 Metric World Crafter (6-step) Lyra2 (4-step) EVOKE (3-step) Echo-WM (4-step) Matrix Game 3.5 (3-step) HY Nomas ...",
+   "url": "https://arxiv.org/html/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "Event and memory LoRAs trained on the frozen Stage 1 initializer transfer to the fixed four-step Stage 2 student without new teachers or distillation.\n## 6 More Details: Data Engine and Curation\n captioning, or quality scoring.\n and semantic screening (quality rating, entity density, scene type, and explicit indicators including blurry, ui_overlay, watermark, and near_static).\n5,11 Partition / training subset | Clips / seqs. | Share / note "
+  }
+ ]
+}
