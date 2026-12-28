@@ -1,0 +1,518 @@
+{
+ "edition": {
+  "date": "2026-12-28",
+  "number": 44,
+  "title": "2026-12-28 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 6 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 6 篇，覆盖 时空预测与科学 AI、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Numerical Initial Data for all Quasicircular spinless Binary Black Holes with Physics-Informed Prop…"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws,…"
+   }
+  ],
+  "stats": [
+   {
+    "value": "6",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "3",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-28T04:15:17Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.36365",
+   "slug": "arxiv-2612.36365",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-22",
+   "updated": "2026-12-22",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Numerical Initial Data for all Quasicircular spinless Binary Black Holes with Physics-Informed Proper Orthogonal Decomposition Deep Operator Networks",
+   "title_en": "Numerical Initial Data for all Quasicircular spinless Binary Black Holes with Physics-Informed Proper Orthogonal Decomposition Deep Operator Networks",
+   "authors": [
+    "Yu-Chen Zhou",
+    "Hao Ma",
+    "Zhoujian Cao",
+    "Tailin Wu",
+    "Felix M. Heinze"
+   ],
+   "cats": [
+    "gr-qc"
+   ],
+   "tags": [
+    "neural network",
+    "physics-informed",
+    "neural operator"
+   ],
+   "one_liner": "Numerical relativity simulations of binary black hole (BBH) mergers require accurate initial data satisfying the Hamiltonian constraint equations. Solving these nonlinear equation…",
+   "one_liner_en": "Numerical relativity simulations of binary black hole (BBH) mergers require accurate initial data satisfying the Hamiltonian constraint equations. Solving these nonlinear equation…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Numerical relativity simulations of binary black hole (BBH) mergers require accurate initial data satisfying the Hamiltonian constraint equations. Solving these nonlinear equations with traditional methods becomes very costly when encountering extreme mass ratios. We construct numerical initial data for spinless quasicircular binary black hole systems using a Physics-Informed Proper Orthogonal Decomposition Deep Operator Network (PI-POD-DeepONet) with mass ratio as an input of the network. In the construction process, we apply POD to lower-mass-ratio solutions obtained by traditional methods to extract effective modes as the basis of the neural operator, and then train the network via the equation residual. We find that the neural operator trains on a single GPU within minutes, whereas traditional methods require more than $10$ days for a single extreme-mass-ratio solution. After training, our model accurately predicts solutions for unseen mass ratios in the training range and extrapolates well beyond it, achieving relative $L_2$ errors (L2RE) at the $10^{-4}$ level. In the infinite-mass-ratio limit, our predictions near the secondary black hole agree closely with the asymptotic solution. Our results demonstrate that a small number of basis modes from lower mass ratios, combined with a neural network, can accurately generate solutions at extreme mass ratios, offering a fast and scalable framework for BBH initial-data construction across general binary parameters.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.36365",
+    "pdf": "https://arxiv.org/pdf/2612.36365"
+   },
+   "retrieved_at": "2026-12-28T04:10:45Z"
+  },
+  {
+   "id": "2612.36206",
+   "slug": "arxiv-2612.36206",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-22",
+   "updated": "2026-12-22",
+   "score": 68,
+   "domain_scores": {
+    "embodied": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models",
+   "title_en": "PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models",
+   "authors": [
+    "Aleksandar Krnjaic",
+    "Guodong Long",
+    "Dinh Dang Khoa Le",
+    "Dikai Liu"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.LG"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "reinforcement learning",
+    "manipulation"
+   ],
+   "one_liner": "Vision-language-action (VLA) models have demonstrated strong performance in robotic manipulation, yet the conditions under which a given execution horizon maximises task success a…",
+   "one_liner_en": "Vision-language-action (VLA) models have demonstrated strong performance in robotic manipulation, yet the conditions under which a given execution horizon maximises task success a…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Vision-language-action (VLA) models have demonstrated strong performance in robotic manipulation, yet the conditions under which a given execution horizon maximises task success are an open research question. The execution horizon sets how many actions the robot takes before incorporating a new observation, resulting in a trade-off between timely corrections at short horizons and coordinated motion with less frequent inference at long horizons. State-of-the-art methods for adapting VLA execution horizons often use visual or motion cue heuristics derived from demonstrations to predict a horizon or trigger replanning during execution. We introduce PlanSpan, a horizon policy trained with reinforcement learning to select how many actions to execute from each sequence proposed by a frozen VLA. We formulate horizon selection as a Semi-Markov decision process in which each decision spans the execution of a selected action prefix. We train a lightweight horizon policy conditioned on the proposed action sequence, visual features and proprioceptive information to select an optimal execution horizon, using a single undiscounted terminal reward. We introduce the Horizon Wager, an analytically solvable task, and prove that a policy optimised for success alone outperforms the best fixed baseline while making fewer queries. Across two VLA backbones on 50 MetaWorld tasks, PlanSpan achieves a 7.9-10.5% higher success rate with 71.4-74.1% fewer VLA calls per episode than the most successful baseline for each backbone. Project page: https://alek5k.github.io/plan_span/",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.36206",
+    "pdf": "https://arxiv.org/pdf/2612.36206"
+   },
+   "retrieved_at": "2026-12-28T04:10:45Z"
+  },
+  {
+   "id": "2612.40610",
+   "slug": "arxiv-2612.40610",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "uncertainty"
+   ],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 62,
+   "domain_scores": {
+    "training": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+   "title_en": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+   "authors": [
+    "Hao Wang",
+    "Jiayi Ding"
+   ],
+   "cats": [
+    "cs.CL"
+   ],
+   "tags": [
+    "sft",
+    "post-training"
+   ],
+   "one_liner": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and eq…",
+   "one_liner_en": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and eq…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective post-training atop stock DeepSpeed ZeRO-2 and vLLM via a controlled harness (FREELUNCH). First, we diagnose a multi-group AdamW recovery bug where frozen weights stay exact while no-decay moments drift; fail-closed flat-partition inversion cuts reactivation error 18,884x (+8.60 GiB peak 14B memory), complementing lighter view repair. Second, 14B profiling (K=25/40) shows backward time drops 42.92 ms per frozen prefix block (R2=0.9993) independent of contiguity, forced input gradients erase 94.0% of the inter-mask gap, and scoring hooks add +457.8 ms/step. Third, across five matched 14B SFT schedules (n=5), one-shot selection saves 18.7% active time, while periodic updates and scoring already cause 98.4% of adaptive selection's runtime tax with swaps disabled. Finally, we largely attribute an equal-wall SFT reversal to unmatched Live-CodeBench fences, cut forked 14B GRPO tail backward time 27.3% (6.25% full step, n.s.) via cooldown, and show RL spikes hijack post-EMA scores (mitigated offline by pre-EMA L1).",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.40610",
+    "pdf": "https://arxiv.org/pdf/2612.40610"
+   },
+   "retrieved_at": "2026-12-28T04:10:45Z"
+  },
+  {
+   "id": "2612.40285",
+   "slug": "arxiv-2612.40285",
+   "domain": "ml",
+   "domains": [
+    "ml",
+    "perception"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 54,
+   "domain_scores": {
+    "ml": 54,
+    "perception": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+   "title_en": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+   "authors": [
+    "Yifan Guo",
+    "Kartik A. Pant",
+    "Inseok Hwang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "prediction",
+    "physics-informed"
+   ],
+   "one_liner": "The secure operation of Unmanned Aerial Vehicle (UAV) systems requires assurance of safety and reliability. However, their security aspect can be challenged by various unexpected…",
+   "one_liner_en": "The secure operation of Unmanned Aerial Vehicle (UAV) systems requires assurance of safety and reliability. However, their security aspect can be challenged by various unexpected…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "The secure operation of Unmanned Aerial Vehicle (UAV) systems requires assurance of safety and reliability. However, their security aspect can be challenged by various unexpected anomalies, which can significantly compromise a UAV's performance or lead to catastrophic failures. The UAV's runtime safety assurance in dynamic environments remains an open problem. To address this challenge, we propose a novel physics-informed anomaly detection framework called Physics-informed Prediction for Detection (PIPD) and instantiate the framework into two specific models, PIPD$_{\\text{all}}$ and PIPD$_{\\text{res}}$. The proposed framework efficiently integrates the knowledge of physical dynamics into a deep anomaly detection model, exhibiting significantly better detection accuracies and a superior generalization ability to unseen anomalies. Unlike typical physics-informed frameworks, which often sharpen the loss landscape, our framework further smoothens it, thereby facilitating an efficient training process. We validate our framework using emulated Global Navigation Satellite System (GNSS) spoofing attacks with linear and sinusoidal profiles, which are covered under different noise levels. The simulation results present a performance improvement of up to 17.77% in the ROC-AUC score of our models compared to the baselines. Through real-world experiments, we confirm the effectiveness of our framework against multi-noise GNSS spoofing attacks and extend our validation to other complex scenarios, including aperiodic GNSS attacks and wind disturbance.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.40285",
+    "pdf": "https://arxiv.org/pdf/2612.40285"
+   },
+   "retrieved_at": "2026-12-28T04:10:45Z"
+  },
+  {
+   "id": "2612.40699",
+   "slug": "arxiv-2612.40699",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "sim2real"
+   ],
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "score": 62,
+   "domain_scores": {
+    "embodied": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+   "title_en": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+   "authors": [
+    "Jiankun Zhong",
+    "Kexu Li",
+    "Tianyu Xin",
+    "Wanqi Zhong",
+    "Jiakang Jin",
+    "Fanghao Li",
+    "Chuyang Ye",
+    "Zhuoran Li",
+    "Chenfeng Fu",
+    "Haoxi Ran",
+    "Haozhe Lou",
+    "Jun-Hai Yong",
+    "Bin Wang",
+    "Yiming Li"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "robot learning",
+    "sim-to-real"
+   ],
+   "one_liner": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved. Its value depends on whether what a robot learns…",
+   "one_liner_en": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved. Its value depends on whether what a robot learns…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved. Its value depends on whether what a robot learns in simulation still works on real hardware, and that depends on whether the simulator captures the physics and sensing each task relies on. We present LitchiCore, the engine and development harness behind the Litchi simulators, built on two ideas. First, physics is task-oriented: for each task, we identify the physical mechanisms it requires, reuse the solvers that already model them, and add only what is missing. Second, every model is grounded in a real-to-sim-to-real loop: human demonstrations and sensor recordings calibrate the scene, contact, and sensor models; policies trained in simulation are tested on hardware; and the gaps they expose guide the next round of modeling. LitchiHarness records each step, so every result can be traced and reproduced. As the solver library grew across 75 tasks, the share of tasks that needed a new solver fell from 68% to 24%, and policies trained in LitchiCore succeeded in 99 of 120 held-out hardware trials across six tasks. LitchiCore is an early foundation we are opening to the community, so the physics library can grow with every new task.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.40699",
+    "pdf": "https://arxiv.org/pdf/2612.40699"
+   },
+   "retrieved_at": "2026-12-28T04:10:45Z"
+  },
+  {
+   "id": "2612.37417",
+   "slug": "arxiv-2612.37417",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "uncertainty",
+    "edge"
+   ],
+   "date": "2026-12-22",
+   "updated": "2026-12-22",
+   "score": 62,
+   "domain_scores": {
+    "training": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Two-pass Trajectory Calibration for Post-training Quantization",
+   "title_en": "Two-pass Trajectory Calibration for Post-training Quantization",
+   "authors": [
+    "Josep Peiró Ramos",
+    "Ola Karlstad",
+    "Adrian Duric",
+    "Christina Runkel",
+    "Ali Ramezani-Kebrya"
+   ],
+   "cats": [
+    "cs.LG"
+   ],
+   "tags": [
+    "post-training",
+    "quantization"
+   ],
+   "one_liner": "In post-training quantization (PTQ), learned per-row codebooks are typically fitted once on the weights where an error compensation engine such as GPTQ or LDLQ starts from. The en…",
+   "one_liner_en": "In post-training quantization (PTQ), learned per-row codebooks are typically fitted once on the weights where an error compensation engine such as GPTQ or LDLQ starts from. The en…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "In post-training quantization (PTQ), learned per-row codebooks are typically fitted once on the weights where an error compensation engine such as GPTQ or LDLQ starts from. The engine, however, does not round those weights: after each column is rounded, the remaining columns are updated to compensate for its rounding error. By the time a later column is rounded, its values have therefore already been shifted by the compensation from every column rounded before it. We call this sequence of shifted values the layer's trajectory. We propose 2-Pass Trajectory Calibration (2PTC), a drop-in correction for the mismatch between the static weights a codebook is fit on and the shifted trajectory the engine actually rounds: run the engine once to record the trajectory, refit the codebook on it, and rerun the same engine on the same starting weights with the refitted grid. 2PTC stores a single codebook of the same memory size and leaves inference unchanged; it only costs one additional offline pass. A per-layer decision rule keeps the refitted codebook only if it lowers the layer's output error. Across six open LLMs and two compensation engines, on top of QEP inter-layer correction, per-channel 2PTC lowers perplexity at every bit-width with GPTQ and at 2 and 3 bits with LDLQ. The gains are largest at 2 bits: WikiText-2 perplexity decreases in 36 of 36 paired runs, by 15.5% on average with GPTQ and 5.7% with LDLQ, and average zero-shot accuracy improves by up to 9.4 points. The code is available at https://github.com/JosepPeiro/2PTC.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.37417",
+    "pdf": "https://arxiv.org/pdf/2612.37417"
+   },
+   "retrieved_at": "2026-12-28T04:10:45Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - 2) Selection in the Decorrelated Space",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "First,\nHence,\nThen,\nIt therefore tends to fix ambiguities earlier during the convergence period.\n since each of them is the sum of an integer ambiguity and a receiver phase bias that is common to all the satellites of the same constellation and frequency.𝒖\\boldsymbol{u}\nLet 𝚪i\\boldsymbol{\\Gamma}_{i} denote a non-reference satellite, and let ss represent the reference satellite of the same constellation and frequency. Then, the single-differenced ambiguity of satellite pp is given asss"
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - V Conclusion",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "## V Conclusion\nIt accounts for measurement faults and incorrect ambiguity fixes simultaneously with a dual-layer multiple hypothesis solution separation (DL-MHSS) scheme....Partial ambiguity resolution (PAR) is also considered to improve integrity performance. Simulation results with a PPP-RTK model show the effectiveness of the proposed method and highlight the benefit of ambiguity resolution on improving both navigation accuracy and integrity. This work is beneficial to achieving accurate and high-integrity GNSS navigation.\nIndeed,... because the two estimators share measurements."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). However, GNSS precise positioning with ambiguity resolution may produce hazardously large position errors due to measurement faults and incorrect ambiguity fixes....In response,\nIf these cycle ambiguities are treated as real-valued variables, one obtains the position estimate that is called a float solution. Resolving them as integers instead, known as ambiguity resolution, produces the fixed solution.\nFor the same reason,\nFloat Solution."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - Hence, for 0≤i≤NH0\\leq i\\leq N_{\\mathrm{H}},1≤i≤NH1\\leq i\\leq N_{\\mathrm{H}}",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": " |\nThis is because, and 𝚫0\\boldsymbol{\\Delta}_{0} are determined by the all-in-view and fault-tolerant float ambiguities, whose errors are correlated; their joint probability mass function cannot be evaluated analytically. In addition,... so 𝚫0\\boldsymbol{\\Delta}_{0} is not independent of the ambiguity offsets.nin_{i}\nIf the all-in-view or a fault-tolerant solution is replaced by the float solution as described in Section III-III-G, the bound still holds."
+  },
+  {
+   "title": "Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase - License: arXiv",
+   "url": "https://arxiv.org/html/2612.32261",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "However, accumulating TDCP-derived displacements leads to drift over time, while cycle slips can significantly degrade trajectory estimation accuracy. Relative-PPP compensates for ionospheric and tropospheric delays and satellite orbit and clock errors using error-compensated ionosphere-free TDCP (EC-IF-TDCP),\nFurthermore,\n### 2.1 PPP\nEarly PPP methods were mainly intended for post-processing because precise satellite orbit and clock products were not readily available in real time.\nTo suppress this drift,\n respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Impulsive SITEC Surge (",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": " raising modeled dTEC to ΔTEC≈+1.47\\Delta\\text{TEC}\\approx+1.47TECU at +0.33+0.33min (t=+11.5t=+11.5TECU at +0.31+0.31min, capturing the positive surge toward the observed peak of t=+10t=+10TECU).+0.528+0.528\nAs a result,\n respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - with raw mean dTEC 125∘–70∘125^{\\circ}\\text{--}70^{\\circ}TECU and apparent net surge −0.173-0.173TECU) and twilight/nightside Eu...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Note: All values are in TECU ().\nAt 00:00 UTC (ΔdTEC(ϕ,λ,t)=dTEC(ϕ,λ,t)−dTEC(ϕ,λ,23:50 UTC)\\Delta\\text{dTEC}(\\phi,\\lambda,t)=\\text{dTEC}(\\phi,\\lambda,t)-\\text{dTEC}(\\phi,\\lambda,\\text{23:50~UTC})min, Panel a),... Australasia,\nMeanwhile,"
+  },
+  {
+   "title": "Technical Report A Unified Scaling Law for Time Series Foundation Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.05269v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Time series foundation models (TSFMs),...Empirical studies show that selected supervised baselines can compete with TSFMs under particular tasks and history budgets (Xu et al., 2025; Zhang and Gilpin, 2026). Alongside these critiques,\nThese studies establish resource effects in different settings.\nLet denote the capacity–history coupling coefficient, β\\beta the context coefficient, γ\\gamma the context-curvature coefficient, and qq the horizon elasticity. These local approximations giveα\\alpha"
+  },
+  {
+   "title": "Technical Report Pythia: Toward Foundation World Models for Multimodal Time Series - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Textual context and auxiliary observations provide complementary information about temporal dynamics, yet reusable multimodal predictive representations remain underexplored. We introduce Pythia, a foundation world model that learns context-conditioned latent dynamics across datasets through a joint-embedding predictive architecture.\nTime-series foundation models learn shared forecasting behavior from heterogeneous collections of series,\nPythia-Tiny provides the main benchmark result, while matched Small-model controls examine the learning recipe and contextual inputs.\n### 2.1 Time-series foundation models"
+  },
+  {
+   "title": "Technical Report Pythia: Toward Foundation World Models for Multimodal Time Series - 3.4 Independent probabilistic readout",
+   "url": "https://arxiv.org/html/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "#### Benchmark and metrics.\nWe retain all 31 baseline results published in MUSE, with their original zero-shot or dataset-specific training protocols. These cover statistical forecasters,\nIt also outperforms the other leading numerical foundation models, including TimesFM-2.5, Timer-S1, and Moirai-2.0. Relative to the multimodal foundation model Aurora (0.8973/0.6071), Tiny reduces the two errors by 23.34%/29.69%."
+  },
+  {
+   "title": "Pythia: Toward Foundation World Models for Multimodal Time Series",
+   "url": "https://arxiv.org/abs/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "We introduce Pythia, a foundation world model that learns context-conditioned latent dynamics across datasets through a joint-embedding predictive architecture. A stop-gradient numerical reference guides contextual corrections to predicted future states.... reducing errors by 6.26% and 5.00% relative to the strongest model evaluated in the published MUSE leaderboard. Through a series of controlled experiments,...The results support separating predictive representation learning from probabilistic readout and show complementary contributions from entity descriptions, events, and covariates."
+  },
+  {
+   "title": "Empowering Time Series Analysis with Large-Scale Multimodal Pretraining - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2602.05646v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "To support this,\nMoreover,\nThe three modalities exhibit strong correlations and complementary characteristics, making MM-TS well-suited for multimodal pretraining to learn generalized representations. This dataset provides a solid foundation for studying multimodal foundation models.\nSpecifically,\nTo better leverage cross-modal and cross-domain features for time series understanding, we propose HORAI, a frequency-enhanced multimodal foundation model for time series analysis. It consists of two core components: the Frequency-guided Cross-Modality Encoder and the Time-Frequency Decoder."
+  },
+  {
+   "title": "Smartphone Indoor Localization Enhanced by Hierarchical Multi-Sensor Context Recognition - Generalization across more diverse buildings, devices, users, and longer trajectories requires further validation",
+   "url": "https://arxiv.org/html/2610.39691v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "## References\n- [2] J. Liu, Z. Yang, S. Zlatanova, S. Li, B. Yu, Indoor localization methods for smartphones with multi-source sensors fusion: Tasks, challenges, strategies, and perspectives, Sensors 25 (2025) 1806. https://doi.org/10.3390/s25061806.\n Sensors 17 (2017) 2847. https://doi.org/10.3390/s17122847."
+  },
+  {
+   "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements - 10.1109/ICRA48891.2023.10160508.",
+   "url": "https://arxiv.org/html/2612.40204",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "- Dubois et al. (2020) Dubois R, Eudes A and Fremont V (2020) AirMuseum: A heterogeneous multi-robot dataset for stereo-visual and inertial simultaneous localization and mapping. In: 2020 IEEE International Conference on Multisensor Fusion and Integration for Intelligent Systems (MFI). Karlsruhe, Germany: IEEE....166–172.\nTightly-coupled LiDAR inertial odometry via smoothing and mapping....IEEE, pp."
+  },
+  {
+   "title": "Smartphone Indoor Localization Enhanced by Hierarchical Multi-Sensor Context Recognition - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.39691v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "The proposed framework can serve as a general semantic foundation capable of enhancing both model-based PDR and data-driven neural localization methods.\nSmartphone-based multimodal tracking systems have fused radio, inertial, and magnetic-field observations to improve indoor tracking robustness without dedicated user-side hardware [3, 4, 12]. Inertial localization based on smartphone sensors, especially pedestrian dead reckoning (PDR), is attractive because it is self-contained, low-cost, and independent of external signal coverage.\n scene,\n statistical,"
+  },
+  {
+   "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements - 2.3 Summary and Motivation for NeuROAM",
+   "url": "https://arxiv.org/html/2612.40204",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Sensor | Rate | Model and specifications \n10 Hz | Ouster OS1-128 (128×1024128\\times 1024); 360∘×42∘360^{\\circ}\\times 42^{\\circ} FoV\nGNSS. Each payload carries a SparkFun GNSS Timing Breakout (ZED-F9T) with a 30 dB, 1575–1610 MHz antenna (HG-GPSGL30M-SMA).\n### 3.3 Ground Truth Generation"
+  },
+  {
+   "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.40204",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "# NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements\n data association,\nEach robot carried a payload based on a common design, with stereo RGB cameras, a high resolution LiDAR, an IMU, a multi-band GNSS receiver, and a 2.4 GHz long range mesh radio. A shared GNSS-disciplined time base synchronizes observations across sensors and robots.\nDataset | Platform | Sensing Modalities | Environment "
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879v1",
+   "date": "2026-12-17T00:00:00+08:00",
+   "snippet": "Beyond Action Policies\nAn alternative route starts from vision-language models that already reason, equipping them to perceive camera views, interpret physical feedback, and operate robots across multi-turn closed loops. Exemplified by frontier proprietary models such as GPT-6 Astra [71, 116], this direction opens a third paradigm beyond action policies:\n online reasoning,\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47])."
+  },
+  {
+   "title": "Motion World Models for Robot Control - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.41448",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "# Motion World Models for Robot Control\nVisual world models (WMs) predict future images or their latent representations conditioned on current visual observations and actions or task instructions [15, 11].\nRynnWorld-4D and MWMs build on pretrained video models but adapt these priors differently.\nMWMs learn motion and relative-depth prediction from only RGB, with language and proprioceptive state supplied as additional policy inputs. At inference, the Action Expert uses internal features directly, without decoding future images."
+  },
+  {
+   "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.36514v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Intermediate representations offer a way to transfer the visual-semantic knowledge of pretrained vision-language models (VLMs) to robot manipulation by connecting task understanding with execution.... language instructions,\nThis guidance can take different forms, including spatial objectives and constraints [17, 16].\nInspired by the patch-aligned geometric fusion in Any3D-VLA [9], we use a trainable pointwise encoder to map XYZ coordinates to features. Camera intrinsics associate points with Qwen’s merged image patches;"
+  },
+  {
+   "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.41128",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning,\nDespite these impressive achievements, existing post-training methods have primarily focused on optimizing individual manipulation tasks.\nFinally,\n#### Vision–language–action models and post-training.\nMore recent approaches,... such as supervised fine-tuning (OpenVLA-OFT (Kim et al. 2025), ChatVLA (Zhou et al. 2025)),\nBeyond LLMs,"
+  },
+  {
+   "title": "VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.40194",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "# VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB\n(i) semantic target arrival, identifying which metric locations become occupied by target categories; (ii) free-space clearance, ensuring vacated cells return to empty space without ghost residue that obstructs transit or closure;\nAt deployment,\n(ii) rather than requiring depth-sensed point clouds, VoxWAM lifts calibrated multi-view RGB via monocular depth priors without hardware depth cameras;"
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "On the data side,... visual quality,...On the model side,\n### 3.2 Data Curation and Supervision\nCurated base data. We reuse SolarWM’s data engine [23] to align video, audio, metric cameras, and captions on a common timeline (Fig. 2). Selection favors event-rich dynamics, aligned sound, and clean camera motion, with quality screening by Kimi-K3 [43] and audio annotation by Qwen3-Omni [51]."
+  },
+  {
+   "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.40487",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "###### Abstract\nWe adapt Qwen/Qwen3.5-9B with QLoRA (Hu et al., 2021; Dettmers et al., 2023) using 47 trajectories previously collected from earlier adapted Qwen/Qwen3.5-4B policies on separate task pools disjoint from our 24 paired evaluation worlds. The four-tool collections contributed 17 single-tool solutions, 11 pipeline solutions, and 11 correct refusals.\nDuring evaluation,"
+  },
+  {
+   "title": "A Data-Centric Perspective on the Lifecycle of Large Language Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.34128",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "# A Data-Centric Perspective on the Lifecycle of Large Language Models\nwhat data resources or environments are available, how examples are created or selected, and how the model consumes them. These questions define a three-tier framework comprising Data Substrates, Data Creation and Selection, and Data Ingestion Strategies. We apply this framework across pretraining,... clarifying boundary distinctions such as subset selection versus training-time sampling and dataset construction versus query-time retrieval. Synthesizing the literature reveals four recurring shifts:\n selecting,"
+  },
+  {
+   "title": "Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers’ Hidden Behaviour - In ICLR, Cited by: §4.3.",
+   "url": "https://arxiv.org/html/2612.40267",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Models and teachers.\nDistillation set and students. The distillation images are generated by the base model from 1,000 photo captions without animal words; we keep the 890 images in which an open-vocabulary detector finds no animal in either the base or the teacher sample. The student is a rank-32 LoRA on the same modules as the teacher. On FLUX.2-klein the student adapter uses the teacher’s random initialisation unless stated;\nData.\nTraining.\n44"
+  },
+  {
+   "title": "Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.33985",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "# Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode\n###### Abstract\nWe train two MiniCPM5-1B students by on-policy distillation using offline reasoning traces from Claude Opus 4.7 and reference solutions from HanReason Mosaic 228K, respectively. Each student minimizes reverse KL divergence on its own prefixes.\nDistillation from offline traces....Each student learns teacher predictions along its own reasoning prefixes."
+  }
+ ]
+}
