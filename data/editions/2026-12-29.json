@@ -1,0 +1,647 @@
+{
+ "edition": {
+  "date": "2026-12-29",
+  "number": 45,
+  "title": "2026-12-29 · 研究日报",
+  "subtitle": "GNSS 与电离层为主线，连接科学 AI、具身智能和模型训练。",
+  "kicker": "DAILY RESEARCH",
+  "blurb": "本期 8 篇，0 篇图文全文导读、0 篇既有摘要级解读；自动导读仍待核验。",
+  "overview": [
+   "本期收录 8 篇，覆盖 时空预测与科学 AI、工程感知与多源融合、具身智能与机器人、模型训练与高效适配。",
+   "AI 解读来自可核验的摘要或网页摘录，不等于人工审稿或全文精读；证据引用与迁移建议分开显示。",
+   "初筛分数只用于领域排序，不评价论文质量。没有新稿的领域不会用无关论文凑数。"
+  ],
+  "threads": [
+   {
+    "domain": "ml",
+    "title": "时空预测与科学 AI · 2 篇",
+    "text": "Critical exponents, topological transitions, and physics-informed prediction in a low-order atmosph…"
+   },
+   {
+    "domain": "perception",
+    "title": "工程感知与多源融合 · 2 篇",
+    "text": "Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory"
+   },
+   {
+    "domain": "embodied",
+    "title": "具身智能与机器人 · 2 篇",
+    "text": "Narua-0: An Agentic-Native Model for Embodied Navigation"
+   },
+   {
+    "domain": "training",
+    "title": "模型训练与高效适配 · 2 篇",
+    "text": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice A…"
+   }
+  ],
+  "stats": [
+   {
+    "value": "8",
+    "label": "本期论文"
+   },
+   {
+    "value": "0",
+    "label": "AI 解读"
+   },
+   {
+    "value": "4",
+    "label": "覆盖领域"
+   },
+   {
+    "value": "6",
+    "label": "研究方向"
+   }
+  ],
+  "note": [
+   "来源为 arXiv 元数据及标注过的公开网页，未向模型发送飞书原文或私有数据。",
+   "AI 提炼的事实要求有来源；自动校验不能替代人工核验。",
+   "每日提前触发并安排补跑；GitHub Actions 可能延迟，站点会显示实际检查时间。"
+  ],
+  "generated_at": "2026-12-29T05:29:45Z",
+  "retrieval_status": "ok",
+  "ai_status": "ready",
+  "full_readings": 0,
+  "reading_skill": "paper-deep-reading"
+ },
+ "papers": [
+  {
+   "id": "2612.43468",
+   "slug": "arxiv-2612.43468",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-27",
+   "updated": "2026-12-27",
+   "score": 62,
+   "domain_scores": {
+    "ml": 62
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Critical exponents, topological transitions, and physics-informed prediction in a low-order atmospheric circulation model",
+   "title_en": "Critical exponents, topological transitions, and physics-informed prediction in a low-order atmospheric circulation model",
+   "authors": [
+    "Ju Kang"
+   ],
+   "cats": [
+    "nlin.CD",
+    "cond-mat.stat-mech",
+    "physics.ao-ph"
+   ],
+   "tags": [
+    "prediction",
+    "physics-informed"
+   ],
+   "one_liner": "Low-order atmospheric models connect large-scale winds to baroclinic waves, yet their routes to chaos are seldom tied to critical scaling and global topology. In the Lorenz-84 mod…",
+   "one_liner_en": "Low-order atmospheric models connect large-scale winds to baroclinic waves, yet their routes to chaos are seldom tied to critical scaling and global topology. In the Lorenz-84 mod…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Low-order atmospheric models connect large-scale winds to baroclinic waves, yet their routes to chaos are seldom tied to critical scaling and global topology. In the Lorenz-84 model, we identify a torus-to-Möbius transition governed by a double-covering bifurcation of the dominant Lyapunov bundle, whose topology changes from annulus to Möbius as a control parameter varies. The same model exhibits three routes to chaos: homoclinic-type bursting, period doubling, and intermittency. Amplitude equations near the Hopf onset are quantitatively valid only in a narrow neighborhood of onset, so the period-doubling thresholds are obtained by numerical continuation. These thresholds yield the Feigenbaum ratio $δ=4.668$ and critical exponents $ν_T=0.451$, $γ=0.440$, and $ν_{\\mathrm{loc}}=0.999$, in agreement with renormalization predictions. The Shilnikov logarithmic period law applies to a true homoclinic crossing; the long-period orbit at $b=1.9$ is a relaxation oscillation and therefore does not provide a direct measurement of that law. A hybrid physics-informed network trained over 20 independent random seeds raises the $50\\%$ prediction horizon from $22.27\\pm5.12$ to $23.61\\pm5.17$ time units (about $6\\%$), while the strict $10\\%$ horizon is statistically unchanged ($0.489\\pm0.284$ versus $0.502\\pm0.322$). Finally, we outline a data-facing pathway in which ERA5 zonal-mean winds and wave amplitudes define effective Lorenz-84 variables and the computed exponents and topological indicators serve as interpretable features for physics-informed early warning. The results provide a reproducible benchmark for critical exponents in Lorenz-type systems and connect local bifurcation scaling, homoclinic organization, and global torus topology, suggesting that changes in invariant-torus topology may provide precursors of abrupt regime shifts in atmospheric circulation.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.43468",
+    "pdf": "https://arxiv.org/pdf/2612.43468"
+   },
+   "retrieved_at": "2026-12-29T05:25:00Z"
+  },
+  {
+   "id": "2612.41628",
+   "slug": "arxiv-2612.41628",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-25",
+   "updated": "2026-12-25",
+   "score": 61,
+   "domain_scores": {
+    "perception": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory",
+   "title_en": "Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory",
+   "authors": [
+    "Marcus Abate",
+    "Nathan Hughes",
+    "Yun Chang",
+    "Lukas Rosenberger Schmid",
+    "Luca Carlone"
+   ],
+   "cats": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "tags": [
+    "slam",
+    "lidar",
+    "real-time"
+   ],
+   "one_liner": "Robots in dynamic environments must maintain an up-to-date belief about the scene and its evolution over time. Keeping such a belief consistent is difficult due to moving entities…",
+   "one_liner_en": "Robots in dynamic environments must maintain an up-to-date belief about the scene and its evolution over time. Keeping such a belief consistent is difficult due to moving entities…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Robots in dynamic environments must maintain an up-to-date belief about the scene and its evolution over time. Keeping such a belief consistent is difficult due to moving entities, such as people, and to changes between visits. Our previous work introduced the Spatio-temporal Metric-semantic SLAM (SMS) problem and Khronos, a real-time system that unifies short-term dynamics and long-term changes. Khronos optimizes a dense history of the scene online from locally consistent fragments, so its map and optimization grow with the duration of operation. We present Khronos-2, a system for SMS whose map is bounded by the spatial extent of the scene rather than the duration of operation. To this end, we propose an approximate marginalization of the robot poses out of the deformation graph. For a translation-only model of the graph, we prove that this marginalization is exact and in closed form. We also prove that the coupling between control points decays exponentially with the time between their observations, so the graph can be built without forming the dense marginal. We develop a lifelong mapping module that registers revisits in the archived map, corrects drift in place without the robot trajectory, and fuses redundant geometry while preserving evidence of change. Our evaluation spans simulation and wheeled, legged, and handheld platforms with RGB-D and lidar sensors, indoors and outdoors. Khronos-2 matches or exceeds Khronos on nearly all metrics of our prior work, and reduces map size by 84.9% at accuracy matching the unfused map over nearly one hour of revisits.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.41628",
+    "pdf": "https://arxiv.org/pdf/2612.41628"
+   },
+   "retrieved_at": "2026-12-29T05:25:00Z"
+  },
+  {
+   "id": "2612.42510",
+   "slug": "arxiv-2612.42510",
+   "domain": "embodied",
+   "domains": [
+    "embodied",
+    "training"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-26",
+   "updated": "2026-12-26",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76,
+    "training": 31
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+   "title_en": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+   "authors": [
+    "Xiao Liu",
+    "Yifan Du",
+    "Minghui Jia",
+    "Jianghao Leng",
+    "Xiongji Yang",
+    "Jinming Li",
+    "Qiwei Xu",
+    "Senhong Huang",
+    "Guangxu Zhu"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "embodied",
+    "navigation"
+   ],
+   "one_liner": "Agentic navigation offers a clear path toward general embodied navigation. Prior systems, however, still rely either on end-to-end vision-language-action (VLA) models trained on m…",
+   "one_liner_en": "Agentic navigation offers a clear path toward general embodied navigation. Prior systems, however, still rely either on end-to-end vision-language-action (VLA) models trained on m…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Agentic navigation offers a clear path toward general embodied navigation. Prior systems, however, still rely either on end-to-end vision-language-action (VLA) models trained on millions of samples or on closed frontier models hosted in the cloud that prevent onboard deployment. We introduce Narua-0, the first agentic-native navigation model built inside an embodied harness. Inside this harness, Narua-0 plans, observes, and recovers from errors without remote models or dense action prediction, while remaining compact enough for onboard deployment. To collect closed-loop supervision over long routes, we propose Autonomous Rollout with Ground-Truth-Guided Recovery (ARGR), which turns failed rollouts into clean trajectories containing realistic errors and recovery steps. After post-training inside the harness, Narua-0 reaches 71.5% success on R2R-CE and 73.3% on RxR-CE from only 4.3k simulation episodes and 18 H100 GPU-hours, lifting the base model from 9.3% and 10.4%. It outperforms zero-shot closed VLM systems and matches or exceeds large VLAs using $20\\times$ to $200\\times$ less training compute. Trained only in simulation, the frozen model transfers zero-shot to real-world deployment and long-horizon reconstructed scenes. Compact agentic-native models can therefore generalize across scenes and embodiments with far less data.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.42510",
+    "pdf": "https://arxiv.org/pdf/2612.42510"
+   },
+   "retrieved_at": "2026-12-29T05:25:00Z"
+  },
+  {
+   "id": "2612.41890",
+   "slug": "arxiv-2612.41890",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "edge"
+   ],
+   "date": "2026-12-25",
+   "updated": "2026-12-25",
+   "score": 76,
+   "domain_scores": {
+    "training": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "title_en": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "authors": [
+    "Yangzhuo Li",
+    "Yifu Chen",
+    "Shengpeng Ji",
+    "Shangyue Jia",
+    "Hongchen Pan",
+    "Changhao Pan",
+    "Jingyu Lu",
+    "Tianle Liang",
+    "Haorong Ying",
+    "Wenrui Liu",
+    "Fei Liu",
+    "Sitong Cheng",
+    "Liumeng Xue",
+    "Lin Li",
+    "Qingyang Hong"
+   ],
+   "cats": [
+    "eess.AS",
+    "cs.AI",
+    "cs.LG",
+    "cs.MM",
+    "cs.SD"
+   ],
+   "tags": [
+    "sft",
+    "post-training",
+    "evaluation",
+    "benchmark"
+   ],
+   "one_liner": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain wi…",
+   "one_liner_en": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain wi…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.41890",
+    "pdf": "https://arxiv.org/pdf/2612.41890"
+   },
+   "retrieved_at": "2026-12-29T05:25:00Z"
+  },
+  {
+   "id": "2612.42092",
+   "slug": "arxiv-2612.42092",
+   "domain": "ml",
+   "domains": [
+    "ml"
+   ],
+   "lenses": [
+    "physics"
+   ],
+   "date": "2026-12-25",
+   "updated": "2026-12-25",
+   "score": 61,
+   "domain_scores": {
+    "ml": 61
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "FIRE: Physics-Informed Inference of Fokker-Planck Transport Coefficients for Outer Radiation Belt Electrons from Van Allen Probes Observations",
+   "title_en": "FIRE: Physics-Informed Inference of Fokker-Planck Transport Coefficients for Outer Radiation Belt Electrons from Van Allen Probes Observations",
+   "authors": [
+    "Luis Eduardo Antunes Vieira",
+    "José Paulo Marchezi",
+    "Ligia Alves da Silva",
+    "Paulo Ricardo Jauer",
+    "Livia Ribeiro Alves",
+    "Marcos Vinicius Dias Silveira",
+    "Vitor M. Souza",
+    "Fernando L. Guarnieri",
+    "Paulo J. A. Simões",
+    "David B. Jess",
+    "Claudia Medeiros",
+    "Daniele da Silva F. Medeiros",
+    "Tiago M. Ferrer",
+    "Alisson Dal Lago",
+    "Hui Li",
+    "Ezequiel Echer",
+    "Franciele Carlesso",
+    "Adriany Rodrigues Barbosa",
+    "Ivana Yoshie Sumida",
+    "Bruno Fernandes Garcia",
+    "José Matheus Rocha",
+    "Idowu Raji"
+   ],
+   "cats": [
+    "physics.space-ph",
+    "physics.plasm-ph"
+   ],
+   "tags": [
+    "neural network",
+    "prediction",
+    "physics-informed"
+   ],
+   "one_liner": "Relativistic electrons in the outer radiation belt are shaped by radial transport, local acceleration, and loss, observed only through their net effect on the flux. We present FIR…",
+   "one_liner_en": "Relativistic electrons in the outer radiation belt are shaped by radial transport, local acceleration, and loss, observed only through their net effect on the flux. We present FIR…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Relativistic electrons in the outer radiation belt are shaped by radial transport, local acceleration, and loss, observed only through their net effect on the flux. We present FIRE (Fokker-Planck Inference of Radiation-belt Electrons), a physics-informed neural network, conditioned on the solar wind and geomagnetic state, that reconstructs the electron flux from 0.24 to 4.2 MeV over 2014 to 2016 as a function of L-shell, local time, pitch angle, energy, and time from the Van Allen Probes, and returns the fields of the Fokker-Planck equation: three diffusion coefficients, a source rate, and a lifetime. It reproduces the assimilated relativistic fluxes with prediction efficiencies of 0.94 to 0.97 and a withheld channel with 0.89, and follows GOES fluxes at geosynchronous orbit, outside its domain, with dayside correlations of 0.73 to 0.89. In the September 2014 storm, a dropout and a recovery in a high-speed stream, the radial diffusion coefficient and the lifetime remain at their priors, the source is not used, and energy diffusion feeds the recovery at ten times the rate of radial transport, a partition set by the fields left free, not a measurement of local acceleration. The reconstructed phase space density develops an internal maximum at $L^{*} \\approx 5.2$ during the recovery, as observed. The inferred radial diffusion coefficient matches in level that derived from ground magnetometer power, and follows that of a global magnetohydrodynamic simulation across two shocks but not during the stream. The flux alone does not determine the transport coefficients; that requires wave and precipitation measurements.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.42092",
+    "pdf": "https://arxiv.org/pdf/2612.42092"
+   },
+   "retrieved_at": "2026-12-29T05:25:00Z"
+  },
+  {
+   "id": "2612.41852",
+   "slug": "arxiv-2612.41852",
+   "domain": "perception",
+   "domains": [
+    "perception"
+   ],
+   "lenses": [],
+   "date": "2026-12-25",
+   "updated": "2026-12-25",
+   "score": 54,
+   "domain_scores": {
+    "perception": 54
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping",
+   "title_en": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping",
+   "authors": [
+    "Xiaoyi Zhong",
+    "Lijie Wang",
+    "Xieyuanli Chen",
+    "Yuxin Fan",
+    "Shuhang Ji",
+    "Kenghou Hoi",
+    "Qianhao Wang",
+    "Jialiang Hou",
+    "Fei Gao"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "slam",
+    "lidar"
+   ],
+   "one_liner": "Multi-session LiDAR mapping aligns independent trajectories while keeping overlapping scans geometrically consistent. Pose graph optimization (PGO) corrects trajectory drift witho…",
+   "one_liner_en": "Multi-session LiDAR mapping aligns independent trajectories while keeping overlapping scans geometrically consistent. Pose graph optimization (PGO) corrects trajectory drift witho…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "Multi-session LiDAR mapping aligns independent trajectories while keeping overlapping scans geometrically consistent. Pose graph optimization (PGO) corrects trajectory drift without eliminating point-cloud misalignment, whereas global LiDAR bundle adjustment (BA) scales poorly and local BA struggles with region selection, subproblem size control, and globally consistent fusion. We present DIVE-Mapping, a metric-divergence-guided framework for large-scale multi-session mapping. Evaluated directly on registered point clouds, metric divergence and its pose-information matrix provide a physically interpretable geometric criterion jointly capturing alignment evidence strength and directional observability across heterogeneous LiDARs and optimization stages. From coarsely aligned trajectories, DIVE-Mapping extracts and verifies continuous overlap regions, uses pre-BA information to split large regions into size-controlled, strongly coupled subproblems for local spatial BA, and weights global PGO factors with post-BA information to propagate local refinements across sessions without per-dataset tuning. Across public and self-collected datasets spanning five LiDAR types with a single parameter set, it outperforms multi-session SLAM, map-merging, and BA baselines in trajectory accuracy, map quality, and global relocalization, reducing average absolute trajectory error by $51.5\\%$ while running up to $6.0\\times$ faster and using up to $59.7\\%$ less peak memory than hierarchical BA.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.41852",
+    "pdf": "https://arxiv.org/pdf/2612.41852"
+   },
+   "retrieved_at": "2026-12-29T05:25:00Z"
+  },
+  {
+   "id": "2612.41909",
+   "slug": "arxiv-2612.41909",
+   "domain": "embodied",
+   "domains": [
+    "embodied"
+   ],
+   "lenses": [
+    "multimodal"
+   ],
+   "date": "2026-12-25",
+   "updated": "2026-12-25",
+   "score": 76,
+   "domain_scores": {
+    "embodied": 76
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
+   "title_en": "DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
+   "authors": [
+    "Changhong He",
+    "Xuetao Xing",
+    "Zhibo Zhang"
+   ],
+   "cats": [
+    "cs.RO"
+   ],
+   "tags": [
+    "vision-language-action",
+    "vla",
+    "world model",
+    "manipulation"
+   ],
+   "one_liner": "In contact-rich dexterous manipulation, world models enable action refinement before execution by predicting action consequences. However, existing world models primarily rely on…",
+   "one_liner_en": "In contact-rich dexterous manipulation, world models enable action refinement before execution by predicting action consequences. However, existing world models primarily rely on…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "In contact-rich dexterous manipulation, world models enable action refinement before execution by predicting action consequences. However, existing world models primarily rely on visual predictions, which struggle to distinguish physically different interactions with similar visual appearances but distinct contact states and mechanical loads. Moreover, relating short-term predictions to eventual task success and using this relationship to refine action sequences remains challenging. To address these challenges, we propose DexWAR, a framework that uses a world model to guide action refinement for reliable dexterous manipulation. To capture load changes that are difficult to discern visually, we develop a torque-augmented world model that jointly predicts future visual features and torque trajectories for action sequences proposed by a vision-language-action (VLA) policy. We introduce an action evaluator that maps the world model's short-term predictions to a score indicative of eventual task success. We propose failure-aware state sampling (FASS) to train the evaluator by contrasting successful and failed rollouts that start from the same decision state with different actions. At inference time, DexWAR backpropagates the score gradient through the world model to the action sequence and iteratively refines the actions while keeping all model parameters fixed. In simulation, DexWAR achieves a mean success rate of 65.42% on eight DexSuite tasks. On eight DexJoCo tasks, the corresponding rates are 69.58% under rand-obj and 52.33% under rand-full. We will report results for the DexJoCo2 industrial tasks in a future update. On real-world industrial assembly tasks, DexWAR achieves a mean success rate of 41.5%, an improvement of 14.5 percentage points over the base policy.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.41909",
+    "pdf": "https://arxiv.org/pdf/2612.41909"
+   },
+   "retrieved_at": "2026-12-29T05:25:00Z"
+  },
+  {
+   "id": "2612.42431",
+   "slug": "arxiv-2612.42431",
+   "domain": "training",
+   "domains": [
+    "training"
+   ],
+   "lenses": [
+    "data-efficient"
+   ],
+   "date": "2026-12-25",
+   "updated": "2026-12-25",
+   "score": 68,
+   "domain_scores": {
+    "training": 68
+   },
+   "tier": "检索初筛",
+   "auto": true,
+   "reading_status": "metadata",
+   "title_zh": "Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs",
+   "title_en": "Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs",
+   "authors": [
+    "Khagendra Khatri"
+   ],
+   "cats": [
+    "cs.CV",
+    "cs.CL",
+    "cs.LG",
+    "cs.RO"
+   ],
+   "tags": [
+    "lora",
+    "fine-tuning",
+    "evaluation",
+    "benchmark"
+   ],
+   "one_liner": "On the Visual Spatial Reasoning (VSR) benchmark, what changes after fine-tuning when a model receives the original image, a substitute image, a blank image, or only the statement?…",
+   "one_liner_en": "On the Visual Spatial Reasoning (VSR) benchmark, what changes after fine-tuning when a model receives the original image, a substitute image, a blank image, or only the statement?…",
+   "lead_zh": "自动检索条目，尚未生成中文解读。以下为 arXiv 原始摘要；初筛分数不代表论文质量。",
+   "lead_en": "Retrieved from arXiv. No AI interpretation is available yet; metadata and abstract are from the source.",
+   "abstract_en": "On the Visual Spatial Reasoning (VSR) benchmark, what changes after fine-tuning when a model receives the original image, a substitute image, a blank image, or only the statement? I evaluate Qwen2-VL-7B and SmolVLM2-2.2B before LoRA adaptation and after three fresh training runs per family. Across 2,195 test statements, matched-image accuracy rises by 5.06 percentage points at 7B (paired image-cluster 95% CI [3.53,6.61]) and 3.16 points at 2B ([1.98,4.32]). With one fixed image shuffle, the matched-minus-shuffled gap widens by 4.40 points ([2.77,6.05]) and 3.16 points ([1.84,4.50]), respectively. Shuffled accuracy changes little. On the 1,674 rows whose source image is absent from the full training manifest, matched gains persist at +4.56 [2.74,6.37] (7B) and +2.75 [1.41,4.07] (2B) points. The control predictions reveal a strong preference for one answer that depends on the checkpoint and input format. At 7B, the base checkpoint answers false on every blank-image and text-only input. After tuning, it answers true on 8.0--9.7% of blank-image inputs and 24.7--30.1% of text-only inputs. Relation substitutions elicit more answer changes in both families. On pairs scored as invariant to horizontal reflection, answer agreement stays near 89% while agreement with both assigned labels rises. The edited labels lack independent human validation. No evaluation image--statement pair occurs in the training manifest, although 491 of 2,195 evaluation rows (22.4%) share a source image with the training partition.",
+   "version": "v1",
+   "links": {
+    "abs": "https://arxiv.org/abs/2612.42431",
+    "pdf": "https://arxiv.org/pdf/2612.42431"
+   },
+   "retrieved_at": "2026-12-29T05:25:00Z"
+  }
+ ],
+ "discovery": [
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - 2) Selection in the Decorrelated Space",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "First,\nHence,\nThen,\nIt therefore tends to fix ambiguities earlier during the convergence period.\n since each of them is the sum of an integer ambiguity and a receiver phase bias that is common to all the satellites of the same constellation and frequency.𝒖\\boldsymbol{u}\nLet 𝚪i\\boldsymbol{\\Gamma}_{i} denote a non-reference satellite, and let ss represent the reference satellite of the same constellation and frequency. Then, the single-differenced ambiguity of satellite pp is given asss"
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - V Conclusion",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "## V Conclusion\nIt accounts for measurement faults and incorrect ambiguity fixes simultaneously with a dual-layer multiple hypothesis solution separation (DL-MHSS) scheme....Partial ambiguity resolution (PAR) is also considered to improve integrity performance. Simulation results with a PPP-RTK model show the effectiveness of the proposed method and highlight the benefit of ambiguity resolution on improving both navigation accuracy and integrity. This work is beneficial to achieving accurate and high-integrity GNSS navigation.\nIndeed,... because the two estimators share measurements."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - License: arXiv",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": "Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). However, GNSS precise positioning with ambiguity resolution may produce hazardously large position errors due to measurement faults and incorrect ambiguity fixes....In response,\nIf these cycle ambiguities are treated as real-valued variables, one obtains the position estimate that is called a float solution. Resolving them as integers instead, known as ambiguity resolution, produces the fixed solution.\nFor the same reason,\nFloat Solution."
+  },
+  {
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution - Hence, for 0≤i≤NH0\\leq i\\leq N_{\\mathrm{H}},1≤i≤NH1\\leq i\\leq N_{\\mathrm{H}}",
+   "url": "https://arxiv.org/html/2612.33196",
+   "date": "2026-12-20T00:00:00+08:00",
+   "snippet": " |\nThis is because, and 𝚫0\\boldsymbol{\\Delta}_{0} are determined by the all-in-view and fault-tolerant float ambiguities, whose errors are correlated; their joint probability mass function cannot be evaluated analytically. In addition,... so 𝚫0\\boldsymbol{\\Delta}_{0} is not independent of the ambiguity offsets.nin_{i}\nIf the all-in-view or a fault-tolerant solution is replaced by the float solution as described in Section III-III-G, the bound still holds."
+  },
+  {
+   "title": "Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase - License: arXiv",
+   "url": "https://arxiv.org/html/2612.32261",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "However, accumulating TDCP-derived displacements leads to drift over time, while cycle slips can significantly degrade trajectory estimation accuracy. Relative-PPP compensates for ionospheric and tropospheric delays and satellite orbit and clock errors using error-compensated ionosphere-free TDCP (EC-IF-TDCP),\nFurthermore,\n### 2.1 PPP\nEarly PPP methods were mainly intended for post-processing because precise satellite orbit and clock products were not readily available in real time.\nTo suppress this drift,\n respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - Impulsive SITEC Surge (",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": " raising modeled dTEC to ΔTEC≈+1.47\\Delta\\text{TEC}\\approx+1.47TECU at +0.33+0.33min (t=+11.5t=+11.5TECU at +0.31+0.31min, capturing the positive surge toward the observed peak of t=+10t=+10TECU).+0.528+0.528\nAs a result,\n respectively."
+  },
+  {
+   "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0 - with raw mean dTEC 125∘–70∘125^{\\circ}\\text{--}70^{\\circ}TECU and apparent net surge −0.173-0.173TECU) and twilight/nightside Eu...",
+   "url": "https://arxiv.org/html/2612.31844v1",
+   "date": "2026-12-19T00:00:00+08:00",
+   "snippet": "Note: All values are in TECU ().\nAt 00:00 UTC (ΔdTEC(ϕ,λ,t)=dTEC(ϕ,λ,t)−dTEC(ϕ,λ,23:50 UTC)\\Delta\\text{dTEC}(\\phi,\\lambda,t)=\\text{dTEC}(\\phi,\\lambda,t)-\\text{dTEC}(\\phi,\\lambda,\\text{23:50~UTC})min, Panel a),... Australasia,\nMeanwhile,"
+  },
+  {
+   "title": "Technical Report Pythia: Toward Foundation World Models for Multimodal Time Series - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "[\nTextual context and auxiliary observations provide complementary information about temporal dynamics, yet reusable multimodal predictive representations remain underexplored. We introduce Pythia, a foundation world model that learns context-conditioned latent dynamics across datasets through a joint-embedding predictive architecture.\nTime-series foundation models learn shared forecasting behavior from heterogeneous collections of series,\nThis progress raises a representation-learning question:\nPythia-Tiny provides the main benchmark result, while matched Small-model controls examine the learning recipe and contextual inputs."
+  },
+  {
+   "title": "Technical Report Pythia: Toward Foundation World Models for Multimodal Time Series - The second-stage loss learns this combination while preserving the pretrained representation",
+   "url": "https://arxiv.org/html/2610.05240v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "#### Benchmark and metrics.\nTiny is our headline configuration;\n#### Comparisons.\nIt also outperforms the other leading numerical foundation models, including TimesFM-2.5, Timer-S1, and Moirai-2.0. Relative to the multimodal foundation model Aurora (0.8973/0.6071), Tiny reduces the two errors by 23.34%/29.69%.\nAll methods train on the same corpus with total sampled exposure comparable to Tiny’s two-stage training."
+  },
+  {
+   "title": "Pythia: Toward Foundation World Models for Multimodal Time Series",
+   "url": "https://arxiv.org/abs/2610.05240",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "A stop-gradient numerical reference guides contextual corrections to predicted future states.... reducing errors by 6.26% and 5.00% relative to the strongest model evaluated in the published MUSE leaderboard. Through a series of controlled experiments, we investigate how to design a time-series world model through shared pretraining and how joint-embedding predictive learning can incorporate multimodal information. The results support separating predictive representation learning from probabilistic readout and show complementary contributions from entity descriptions, events, and covariates."
+  },
+  {
+   "title": "Technical Report A Unified Scaling Law for Time Series Foundation Models - (2026) show that the relationship between useful lookback and forecast horizon varies across datasets for tuned linear models",
+   "url": "https://arxiv.org/html/2610.05269v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "### A.3 Analysis and controversy surrounding TSFMs\n respectively. Zhang et al. (2025) combine a representation learned by principal component analysis on a multi-domain corpus with a linear head trained on the available history,...QuitoBench and FETS report context- and horizon-dependent model comparisons on application-traffic and energy data, respectively (Xue et al., 2026; Obermeier et al., 2026). These studies establish the importance of history budgets and task-specific adaptation."
+  },
+  {
+   "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models - License: arXiv",
+   "url": "https://arxiv.org/html/2612.27840",
+   "date": "2026-12-17T00:00:00+08:00",
+   "snippet": "In urban computing, recent spatio-temporal foundation models (STFMs) have demonstrated strong transferability and forecasting capabilities in both zero-shot and few-shot settings. However, these models typically require large-scale spatio-temporal pre-training and substantial computational resources.\nThis trend has motivated a new line of research on pre-trained time-series foundation models (TSFMs) and spatio-temporal foundation models (STFMs),...Representative STFMs,\nMeanwhile,\nComplementary to large-scale pre-training,\nHH"
+  },
+  {
+   "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.40204",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "We present the Northeastern University Robotic Observation and Mapping (NeuROAM) dataset, collected simultaneously by five heterogeneous robots on Northeastern University’s Boston campus.\n caves,\nMulti-modal sensor payload. Each robot carried a payload based on a common design, with stereo RGB cameras, a high resolution LiDAR, an IMU, a multi-band GNSS receiver, and a 2.4 GHz long range mesh radio. A shared GNSS-disciplined time base synchronizes observations across sensors and robots."
+  },
+  {
+   "title": "Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields",
+   "url": "https://arxiv.org/abs/2612.35759v1",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "# Title:Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields\nStraight-line guidance was evaluated on nominal 111 m reference paths at commanded speeds of 0.50, 0.75, and 1.00 m/s at Site A (gravel road) and Site B (cotton field). Waypoint navigation was evaluated at 4, 8, and 16 m spacing."
+  },
+  {
+   "title": "FROG : A Field Report on Odometer & Gyroscope Odometry for Automotive Applications - 0.051",
+   "url": "https://arxiv.org/html/2612.24759v1",
+   "date": "2026-12-15T00:00:00+08:00",
+   "snippet": "|\nOver the of Boreas RT, og odometry displays an average relative translation error of 643km643\\text{\\,}\\mathrm{km}, without any failure, and outperforms several sota lidar(-inertial) frameworks. More importantly, its accuracy is consistent across environments:\n the online calibration of the encoder-gyroscope extrinsics with sparse GNSS measurements [17] appears as a simple and effective mitigation that does not require a high-end GNSS/INS solution."
+  },
+  {
+   "title": "World SLAM Model: Joint World Modeling for SLAM and Navigation - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2609.32626v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "SLAM has long served as a fundamental spatial module for robotics [4].... a SLAM system estimates camera motion and scene structure from a stream of observations, and supplies the resulting poses and maps to downstream planning and control [1],\nHowever, directly using SLAM outputs still leaves state estimation and navigation separately optimized, preventing navigation objectives from shaping how the world state is learned and maintained. We argue that navigation should instead benefit from SLAM itself, including its mechanisms for maintaining memory and correcting accumulated errors."
+  },
+  {
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.28879v1",
+   "date": "2026-12-17T00:00:00+08:00",
+   "snippet": "Beyond Action Policies\nAn alternative route starts from vision-language models that already reason, equipping them to perceive camera views, interpret physical feedback, and operate robots across multi-turn closed loops. Exemplified by frontier proprietary models such as GPT-6 Astra [71, 116], this direction opens a third paradigm beyond action policies:\n online reasoning,\nEarly approaches fine-tuned vision-language backbones to predict discrete action tokens (e.g., RT-2 [7] and OpenVLA [47])."
+  },
+  {
+   "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.36514v2",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Intermediate representations offer a way to transfer the visual-semantic knowledge of pretrained vision-language models (VLMs) to robot manipulation by connecting task understanding with execution.... language instructions,\nThis guidance can take different forms, including spatial objectives and constraints [17, 16].\nInspired by the patch-aligned geometric fusion in Any3D-VLA [9], we use a trainable pointwise encoder to map XYZ coordinates to features. Camera intrinsics associate points with Qwen’s merged image patches;"
+  },
+  {
+   "title": "1NetScribe writes policy networks for manipulation tasks it has never seen. Left: seen (training) tasks from three benchmarks. Center: inference on an unseen task. From a language instruction and scene images alone, the vision-language model writes a sequence of weight tokens; decoded and added to a base network shared by all tasks, they form the written network, which controls the robot in closed",
+   "url": "https://arxiv.org/html/2612.40615v1",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "Two designs make network writing learnable.\nInstruction-conditioned hypernetworks can also regress policy parameters [51, 3, 2], but they rely on separate regression heads trained on at most a hundred tasks within a single benchmark. Here, we instead train a vision-language model (VLM) to write visual manipulation policy weights natively, token by token, and examine how its zero-shot generalization scales across benchmarks.\n dynamic,\nDuring execution,\nWe concatenate these visual features with proprioception,"
+  },
+  {
+   "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining - ORIGIN-0 (Ours) 94.1 78.0 26.4 97.4 81.7 73.2 96.3 78.1",
+   "url": "https://arxiv.org/html/2612.40796v2",
+   "date": "2026-12-25T00:00:00+08:00",
+   "snippet": "A closer breakdown reveals a distinct capability profile.... geometric,\nVision-Language-Action Models (VLA) \nGalaxeaVLA (Jiang et al., 2025) | 3B† | 62.72 | 12.72 | 37.72 | 14 \nX-VLA (Zheng et al., 2025) | 0.9B | 67.96 | 20.95 | 44.46 | 24 "
+  },
+  {
+   "title": "AffordanceWAM: Affordance-Aware Joint World–Action Modeling for Robot Manipulation - CALVIN ABCD.→\\rightarrow",
+   "url": "https://arxiv.org/html/2609.22332v4",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Avg.\n##### Affordance as a Vision–Language–Action interaction interface.\nThe two affordance components are generated under language conditioning: Scalar Affordance identifies task-relevant interaction regions, while Affordance Heatmap associates them with visual context through auxiliary World supervision....The consistent control gains therefore support the combined affordance representation as an effective interaction interface: language specifies task intent, affordance grounds that intent in the visual world, and action generation determines how the grounded interaction is executed.\n color-,"
+  },
+  {
+   "title": "SolarWM-Lite: Less Is More for Interactive World Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.39765",
+   "date": "2026-12-23T00:00:00+08:00",
+   "snippet": "On the data side,... visual quality,...On the model side,\n### 3.2 Data Curation and Supervision\nCurated base data. We reuse SolarWM’s data engine [23] to align video, audio, metric cameras, and captions on a common timeline (Fig. 2). Selection favors event-rich dynamics, aligned sound, and clean camera motion, with quality screening by Kimi-K3 [43] and audio annotation by Qwen3-Omni [51]."
+  },
+  {
+   "title": "A Data-Centric Perspective on the Lifecycle of Large Language Models - Thank you for making 35 years of open science possible",
+   "url": "https://arxiv.org/html/2612.34128",
+   "date": "2026-12-21T00:00:00+08:00",
+   "snippet": "# A Data-Centric Perspective on the Lifecycle of Large Language Models\nwhat data resources or environments are available, how examples are created or selected, and how the model consumes them. These questions define a three-tier framework comprising Data Substrates, Data Creation and Selection, and Data Ingestion Strategies. We apply this framework across pretraining,... clarifying boundary distinctions such as subset selection versus training-time sampling and dataset construction versus query-time retrieval. Synthesizing the literature reveals four recurring shifts:\n selecting,"
+  },
+  {
+   "title": "Agentic-Teacher: An Autonomous Data Engine for VLA Post-Training - At deployment, the fine-tuned VLA runs standalone from raw observations without the VLM agent or external tools",
+   "url": "https://arxiv.org/html/2611.17394v3",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "We additionally use representative tasks from LIBERO-Object and LIBERO-Goal for data curation ablations and collection-efficiency studies.\nTo evaluate each step of our data curation pipeline (Section III-C), we run component ablations and sweep the filtering ratio on task 8 of LIBERO-10 and task 0 of LIBERO-Object (Table V). To isolate the effect of curation on programmatic data,\nVarying the filtering threshold reveals a clear trade-off between outlier removal and data retention:"
+  },
+  {
+   "title": "Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode - License: CC BY 4.0",
+   "url": "https://arxiv.org/html/2612.33985",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "# Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode\n###### Abstract\nWe train two MiniCPM5-1B students by on-policy distillation using offline reasoning traces from Claude Opus 4.7 and reference solutions from HanReason Mosaic 228K, respectively. Each student minimizes reverse KL divergence on its own prefixes.\nDistillation from offline traces....Each student learns teacher predictions along its own reasoning prefixes."
+  },
+  {
+   "title": "Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers’ Hidden Behaviour - Evaluation prompts place the object in 8–16 scenes that do not occur in teacher training",
+   "url": "https://arxiv.org/html/2612.40267",
+   "date": "2026-12-24T00:00:00+08:00",
+   "snippet": "Training. LoRA rank 32 with, Gaussian initialisation, AdamW, learning rate α=32\\alpha=32, batch size 4, gradient clipping at 1, logit-normal timestep sampling with resolution shift. On FLUX.2-klein the adapters cover the attention projections of double- and single-stream blocks;\nSampling and scoring.\nSecond judge.\nA newly seeded teacher gives 61% blue cats at and 100% at k=3k=3."
+  }
+ ]
+}
