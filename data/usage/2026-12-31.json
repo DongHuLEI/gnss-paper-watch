@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-31",
+ "model": "deepseek-flash",
+ "requests": {
+  "chat": 2,
+  "search": 6,
+  "fetch": 0
+ },
+ "successes": {
+  "chat": 2,
+  "search": 6,
+  "fetch": 0
+ },
+ "input_tokens": 18443,
+ "output_tokens": 8405,
+ "accounted_tokens": 26848,
+ "uncertain_reserved_tokens": 0,
+ "errors": [
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-31T04:42:32Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2026-12-31T04:44:03Z"
+  }
+ ],
+ "updated": "2026-12-31T04:44:03Z"
+}
