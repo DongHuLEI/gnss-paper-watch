@@ -1,0 +1,86 @@
+{
+ "date": "2027-01-02",
+ "model": "deepseek-flash",
+ "requests": {
+  "chat": 7,
+  "search": 6,
+  "fetch": 0
+ },
+ "successes": {
+  "chat": 1,
+  "search": 6,
+  "fetch": 0
+ },
+ "input_tokens": 11311,
+ "output_tokens": 8174,
+ "accounted_tokens": 19485,
+ "uncertain_reserved_tokens": 0,
+ "errors": [
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2027-01-02T04:16:22Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2027-01-02T04:16:22Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2027-01-02T04:17:25Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2027-01-02T04:17:25Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2027-01-02T04:17:48Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2027-01-02T04:17:48Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2027-01-02T04:17:53Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2027-01-02T04:17:53Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2027-01-02T04:18:52Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2027-01-02T04:18:52Z"
+  },
+  {
+   "kind": "chat",
+   "code": "http_400",
+   "at": "2027-01-02T04:19:02Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2027-01-02T04:19:02Z"
+  },
+  {
+   "kind": "full_reading",
+   "code": "invalid_or_ungrounded_reading",
+   "at": "2027-01-02T04:19:45Z"
+  }
+ ],
+ "updated": "2027-01-02T04:19:45Z"
+}

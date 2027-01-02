@@ -1,8 +1,8 @@
 {
- "checked_at": "2027-01-01T04:53:33Z",
- "checked_date": "2027-01-01",
+ "checked_at": "2027-01-02T04:22:06Z",
+ "checked_date": "2027-01-02",
  "retrieval_status": "ok",
- "retrieved_at": "2027-01-01T04:53:33Z",
+ "retrieved_at": "2027-01-02T04:22:06Z",
  "queries": [
   {
    "domain": "gnss",
@@ -20,82 +20,117 @@
    "domain": "ml",
    "status": "ok",
    "returned": 60,
-   "accepted": 18
+   "accepted": 16
   },
   {
    "domain": "perception",
    "status": "ok",
-   "returned": 35,
-   "accepted": 3
+   "returned": 36,
+   "accepted": 1
   },
   {
    "domain": "embodied",
    "status": "ok",
    "returned": 60,
-   "accepted": 46
+   "accepted": 44
   },
   {
    "domain": "training",
    "status": "ok",
    "returned": 60,
-   "accepted": 21
+   "accepted": 20
   }
  ],
- "candidate_count": 87,
- "issue_date": "2027-01-01",
- "issue_papers": 8,
+ "candidate_count": 79,
+ "issue_date": "2027-01-02",
+ "issue_papers": 7,
  "ai_summaries": 0,
  "full_readings": 0,
  "ai": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "model": "deepseek-flash",
   "requests": {
-   "chat": 4,
+   "chat": 7,
    "search": 6,
    "fetch": 0
   },
   "successes": {
-   "chat": 2,
+   "chat": 1,
    "search": 6,
    "fetch": 0
   },
-  "input_tokens": 18443,
-  "output_tokens": 9780,
-  "accounted_tokens": 28223,
+  "input_tokens": 11311,
+  "output_tokens": 8174,
+  "accounted_tokens": 19485,
   "uncertain_reserved_tokens": 0,
   "errors": [
    {
     "kind": "chat",
     "code": "http_400",
-    "at": "2027-01-01T04:49:12Z"
+    "at": "2027-01-02T04:16:22Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2027-01-01T04:49:12Z"
+    "at": "2027-01-02T04:16:22Z"
    },
    {
     "kind": "chat",
     "code": "http_400",
-    "at": "2027-01-01T04:49:18Z"
+    "at": "2027-01-02T04:17:25Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2027-01-01T04:49:18Z"
+    "at": "2027-01-02T04:17:25Z"
+   },
+   {
+    "kind": "chat",
+    "code": "http_400",
+    "at": "2027-01-02T04:17:48Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2027-01-01T04:50:35Z"
+    "at": "2027-01-02T04:17:48Z"
+   },
+   {
+    "kind": "chat",
+    "code": "http_400",
+    "at": "2027-01-02T04:17:53Z"
    },
    {
     "kind": "full_reading",
     "code": "invalid_or_ungrounded_reading",
-    "at": "2027-01-01T04:52:12Z"
+    "at": "2027-01-02T04:17:53Z"
+   },
+   {
+    "kind": "chat",
+    "code": "http_400",
+    "at": "2027-01-02T04:18:52Z"
+   },
+   {
+    "kind": "full_reading",
+    "code": "invalid_or_ungrounded_reading",
+    "at": "2027-01-02T04:18:52Z"
+   },
+   {
+    "kind": "chat",
+    "code": "http_400",
+    "at": "2027-01-02T04:19:02Z"
+   },
+   {
+    "kind": "full_reading",
+    "code": "invalid_or_ungrounded_reading",
+    "at": "2027-01-02T04:19:02Z"
+   },
+   {
+    "kind": "full_reading",
+    "code": "invalid_or_ungrounded_reading",
+    "at": "2027-01-02T04:19:45Z"
    }
   ],
-  "updated": "2027-01-01T04:52:12Z",
+  "updated": "2027-01-02T04:19:45Z",
   "state": "ready",
   "limits": {
    "daily_paper_limit": 10,
@@ -110,13 +145,14 @@
   "skill_sha256": "fa7c747c016058d5f0d7af532759ea948405941a99066007468520a452e6ea3f",
   "states": {
    "complete": 51,
-   "daily_token_limit": 217,
-   "source_unavailable": 54,
-   "full_text_exceeds_configured_limit": 4,
+   "daily_token_limit": 168,
+   "run_time_limit": 62,
+   "source_unavailable": 47,
    "original_figures_unavailable": 1,
-   "invalid_or_ungrounded_reading": 1
+   "full_text_exceeds_configured_limit": 3,
+   "invalid_or_ungrounded_reading": 3
   },
-  "pending": 277
+  "pending": 284
  },
  "result": "updated"
 }
